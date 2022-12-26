@@ -226,7 +226,7 @@
 | [Time Pilot '84](https://github.com/MiSTer-devel/Arcade-TimePilot84_MISTer)
 | [The Tower of Druaga](https://github.com/MiSTer-devel/Arcade-Druaga_MiSTer) | Dig Dug II, Mappy, Motos, Super Pacman, Pac & Pal,<br>Pac-Man & Chomp Chomp, Grobda
 | [T.N.K. III](https://github.com/MiSTer-devel/Arcade-TNKIII_MiSTer)
-| [Traverse USA](https://github.com/MiSTer-devel/Arcade-TraverseUSA_MiSTer): | MotoRace USA, Zippy Race, Mototour Shot Rider
+| [Toaplan Slap Fight] (https://github.com/MiSTer-devel/Arcade-SlapFight_MiSTer)|[Traverse USA](https://github.com/MiSTer-devel/Arcade-TraverseUSA_MiSTer): | MotoRace USA, Zippy Race, Mototour Shot Rider
 | [Tropical Angel / New Tropical Angel](https://github.com/MiSTer-devel/Arcade-TropicalAngel_MiSTer)
 | [Turkey Shoot - The Day They Took Over](https://github.com/MiSTer-devel/Arcade-TurkeyShoot_MiSTer)
 | [Ultra Tank](https://github.com/MiSTer-devel/Arcade-Ultratank_MiSTer)
