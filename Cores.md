@@ -211,6 +211,7 @@
 | [Sega System E](https://github.com/MiSTer-devel/SMS_MiSTer) | Hang-On Jr, Slap Shooter, Transformer, Pythagoras no Nazo,<br>Opa Opa, Fantasy Zone II - The Tears of Opa-Opa,<br>Tetris, Megumi Rescue
 | [Silver Land](https://github.com/MiSTer-devel/Arcade-SilverLand_MiSTer)
 | [SNK Triple Z80 Arcade hardware](https://github.com/MiSTer-devel/Arcade-SNK_TripleZ80_MiSTer) | ASO, Alpha Mission, Arian Mission. More to come
+| [Slap Fight / ALCON](https://github.com/MiSTer-devel/Arcade-SlapFight_MiSTer)
 | [Solomon's Key / Solomon no Kagi](https://github.com/MiSTer-devel/Arcade-SolomonsKey_MiSTer)
 | [Sonson](https://github.com/MiSTer-devel/Arcade-Sonson_MiSTer)
 | [Space Invaders](https://github.com/MiSTer-devel/Arcade-SpaceInvaders_MiSTer) | 280Z ZZAp, Amazing Maze, Attack Force, Balloon Bomber,<br>Blue Shark, Boot Hill, Clowns, Cosmo, Galaxy Wars,<br>Gun Fight,Laguna Racer, Lunar Rescue, Lupin III,<br>Sea Wolf, Space Encounters, Space Invaders II,<br>Space Invaders Part II, Vortex
