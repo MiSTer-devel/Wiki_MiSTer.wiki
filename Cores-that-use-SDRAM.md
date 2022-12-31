@@ -1,11 +1,6 @@
 Here is a thorough list of Cores that may take advantage of or require an SDRAM Add-On Board in order to function. If a Core is not listed, it does not require nor take advantage of the SDRAM Add-On Board†:
-## Service Cores
-| Name | SDRAM Speed (MHz) | SDRAM Required? | Comments |
-|:---:|:---:|:---:|:---:|
-| [Boot Menu](https://github.com/MiSTer-devel/Menu_MiSTer) | 100 | No | Does not require the SDRAM board, but will use it if found<br>It will clear the entire SDRAM and DDR memory while running |
-| [SDRAM Board Test](https://github.com/MiSTer-devel/MemTest_MiSTer) | 70-167 | Yes | |
 
-## Computers - Classic
+## Computers
 | Name | SDRAM Speed (MHz) | SDRAM Required? | Comments |
 |:---:|:---:|:---:|:---:|
 | [Acorn Archimedes](https://github.com/MiSTer-devel/Archie_MiSTer) | 126 | Yes | |
@@ -35,7 +30,7 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | [ZX Spectrum](https://github.com/MiSTer-devel/ZX-Spectrum_MISTer) | 112 | Yes | |
 | [ZX Spectrum Next](https://github.com/MiSTer-devel/ZXNext_MISTer) | 112 | Yes | |
 
-## Consoles - Classic
+## Consoles
 | Name | SDRAM Speed (MHz) | SDRAM Required? | Comments |
 |:---:|:---:|:---:|:---:|
 | [Atari 5200](https://github.com/MiSTer-devel/Atari800_MiSTer) | 57 | No | Optional<br>Required for memory config over 320KB or Cartridge use |
@@ -62,7 +57,7 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | [Vectrex](https://github.com/MiSTer-devel/Vectrex_MiSTer) | 96 | Yes | |
 | [WonderSwan](https://github.com/MiSTer-devel/WonderSwan_MiSTer) | 111 | Yes | |
 
-## Arcade Cores
+## Arcades
 | Name | SDRAM Speed (MHz) | SDRAM Required? | Comments |
 |:---:|:---:|:---:|:---:|
 | [Asteroids Deluxe](https://github.com/MiSTer-devel/Arcade-AsteroidsDeluxe_MiSTer) | 100 | Yes | |
@@ -90,6 +85,12 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | [VBall](https://github.com/MiSTer-devel/Arcade-VBall_MiSTer) | 96 | Yes | |
 | [Xain'd Sleena](https://github.com/MiSTer-devel/Arcade-XSleena_MiSTer) | 96 | Yes | |
 | [Zaxxon](https://github.com/MiSTer-devel/Arcade-Zaxxon_MiSTer) | 48 | Yes | |
+
+## Service
+| Name | SDRAM Speed (MHz) | SDRAM Required? | Comments |
+|:---:|:---:|:---:|:---:|
+| [Boot Menu](https://github.com/MiSTer-devel/Menu_MiSTer) | 100 | No | Does not require the SDRAM board, but will use it if found<br>It will clear the entire SDRAM and DDR memory while running |
+| [SDRAM Board Test](https://github.com/MiSTer-devel/MemTest_MiSTer) | 70-167 | Yes | |
 
 _Note: SDRAM Speed is rounded to the nearest whole number._<br><br>
 †_New cores may have been added after the latest publish date of this article. Be sure to take note of the publish date of the core and this article. Always assume new cores require the SDRAM Add-On Board, unless this article is updated after the publish date of the core._
