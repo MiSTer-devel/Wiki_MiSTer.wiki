@@ -77,8 +77,8 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | [Scramble](https://github.com/MiSTer-devel/Arcade-Scramble_MiSTer) | 98 | Yes | |
 | [Sega System E](https://github.com/MiSTer-devel/SMS_MiSTer) | 54 | Yes | |
 | [Sonson](https://github.com/MiSTer-devel/Arcade-Sonson_MiSTer) | 72 | Yes | |
-| [Subs](https://github.com/MiSTer-devel/Arcade-Subs_MiSTer) | 48 | Yes | |
 | [Space Invaders](https://github.com/MiSTer-devel/Arcade-SpaceInvaders_MiSTer) | 80 | Yes | |
+| [Subs](https://github.com/MiSTer-devel/Arcade-Subs_MiSTer) | 48 | Yes | |
 | [Tecmo](https://github.com/MiSTer-devel/Arcade-Tecmo_MiSTer) | 96 | Yes | |
 | [Tropical Angel](https://github.com/MiSTer-devel/Arcade-TropicalAngel_MiSTer) | 74 | Yes | |
 | [Universal<br>Cosmic Games](https://github.com/MiSTer-devel/Arcade-Cosmic_MiSTer) | 43 | Yes | |
