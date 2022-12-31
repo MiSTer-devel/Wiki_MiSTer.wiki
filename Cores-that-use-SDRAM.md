@@ -52,9 +52,9 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | [Sega Master System & Game Gear](https://github.com/MiSTer-devel/SMS_MiSTer) | 54 | Yes | |
 | [Super Game Boy](https://github.com/MiSTer-devel/SGB_MiSTer) | 86 | Yes | |
 | [Super Nintendo Entertainment System (SNES)](https://github.com/MiSTer-devel/SNES_MiSTer) | 86 | Yes | |
-| [SuperVision](https://github.com/MiSTer-devel/SuperVision_MiSTer) | 64 | Yes | |
 | [TurboGrafx-16/PC Engine](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer) | 86 | No | Optional<br>Using onboard DDR memory may result in less accurate gameplay |
 | [Vectrex](https://github.com/MiSTer-devel/Vectrex_MiSTer) | 96 | Yes | |
+| [Watara SuperVision](https://github.com/MiSTer-devel/SuperVision_MiSTer) | 64 | Yes | |
 | [WonderSwan](https://github.com/MiSTer-devel/WonderSwan_MiSTer) | 111 | Yes | |
 
 ## Arcades
