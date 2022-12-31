@@ -37,11 +37,11 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | [Atari 7800](https://github.com/MiSTer-devel/Atari7800_MiSTer) | 57 | Yes | |
 | [Atari Lynx](https://github.com/MiSTer-devel/AtariLynx_MiSTer) | 64 | Yes | |
 | [ColecoVision](https://github.com/MiSTer-devel/ColecoVision_MiSTer) | 43 | Yes | |
+| [Gamate](https://github.com/MiSTer-devel/Gamate_MiSTer) | 35 | Yes | |
 | [Game & Watch](https://github.com/MiSTer-devel/GnW_MiSTer) | 50 | Yes | |
 | [Game Boy, Game Boy Color](https://github.com/MiSTer-devel/Gameboy_MiSTer) | 67 | Yes | Also includes the [Game Boy & Game Boy Color 2P](https://github.com/MiSTer-devel/Gameboy_MiSTer/tree/Gameboy2P) |
 | [Game Boy Advance](https://github.com/MiSTer-devel/GBA_MiSTer) | 101 | No | Optional<br>Using onboard DDR memory may result in less accurate gameplay<br>If SDRAM is used, it requires up to the 64MB module, depending on the game |
 | [Game Boy Advance 2P](https://github.com/MiSTer-devel/GBA_MiSTer/tree/GBA2P) | 101 | Yes | Requires up to the 128MB module, depending on the game |
-| [Gamate](https://github.com/MiSTer-devel/Gamate_MiSTer) | 35 | Yes | |
 | [Neo Geo MVS/AES](https://github.com/MiSTer-devel/NeoGeo_MiSTer) | 97 | Yes | Requires up to the 128MB module, depending on the game |
 | [Nintendo Entertainment System (NES)](https://github.com/MiSTer-devel/NES_MiSTer) | 86 | Yes | |
 | [PlayStation (PSX)](https://github.com/MiSTer-devel/PSX_MiSTer) | 102 | Yes | |
