@@ -16,12 +16,12 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | [Apple Macintosh Plus](https://github.com/MiSTer-devel/MacPlus_MiSTer) | 65 | Yes | |
 | [Atari 800XL](https://github.com/MiSTer-devel/Atari800_MiSTer) | 57 | No | Optional<br>Required for memory config over 320KB or Cartridge use |
 | [Atari ST/STe](https://github.com/MiSTer-devel/AtariST_MiSTer) | 96 | Yes | |
-| [BK0011M](https://github.com/MiSTer-devel/BK0011M_MiSTer) | 96 | Yes | |
 | [Coleco Adam](https://github.com/MiSTer-devel/ColecoAdam_MiSTer) | 43 | Yes | |
 | [Color Computer 2](https://github.com/MiSTer-devel/CoCo2_MiSTer) | 43 | Yes | |
 | [Color Computer 3](https://github.com/MiSTer-devel/CoCo3_MiSTer) | 115 | Yes | |
 | [Commodore 64](https://github.com/MiSTer-devel/C64_MiSTer) | 63 | Yes | |
 | [Commodore Amiga](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer) | 57 | Yes | |
+| [Electronika BK0011M](https://github.com/MiSTer-devel/BK0011M_MiSTer) | 96 | Yes | |
 | [MSX](https://github.com/MiSTer-devel/MSX_MiSTer) | 86 | Yes | |
 | [MSX1](https://github.com/MiSTer-devel/MSX1_MiSTer) | 86 | No | Optional<br>Required for Slot 1 ROM usage and ROM sizes larger than 256KB |
 | [NEC PC8801](https://github.com/MiSTer-devel/PC88_MiSTer) | 75 | Yes | |
