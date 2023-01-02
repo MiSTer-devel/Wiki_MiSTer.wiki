@@ -188,6 +188,7 @@
 | [Missile Command](https://github.com/MiSTer-devel/Arcade-MissileCommand_MiSTer) | | No | |
 | [Moon Patrol](https://github.com/MiSTer-devel/Arcade-MoonPatrol_MiSTer) | | Yes | |
 | [Mr. Do!](https://github.com/MiSTer-devel/Arcade-MrDo_MiSTer) | | No | |
+| [Mr. Jong](https://github.com/MiSTer-devel/Arcade-MrJong_MiSTer) | BlockBuster, CrazyBlocks | No | |
 | [Mystic Marathon](https://github.com/MiSTer-devel/Arcade-MysticMarathon_MiSTer) | | No | |
 | [Ninja-Kun: Majō no Bōken](https://github.com/MiSTer-devel/Arcade-NinjaKun_MiSTer) | | No | |
 | [Pac-Man / Puck Man](https://github.com/MiSTer-devel/Arcade-Pacman_MiSTer) | Alibaba and 40 Thieves, Birdiy, Crush Roller,<br>Dream Shopper, Eeekk!, Eggor, Eyes, Gorkans,<br>Jump Shot, Lizard Wizard, Mr. TNT, Ms. Pac-Man,<br>Pac-Man Club, Pac-Man Plus, Pac Manic Miner Man,<br>Ponpoko, Super Glob, Van-Van Car, Woodpecker | No | |
