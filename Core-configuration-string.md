@@ -53,6 +53,7 @@ The first line is the core name followed by 2 semicolons. The core name is also 
 
 Status Bit `[0]` is reserved as a Soft Reset.
 
+## Traditional **Index** Method
 For example:
 
 ```
@@ -72,6 +73,22 @@ If you add a status option like `O89` this is going to use the first group of st
 // 0123456789ABCDEFGHIJKLMNOPQRSTUV 0123456789ABCDEFGHIJKLMNOPQRSTUV
 //         XX
 ```
+## Intuitive **Index** Method
+
+Use bits  status[122:121]:
+```
+O[122:121]
+```
+Old method: 
+```
+O89
+```
+new:
+```
+O[9:8]
+```
+Both put the info in status[9:8]
+
 
 ### Non-OSD options (must be placed at bottom of configuration string):
 * `J[1],{Button1}[,{Button2},...]` - J1 means lock keyboard to joystick emulation mode. Useful for keyboard-less systems such as consoles. {Button1},{Button2},... is list of joystick buttons used in the core. Up to 12 buttons can be listed. Analog axis are not defined here. The user just needs to map them through the Menu core.
