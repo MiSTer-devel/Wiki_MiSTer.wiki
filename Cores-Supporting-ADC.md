@@ -12,7 +12,9 @@
 * Commodore 64
 * Commodore VIC-20
 * CoCo2 / Dragon 32
+* Homelab KIT
 * Lynx 48 and 96
+* MSX1
 * Ondra SPO 186
 * Oric
 * SVI-328
@@ -22,7 +24,6 @@
 * ZX-Spectrum Next
 
 The following are cores that are not officially released for MiSTer but do have ADC support:
-* MSX1
 * Spectrum ZX48
 
 ADCTest will help visualize and set volume levels and verify tape quality (and operation of the ADC itself).
