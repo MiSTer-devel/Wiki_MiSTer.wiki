@@ -194,6 +194,7 @@
 | [Pac-Man / Puck Man](https://github.com/MiSTer-devel/Arcade-Pacman_MiSTer) | Alibaba and 40 Thieves, Birdiy, Crush Roller,<br>Dream Shopper, Eeekk!, Eggor, Eyes, Gorkans,<br>Jump Shot, Lizard Wizard, Mr. TNT, Ms. Pac-Man,<br>Pac-Man Club, Pac-Man Plus, Pac Manic Miner Man,<br>Ponpoko, Super Glob, Van-Van Car, Woodpecker | No | |
 | [Pengo](https://github.com/MiSTer-devel/Arcade-Pengo_MiSTer) | | No | |
 | [PenguinKunWars](https://github.com/MiSTer-devel/Arcade-PenguinKunWars_MiSTer) | | No | |
+| [Performan](https://github.com/MiSTer-devel/Arcade-Performan_MiSTer) | | No | |
 | [Phoenix](https://github.com/MiSTer-devel/Arcade-Phoenix_MiSTer) | | No | |
 | [Pleiads](https://github.com/MiSTer-devel/Arcade-Pleiads_MiSTer) | | No | |
 | [PolyPlay](https://github.com/MiSTer-devel/Arcade-PolyPlay_MiSTer) | | No | |
