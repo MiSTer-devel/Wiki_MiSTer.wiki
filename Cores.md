@@ -77,6 +77,7 @@
 | [Atari Lynx](https://github.com/MiSTer-devel/AtariLynx_MiSTer) |AtariLynx| Yes | |
 | [AY-3-8500 (Pong-on-a-chip)](https://github.com/MiSTer-devel/AY-3-8500-MiSTer) |AY-3-8500| No | |
 | [Bally Astrocade](https://github.com/MiSTer-devel/Astrocade_MiSTer) |Astrocade| No | |
+| [BBC Bridge Companion](https://github.com/MiSTer-devel/BBCBridgeCompanion_MiSTer) |BBCBridgeCompanion| No | |
 | [Casio PV-1000](https://github.com/MiSTer-devel/Casio_PV-1000_MiSTer) |Casio_PV-1000| No | |
 | [ColecoVision, SG-1000](https://github.com/MiSTer-devel/ColecoVision_MiSTer) |Coleco| Yes | |
 | [Emerson Arcadia 2001](https://github.com/MiSTer-devel/Arcadia_MiSTer) |Arcadia| No | |
