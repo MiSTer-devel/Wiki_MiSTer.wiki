@@ -204,7 +204,7 @@
 | [Popeye](https://github.com/MiSTer-devel/Arcade-Popeye_MiSTer) | Sky Skipper | No | |
 | [QBert](https://github.com/MiSTer-devel/Arcade-QBert_MiSTer) | | No | |
 | [River Patrol](https://github.com/MiSTer-devel/Arcade-RiverPatrol_MiSTer) | | No | |
-| [Raizing](https://github.com/MiSTer-devel/Arcade-Raizing_MiSTer) | Armed Police Batrider, Battle Bakraid, Battle Garegga,<br>Kingdom Grandprix, Sorcer Striker | Yes | |
+| [Raizing](https://github.com/MiSTer-devel/Arcade-Raizing_MiSTer) | Armed Police Batrider, Battle Bakraid, Battle Garegga, Kingdom Grandprix, Sorcer Striker | Yes | |
 | [Rally-X](https://github.com/MiSTer-devel/Arcade-RallyX_MiSTer) | New Rally-X | No | |
 | [Robotron 2084](https://github.com/MiSTer-devel/Arcade-Robotron_MiSTer) | Alien Arena, Bubbles, Joust, Playball,<br>Sinistar, Splat, Stargate | No | |
 | [Rush'n Attack / Green Beret](https://github.com/MiSTer-devel/Arcade-RushnAttack_MiSTer) | Mr. Goemon | No | |
