@@ -3,7 +3,7 @@
 <!-- cores_list_start -->
 
 ## Computers
-|Core<img width=300/>| Home&nbsp;folder<img width=20/>| SDRAM&nbsp;Required? | Comments |
+|Core<img width=293/>| Home&nbsp;folder<img width=67/>| SDRAM&nbsp;Required? | Comments |
 |:---|:---|:---:|:---:|
 | [Acorn Archimedes](https://github.com/MiSTer-devel/Archie_MiSTer) |ARCHIE| Yes | |
 | [Acorn Atom](https://github.com/MiSTer-devel/AcornAtom_MiSTer) |AcornAtom| No | |
@@ -69,7 +69,7 @@
 | [ZX81](https://github.com/MiSTer-devel/ZX81_MiSTer) |ZX81| No | |
 
 ## Consoles
-|Core<img width=300/>| Home&nbsp;folder<img width=20/>| SDRAM&nbsp;Required? | Comments |
+|Core<img width=293/>| Home&nbsp;folder<img width=67/>| SDRAM&nbsp;Required? | Comments |
 |:---|:---|:---:|:---:|
 | [Adventure Vision](https://github.com/MiSTer-devel/AdventureVision_MiSTer) |AVision| No | |
 | [Atari 5200](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI5200| No | |
@@ -108,7 +108,7 @@
 | [WonderSwan](https://github.com/MiSTer-devel/WonderSwan_MiSTer) |WonderSwan| Yes | |
 
 ## Other Systems
-|Core<img width=300/>| Home&nbsp;folder<img width=20/>| SDRAM&nbsp;Required? | Comments |
+|Core<img width=293/>| Home&nbsp;folder<img width=67/>| SDRAM&nbsp;Required? | Comments |
 |:---|:---|:---:|:---:|
 | [Arduboy](https://github.com/MiSTer-devel/Arduboy_MiSTer) |Arduboy| No | |
 | [Chess](https://github.com/MiSTer-devel/Chess_MiSTer) |Chess| No | |
@@ -124,7 +124,7 @@
 <!-- arcade_list_start -->
 ## Arcades
 
-|Core<img width=300/>| Additional&nbsp;arcades | SDRAM&nbsp;Required? | Comments |
+|Core<img width=293/>| Additional&nbsp;arcades | SDRAM&nbsp;Required? | Comments |
 |:---|:---|:---:|:---:|
 | [Arkanoid](https://github.com/MiSTer-devel/Arcade-Arkanoid_MISTer) | | No | |
 | [Asteroids](https://github.com/MiSTer-devel/Arcade-Asteroids_MiSTer) | | No | |
@@ -132,7 +132,7 @@
 | [Atari Tetris](https://github.com/MiSTer-devel/Arcade-ATetris_MiSTer) | | No | |
 | [Athena](https://github.com/MiSTer-devel/Arcade-Athena_MiSTer) | Fighting Golf | No | |
 | [Bagman / Le Bagnard](https://github.com/MiSTer-devel/Arcade-Bagman_MiSTer) | Botanic, Pickin', Super Bagman, Squash | No | |
-| [Bally&nbsp;Midway&nbsp;Astrocade&nbsp;/&nbsp;Bally&nbsp;Midway&nbsp;Arcade](https://github.com/MiSTer-devel/Arcade-Astrocade_MiSTer)&nbsp;&nbsp; | The Adventures of Robby Roto!, Extra Bases, Gorf, Sea Wolf II, Space Zap, Wizard of Wor | No | |
+| [Bally&nbsp;Midway&nbsp;Astrocade&nbsp;/&nbsp;Bally&nbsp;Midway&nbsp;Arcade](https://github.com/MiSTer-devel/Arcade-Astrocade_MiSTer) | The Adventures of Robby Roto!, Extra Bases, Gorf, Sea Wolf II, Space Zap, Wizard of Wor | No | |
 | [Bally Midway MCR-1](https://github.com/MiSTer-devel/Arcade-MCR1_MiSTer) | Kick-Man, Kick, Solar Fox | Yes | |
 | [Bally Midway MCR-2](https://github.com/MiSTer-devel/Arcade-MCR2_MiSTer) | Domino Man, Kozmik Krooz'r, Satan's Hollow, Tron, Two Tigers, Wacko | Yes | |
 | [Bally Midway MCR-3](https://github.com/MiSTer-devel/Arcade-MCR3_MiSTer) | Discs of Tron, Journey, Tapper, Timber | Yes | |
@@ -248,7 +248,7 @@
 <!-- cores_list_start -->
 
 ## Service
-|Core<img width=300/>| Home&nbsp;folder<img width=20/>| SDRAM&nbsp;Required? | Comments |
+|Core<img width=293/>| Home&nbsp;folder<img width=67/>| SDRAM&nbsp;Required? | Comments |
 |:---|:---|:---:|:---:|
 | [Boot Menu](https://github.com/MiSTer-devel/Menu_MiSTer) | | No | |
 | [SDRAM board test](https://github.com/MiSTer-devel/MemTest_MiSTer) |MEMTEST| Yes | |
