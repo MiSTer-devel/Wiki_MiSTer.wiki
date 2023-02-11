@@ -132,11 +132,11 @@
 | [Atari Tetris](https://github.com/MiSTer-devel/Arcade-ATetris_MiSTer) | | No | |
 | [Athena](https://github.com/MiSTer-devel/Arcade-Athena_MiSTer) | Fighting Golf | No | |
 | [Bagman / Le Bagnard](https://github.com/MiSTer-devel/Arcade-Bagman_MiSTer) | Botanic, Pickin', Super Bagman, Squash | No | |
-| [Bally Midway Astrocade / Bally Midway Arcade](https://github.com/MiSTer-devel/Arcade-Astrocade_MiSTer) | The Adventures of Robby Roto!, Extra Bases, Gorf,<br>Sea Wolf II, Space Zap, Wizard of Wor | No | |
+| [Bally Midway Astrocade / Bally Midway Arcade](https://github.com/MiSTer-devel/Arcade-Astrocade_MiSTer) | The Adventures of Robby Roto!, Extra Bases, Gorf, Sea Wolf II, Space Zap, Wizard of Wor | No | |
 | [Bally Midway MCR-1](https://github.com/MiSTer-devel/Arcade-MCR1_MiSTer) | Kick-Man, Kick, Solar Fox | Yes | |
-| [Bally Midway MCR-2](https://github.com/MiSTer-devel/Arcade-MCR2_MiSTer) | Domino Man, Kozmik Krooz'r, Satan's Hollow,<br>Tron, Two Tigers, Wacko | Yes | |
+| [Bally Midway MCR-2](https://github.com/MiSTer-devel/Arcade-MCR2_MiSTer) | Domino Man, Kozmik Krooz'r, Satan's Hollow, Tron, Two Tigers, Wacko | Yes | |
 | [Bally Midway MCR-3](https://github.com/MiSTer-devel/Arcade-MCR3_MiSTer) | Discs of Tron, Journey, Tapper, Timber | Yes | |
-| [Bally Midway MCR-Monoboard](https://github.com/MiSTer-devel/Arcade-MCR3Mono_MiSTer) | Demolition Derby, Max RPM, Power Drive,<br>Rampage, Sarge, Star Guards | Yes | |
+| [Bally Midway MCR-Monoboard](https://github.com/MiSTer-devel/Arcade-MCR3Mono_MiSTer) | Demolition Derby, Max RPM, Power Drive, Rampage, Sarge, Star Guards | Yes | |
 | [Bally Midway MCR-Scroll](https://github.com/MiSTer-devel/Arcade-MCR3Scroll_MiSTer) | Crater Rider, Spy Hunter, Turbo Tag | Yes | |
 | [Bank Panic!](https://github.com/MiSTer-devel/Arcade-BankPanic_MiSTer) | | No | |
 | [Berzerk](https://github.com/MiSTer-devel/Arcade-Berzerk_MiSTer) | | No | |
@@ -148,7 +148,7 @@
 | [Burger Time](https://github.com/MiSTer-devel/Arcade-BurgerTime_MiSTer) | | No | |
 | [Burnin' Rubber / Car Action](https://github.com/MiSTer-devel/Arcade-BurningRubber_MiSTer) | | No | |
 | [Canyon Bomber](https://github.com/MiSTer-devel/Arcade-CanyonBomber_MiSTer) | | No | |
-| [Cave](https://github.com/MiSTer-devel/Arcade-Cave_MiSTer) | Dangun Feveron, DoDonPachi, DonPachi, ESP Ra.De.,<br>Gaia Crusaders, Guwange, Puzzle Uo Poko, Thunder Heroes | Yes | |
+| [Cave](https://github.com/MiSTer-devel/Arcade-Cave_MiSTer) | Dangun Feveron, DoDonPachi, DonPachi, ESP Ra.De., Gaia Crusaders, Guwange, Puzzle Uo Poko, Thunder Heroes | Yes | |
 | [Centipede](https://github.com/MiSTer-devel/Arcade-Centipede_MiSTer) | | No | |
 | [Chameleon](https://github.com/MiSTer-devel/Arcade-Chameleon_MiSTer) | | No | |
 | [Computer Space](https://github.com/MiSTer-devel/Arcade-ComputerSpace_MiSTer) | | No | |
@@ -170,15 +170,15 @@
 | [Food Fight](https://github.com/MiSTer-devel/Arcade-FoodFight_MiSTer) | | No | |
 | [Frenzy](https://github.com/MiSTer-devel/Arcade-Frenzy_MiSTer) | | No | |
 | [Galaga](https://github.com/MiSTer-devel/Arcade-Galaga_MiSTer) | | No | |
-| [Galaxian](https://github.com/MiSTer-devel/Arcade-Galaxian_MiSTer) | Azurian Attack, Black Hole, Catacomb, Clean Sweep,<br>Devil Fish, King And Balloon, Lucky Today,<br>Moon Cresta, Mr. Do's Nightmare, Omega,<br>Orbitron, Pisces, UniWar S, Victory, War of the Bugs | No | |
+| [Galaxian](https://github.com/MiSTer-devel/Arcade-Galaxian_MiSTer) | Azurian Attack, Black Hole, Catacomb, Clean Sweep, Devil Fish, King And Balloon, Lucky Today, Moon Cresta, Mr. Do's Nightmare, Omega, Orbitron, Pisces, UniWar S, Victory, War of the Bugs | No | |
 | [Galivan](https://github.com/MiSTer-devel/Arcade-Galivan_MiSTer) | Cosmo Police Galivan, UFO Robo Dangar | No | |
 | [Gaplus / Galaga 3](https://github.com/MiSTer-devel/Arcade-Gaplus_MiSTer) | | No | |
 | [Gauntlet](https://github.com/MiSTer-devel/Arcade-Gauntlet_MiSTer) | Gauntlet, Gauntlet II, Vindicators II | Yes | |
 | [Gyruss](https://github.com/MiSTer-devel/Arcade-Gyruss_MiSTer) | | No | |
 | [Ikari Warriors](https://github.com/MiSTer-devel/Arcade-IkariWarriors_MiSTer) | Ikari JP, Victory Road, Dogou Souken | Yes | |
 | [Inferno](https://github.com/MiSTer-devel/Arcade-Inferno_MiSTer) | | No | |
-| [Irem M62](https://github.com/MiSTer-devel/Arcade-IremM62_MiSTer) | The Battle-Road, Horizon,<br>Kid Niki: Radical Ninja / Kaiketsu Yanchamaru,<br>Kung-Fu Master / Spartan X, Lode Runner,<br>Lode Runner II: The Bungling Strikes Back,<br>Lode Runner III: Golden Labyrinth / Majin No Fukkatsu,<br>Lode Runner IV: Teikoku Karano Dasshutsu,<br>Lot Lot, Spelunker, Spelunker II, Youjyuden | Yes | |
-| [Irem M72](https://github.com/MiSTer-devel/Arcade-IremM72_MiSTer) | R-Type, Ninja Spirit, Image Fight,<br>Gallop - Armed Police Unit, Legend of Hero Tonma,<br>Mr. HELI no Daibouken, Air Duel, Dragon Breed,<br>X Multiply | Yes | |
+| [Irem M62](https://github.com/MiSTer-devel/Arcade-IremM62_MiSTer) | The Battle-Road, Horizon, Kid Niki: Radical Ninja / Kaiketsu Yanchamaru, Kung-Fu Master / Spartan X, Lode Runner, Lode Runner II: The Bungling Strikes Back, Lode Runner III: Golden Labyrinth / Majin No Fukkatsu, Lode Runner IV: Teikoku Karano Dasshutsu, Lot Lot, Spelunker, Spelunker II, Youjyuden | Yes | |
+| [Irem M72](https://github.com/MiSTer-devel/Arcade-IremM72_MiSTer) | R-Type, Ninja Spirit, Image Fight, Gallop - Armed Police Unit, Legend of Hero Tonma, Mr. HELI no Daibouken, Air Duel, Dragon Breed, X Multiply | Yes | |
 | [Iron Horse](https://github.com/MiSTer-devel/Arcade-IronHorse_MiSTer) | | No | |
 | [Jackal](https://github.com/MiSTer-devel/Arcade-Jackal_MiSTer) | | Yes | |
 | [Jailbreak](https://github.com/MiSTer-devel/Arcade-Jailbreak_MiSTer) | | No | |
@@ -192,7 +192,7 @@
 | [Mr. Jong](https://github.com/MiSTer-devel/Arcade-MrJong_MiSTer) | BlockBuster, CrazyBlocks | No | |
 | [Mystic Marathon](https://github.com/MiSTer-devel/Arcade-MysticMarathon_MiSTer) | | No | |
 | [Ninja-Kun: Majō no Bōken](https://github.com/MiSTer-devel/Arcade-NinjaKun_MiSTer) | | No | |
-| [Pac-Man / Puck Man](https://github.com/MiSTer-devel/Arcade-Pacman_MiSTer) | Alibaba and 40 Thieves, Birdiy, Crush Roller,<br>Dream Shopper, Eeekk!, Eggor, Eyes, Gorkans,<br>Jump Shot, Lizard Wizard, Mr. TNT, Ms. Pac-Man,<br>Pac-Man Club, Pac-Man Plus, Pac Manic Miner Man,<br>Ponpoko, Super Glob, Van-Van Car, Woodpecker | No | |
+| [Pac-Man / Puck Man](https://github.com/MiSTer-devel/Arcade-Pacman_MiSTer) | Alibaba and 40 Thieves, Birdiy, Crush Roller, Dream Shopper, Eeekk!, Eggor, Eyes, Gorkans, Jump Shot, Lizard Wizard, Mr. TNT, Ms. Pac-Man, Pac-Man Club, Pac-Man Plus, Pac Manic Miner Man, Ponpoko, Super Glob, Van-Van Car, Woodpecker | No | |
 | [Pengo](https://github.com/MiSTer-devel/Arcade-Pengo_MiSTer) | | No | |
 | [PenguinKunWars](https://github.com/MiSTer-devel/Arcade-PenguinKunWars_MiSTer) | | No | |
 | [Performan](https://github.com/MiSTer-devel/Arcade-Performan_MiSTer) | | No | |
@@ -206,35 +206,35 @@
 | [River Patrol](https://github.com/MiSTer-devel/Arcade-RiverPatrol_MiSTer) | | No | |
 | [Raizing](https://github.com/MiSTer-devel/Arcade-Raizing_MiSTer) | Armed Police Batrider, Battle Bakraid, Battle Garegga, Kingdom Grandprix, Sorcer Striker | Yes | |
 | [Rally-X](https://github.com/MiSTer-devel/Arcade-RallyX_MiSTer) | New Rally-X | No | |
-| [Robotron 2084](https://github.com/MiSTer-devel/Arcade-Robotron_MiSTer) | Alien Arena, Bubbles, Joust, Playball,<br>Sinistar, Splat, Stargate | No | |
+| [Robotron 2084](https://github.com/MiSTer-devel/Arcade-Robotron_MiSTer) | Alien Arena, Bubbles, Joust, Playball, Sinistar, Splat, Stargate | No | |
 | [Rush'n Attack / Green Beret](https://github.com/MiSTer-devel/Arcade-RushnAttack_MiSTer) | Mr. Goemon | No | |
 | [Scooter Shooter](https://github.com/MiSTer-devel/Arcade-ScooterShooter_MiSTer) | | No | |
-| [Scramble](https://github.com/MiSTer-devel/Arcade-Scramble_MiSTer) | Amidar, Anteater, Armored Car, Battle of Atlantis, Calipso,<br>Dark Planet, The End, Frogger, Lost Tomb, Mars,<br>Mighty Monkey, Minefield, Moon War, Rescue, Speed Coin,<br>Strategy X, Super Cobra, Tazz-Mania, Turtles | Yes | |
-| [Sega System 1](https://github.com/MiSTer-devel/Arcade-SEGASYS1_MiSTer) | 4-D Warriors, Block Gal, Bullfight, Flicky, I'm Sorry,<br>Mister Viking, My Hero, Pitfall II, Rafflesia,<br>Regulus, Sega Ninja, Spatter, Star Jacker, Swat,<br>TeddyBoy Blues, Up'n Down, Water Match, Wonder Boy | No | |
-| [Sega System E](https://github.com/MiSTer-devel/SMS_MiSTer) | Hang-On Jr, Slap Shooter, Transformer, Pythagoras no Nazo,<br>Opa Opa, Fantasy Zone II - The Tears of Opa-Opa,<br>Tetris, Megumi Rescue | Yes | |
+| [Scramble](https://github.com/MiSTer-devel/Arcade-Scramble_MiSTer) | Amidar, Anteater, Armored Car, Battle of Atlantis, Calipso, Dark Planet, The End, Frogger, Lost Tomb, Mars, Mighty Monkey, Minefield, Moon War, Rescue, Speed Coin, Strategy X, Super Cobra, Tazz-Mania, Turtles | Yes | |
+| [Sega System 1](https://github.com/MiSTer-devel/Arcade-SEGASYS1_MiSTer) | 4-D Warriors, Block Gal, Bullfight, Flicky, I'm Sorry, Mister Viking, My Hero, Pitfall II, Rafflesia, Regulus, Sega Ninja, Spatter, Star Jacker, Swat, TeddyBoy Blues, Up'n Down, Water Match, Wonder Boy | No | |
+| [Sega System E](https://github.com/MiSTer-devel/SMS_MiSTer) | Hang-On Jr, Slap Shooter, Transformer, Pythagoras no Nazo, Opa Opa, Fantasy Zone II - The Tears of Opa-Opa, Tetris, Megumi Rescue | Yes | |
 | [Silver Land](https://github.com/MiSTer-devel/Arcade-SilverLand_MiSTer) | | No | |
 | [SNK Triple Z80 Arcade hardware](https://github.com/MiSTer-devel/Arcade-SNK_TripleZ80_MiSTer) | ASO, Alpha Mission, Arian Mission | No | |
 | [Slap Fight / ALCON](https://github.com/MiSTer-devel/Arcade-SlapFight_MiSTer) | Tiger Heli | No | |
 | [Solomon's Key / Solomon no Kagi](https://github.com/MiSTer-devel/Arcade-SolomonsKey_MiSTer) | | No | |
 | [Sonson](https://github.com/MiSTer-devel/Arcade-Sonson_MiSTer) | | Yes | |
-| [Space Invaders](https://github.com/MiSTer-devel/Arcade-SpaceInvaders_MiSTer) | 280Z ZZAp, Amazing Maze, Attack Force, Balloon Bomber,<br>Blue Shark, Boot Hill, Clowns, Cosmo, Galaxy Wars,<br>Gun Fight,Laguna Racer, Lunar Rescue, Lupin III,<br>Sea Wolf, Space Encounters, Space Invaders II,<br>Space Invaders Part II, Vortex | Yes | |
+| [Space Invaders](https://github.com/MiSTer-devel/Arcade-SpaceInvaders_MiSTer) | 280Z ZZAp, Amazing Maze, Attack Force, Balloon Bomber, Blue Shark, Boot Hill, Clowns, Cosmo, Galaxy Wars, Gun Fight,Laguna Racer, Lunar Rescue, Lupin III, Sea Wolf, Space Encounters, Space Invaders II, Space Invaders Part II, Vortex | Yes | |
 | [Space Race](https://github.com/MiSTer-devel/Arcade-SpaceRace_MiSTer) | | No | |
 | [Sprint 1](https://github.com/MiSTer-devel/Arcade-Sprint1_MiSTer) | | No | |
 | [Sprint 2](https://github.com/MiSTer-devel/Arcade-Sprint2_MiSTer) | | No | |
 | [Subs](https://github.com/MiSTer-devel/Arcade-Subs_MiSTer) | | Yes | |
 | [Super Breakout](https://github.com/MiSTer-devel/Arcade-SuperBreakout_MiSTer) | | No | |
 | [Tank Battalion](https://github.com/MiSTer-devel/Arcade-TankBattalion_MiSTer) | | No | |
-| [Tecmo](https://github.com/MiSTer-devel/Arcade-Tecmo_MiSTer) | Arugosu no Senshi: Legendary Warrior,<br>Rygar: Legendary Warrior, Gemini Wing, Silkworm | Yes | |
-| [TIA-MC1](https://github.com/MiSTer-devel/Arcade-TIAMC1_MiSTer) | Billiard, Gorodki, Konek Gorbunok,<br>Kot-Rybolov, Snezhnaja Koroleva, SOS | No | |
+| [Tecmo](https://github.com/MiSTer-devel/Arcade-Tecmo_MiSTer) | Arugosu no Senshi: Legendary Warrior, Rygar: Legendary Warrior, Gemini Wing, Silkworm | Yes | |
+| [TIA-MC1](https://github.com/MiSTer-devel/Arcade-TIAMC1_MiSTer) | Billiard, Gorodki, Konek Gorbunok, Kot-Rybolov, Snezhnaja Koroleva, SOS | No | |
 | [Time Pilot](https://github.com/MiSTer-devel/Arcade-TimePilot_MiSTer) | | No | |
 | [Time Pilot '84](https://github.com/MiSTer-devel/Arcade-TimePilot84_MISTer) | | No | |
-| [The Tower of Druaga](https://github.com/MiSTer-devel/Arcade-Druaga_MiSTer) | Dig Dug II, Mappy, Motos, Super Pacman, Pac & Pal,<br>Pac-Man & Chomp Chomp, Grobda | No | |
+| [The Tower of Druaga](https://github.com/MiSTer-devel/Arcade-Druaga_MiSTer) | Dig Dug II, Mappy, Motos, Super Pacman, Pac & Pal, Pac-Man & Chomp Chomp, Grobda | No | |
 | [T.N.K. III](https://github.com/MiSTer-devel/Arcade-TNKIII_MiSTer) | | No | |
 | [Traverse USA](https://github.com/MiSTer-devel/Arcade-TraverseUSA_MiSTer): | MotoRace USA, Zippy Race, Mototour Shot Rider | No | |
 | [Tropical Angel / New Tropical Angel](https://github.com/MiSTer-devel/Arcade-TropicalAngel_MiSTer) | | Yes | |
 | [Turkey Shoot - The Day They Took Over](https://github.com/MiSTer-devel/Arcade-TurkeyShoot_MiSTer) | | No | |
 | [Ultra Tank](https://github.com/MiSTer-devel/Arcade-Ultratank_MiSTer) | | No | |
-| [Universal Cosmic games](https://github.com/MiSTer-devel/Arcade-Cosmic_MiSTer) | Space Panic, Cosmic Alien, Magical Spot,<br>Devil Zone & No Mans Land | Yes | |
+| [Universal Cosmic games](https://github.com/MiSTer-devel/Arcade-Cosmic_MiSTer) | Space Panic, Cosmic Alien, Magical Spot, Devil Zone & No Mans Land | Yes | |
 | [VBall](https://github.com/MiSTer-devel/Arcade-VBall_MiSTer) | | Yes | |
 | [Xaind Sleena](https://github.com/MiSTer-devel/Arcade-XSleena_MiSTer) | Xain'd Sleena bootleg B and BA | Yes | |
 | [Xevious](https://github.com/MiSTer-devel/Arcade-Xevious_MiSTer) | Super Xevious | No | |
