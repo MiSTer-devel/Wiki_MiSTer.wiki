@@ -29,6 +29,7 @@
 | [Colour Genie EG2000](https://github.com/MiSTer-devel/EG2000_MiSTer) |eg2000| No | |
 | [Commodore 16, Plus/4](https://github.com/MiSTer-devel/C16_MiSTer) |C16| No | |
 | [Commodore 64, Ultimax](https://github.com/MiSTer-devel/C64_MiSTer) |C64| Yes | |
+| [Commodore 128](https://github.com/MiSTer-devel/C128_MiSTer) |C128| Yes | |
 | [Commodore Amiga](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer) |Amiga| Yes | |
 | [Commodore PET](https://github.com/MiSTer-devel/PET2001_MiSTer) |PET2001| No | |
 | [Commodore VIC-20](https://github.com/MiSTer-devel/VIC20_MiSTer) |VIC20| No | |
