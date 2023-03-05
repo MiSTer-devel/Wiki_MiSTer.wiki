@@ -15,6 +15,7 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | [Color Computer 2](https://github.com/MiSTer-devel/CoCo2_MiSTer) | 43 | Yes | |
 | [Color Computer 3](https://github.com/MiSTer-devel/CoCo3_MiSTer) | 115 | Yes | |
 | [Commodore 64](https://github.com/MiSTer-devel/C64_MiSTer) | 63 | Yes | |
+| [Commodore 128](https://github.com/MiSTer-devel/C128_MiSTer) | 63 | Yes | |
 | [Commodore Amiga](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer) | 57 | Yes | |
 | [Electronika BK0011M](https://github.com/MiSTer-devel/BK0011M_MiSTer) | 96 | Yes | |
 | [IBM PC/XT](https://github.com/MiSTer-devel/PCXT_MiSTer) | 50 | Yes | |
