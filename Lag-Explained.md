@@ -52,7 +52,7 @@ To set a higher USB polling rate, you need to go to the "linux" subdirectory on 
 ```bash
 v=loglevel=4 usbhid.jspoll=1 xpad.cpoll=1
 ```
-**loglevel**: 4 is the default value. You can set this to 9 to get debugging messages with dmesg command via [SSH](/MiSTer-devel/Main_MiSTer/wiki/Network-access). If you just want to know which values of usbhid.jspoll and xpad.cpoll are applied to your controller, there are easier ways to achieve this (see below).
+**loglevel**: 4 is the default value. You can set this to 9 to get debugging messages with dmesg command via [SSH](/MiSTer-devel/Wiki_MiSTer/wiki/Network-access). If you just want to know which values of usbhid.jspoll and xpad.cpoll are applied to your controller, there are easier ways to achieve this (see below).
 
 **usbhid.jspoll**: specifies the interval for USB HID controllers, usually DirectInput.
 
