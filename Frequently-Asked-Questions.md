@@ -85,13 +85,13 @@ Yes, please refer to [this page](Selecting-Input-Devices).
 ## What are the USB controller options?
 
 Almost any controller that uses USB will work with MiSTer. You can also use a Bluetooth or 2.4ghz USB adapter for wireless. To reduce input latency USB may be overclocked which works with some controllers. For more information, check the links below:
-* [USB overclock instructions](https://github.com/MiSTer-devel/Main_MiSTer/wiki/lag-explained#input-lag)
+* [USB overclock instructions](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/lag-explained#input-lag)
 * [USB controller performance data](https://docs.google.com/spreadsheets/d/1-3dIE-YI5f7Ct2qzDZZrcqRqFYCy1Y-8hjPw6PmmhE0)
 * [USB DaemonBite](https://github.com/MickGyver/DaemonBite-Retro-Controllers-USB) (known fast controller adapters): 
 
 ## Can I increase the polling rate of my USB controller to improve input latency?
 
-Yes, you can. [See here](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Lag-Explained#input-lag).
+Yes, you can. [See here](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Lag-Explained#input-lag).
 
 ## Do I need the official USB Hub Add-On Board?
 
@@ -119,11 +119,11 @@ No. You can use an HDMI to VGA adapter to do it instead. See [Direct Video](Dire
 
 ## Is MiSTer hard to set up? Is it really only for technical people who like to tinker?
 
-No and no, but those who enjoy tinkering can get a lot extra out of their MiSTer if they wish. The minimum setup only requires attaching a memory board to a DE-10 Nano and making an SD card. See [this Setup Guide](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Setup-Guide).
+No and no, but those who enjoy tinkering can get a lot extra out of their MiSTer if they wish. The minimum setup only requires attaching a memory board to a DE-10 Nano and making an SD card. See [this Setup Guide](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Setup-Guide).
 
 ## Which cores require SDRAM?
 
-You can find the updated list at the [Cores-that-use-SDRAM](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Cores-that-use-SDRAM) section.
+You can find the updated list at the [Cores-that-use-SDRAM](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Cores-that-use-SDRAM) section.
 
 ## Why does the NES core require an SDRAM add-on board when the Genesis core does not?
 The Genesis has graphics RAM and stores data that is copied from the cartridge ROM. The NES does not do this, and typically accesses the ROM directly for the data which requires much tighter timings. Using the SDRAM board on the NES core allows meeting these timing requirements.
