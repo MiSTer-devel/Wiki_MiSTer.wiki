@@ -61,7 +61,7 @@
 
 ## GPIO
 ### RTC
-See: [Cores supporting RTC](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Cores-supporting-RTC)
+See: [Cores supporting RTC](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Cores-supporting-RTC)
 
 ### Solar Sensor
 [Gameboy Advance](https://github.com/MiSTer-devel/GBA_MiSTer)
@@ -247,15 +247,15 @@ See: [Cores supporting RTC](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Cor
 <p/>
 
 # Features
-See: [SYS HPS IO](https://github.com/MiSTer-devel/Main_MiSTer/wiki/SYS---HPS-IO) for ARM <-> FPGA communication details.
+See: [SYS HPS IO](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/SYS---HPS-IO) for ARM <-> FPGA communication details.
 ## ADC
-See: [Cores Supporting ADC](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Cores-Supporting-ADC)
+See: [Cores Supporting ADC](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Cores-Supporting-ADC)
 
 ## Audio Filters in Menu
 [Sega Genesis](https://github.com/MiSTer-devel/Genesis_MiSTer)
 
 ## Controllers - Original Console Controllers
-See SNAC: [User Port (Serial IO)](https://github.com/MiSTer-devel/Main_MiSTer/wiki/User-Port-(Serial-IO))
+See SNAC: [User Port (Serial IO)](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/User-Port-(Serial-IO))
 
 ## DIP Switches in Menu
 Many Arcade Games
@@ -268,7 +268,7 @@ Many Arcade Games
 [Gameboy](https://github.com/MiSTer-devel/Gameboy_MiSTer)
 
 ## Secondary SD Card
-See: [Secondary SD card](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Secondary-SD-card)
+See: [Secondary SD card](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Secondary-SD-card)
 
 ## Gameboy Link Port via USERIO
 [Gameboy](https://github.com/MiSTer-devel/Gameboy_MiSTer)
@@ -312,7 +312,7 @@ See: [Secondary SD card](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Second
 [NES](https://github.com/MiSTer-devel/NES_MiSTer)
 
 ## SDRAM
-See: [Cores that use SDRAM](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Cores-that-use-SDRAM)
+See: [Cores that use SDRAM](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Cores-that-use-SDRAM)
 
 ## Speech
 [Arcade - Bagman](https://github.com/MiSTer-devel/Arcade-Bagman_MiSTer)
