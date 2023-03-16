@@ -71,7 +71,7 @@ necessary MiSTer files onto it. When it's done it will reboot your DE10-nano
 and you will be greeted by the MiSTer menu.
 
 Connect a keyboard to your DE10-nano and hit F12 to open the menu. Through
-the Scripts section you can configure [WiFi](https://github.com/MiSTer-devel/Main_MiSTer/wiki/WiFi-setup) and update your MiSTer.
+the Scripts section you can configure [WiFi](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/WiFi-setup) and update your MiSTer.
 
 
 _Note: From powering on the DE10-nano and getting to the MiSTer menu should not
@@ -248,7 +248,7 @@ Connect the DE10-Nano board via HDMI to a monitor and via USB-OTG adapter to a k
 
 To get the most out of your MiSTer don't forget to (at least) check out the following pages:
 - [Configuration Files](Configuration-Files)
-- [Video Filters](https://github.com/MiSTer-devel/Main_MiSTer/wiki/HDMI-Scaler-Custom-Filter-Coefficients)
+- [Video Filters](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/HDMI-Scaler-Custom-Filter-Coefficients)
 - [Input devices](Input-devices)
 
 # Additional notes
