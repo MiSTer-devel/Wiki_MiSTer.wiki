@@ -9,13 +9,13 @@ Some disclaimers:
 -Before buying something (cable, adapter, etc) make sure you read sellers' product description and double check it is applicable in your particular scenario.  
 
 ### Table of contents
-[1. CONNECTING TO RGB / COMPONENT / VGA capable sets](https://github.com/MiSTer-devel/Main_MiSTer/wiki/MiSTer-CRT-Guide#connecting-to-rgb--component--vga-capable-sets)  
-[2. CONNECTING TO COMPOSITE / S-VIDEO capable sets](https://github.com/MiSTer-devel/Main_MiSTer/wiki/MiSTer-CRT-Guide#connecting-to-composite--s-video)  
-[3. MISTER INI SETTINGS](https://github.com/MiSTer-devel/Main_MiSTer/wiki/MiSTer-CRT-Guide#misterini-settings)  
-[4. CORE OSD SETTINGS](https://github.com/MiSTer-devel/Main_MiSTer/wiki/MiSTer-CRT-Guide#core-osd-settings)  
-[5. CUSTOM VIDEO MODES](https://github.com/MiSTer-devel/Main_MiSTer/wiki/MiSTer-CRT-Guide#custom-video-modes)  
-[6. F.A.Q.](https://github.com/MiSTer-devel/Main_MiSTer/wiki/MiSTer-CRT-Guide#faq)  
-[7. REMAINING CORE PROBLEMS](https://github.com/MiSTer-devel/Main_MiSTer/wiki/MiSTer-CRT-Guide#remaining-core-problems)
+[1. CONNECTING TO RGB / COMPONENT / VGA capable sets](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/MiSTer-CRT-Guide#connecting-to-rgb--component--vga-capable-sets)  
+[2. CONNECTING TO COMPOSITE / S-VIDEO capable sets](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/MiSTer-CRT-Guide#connecting-to-composite--s-video)  
+[3. MISTER INI SETTINGS](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/MiSTer-CRT-Guide#misterini-settings)  
+[4. CORE OSD SETTINGS](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/MiSTer-CRT-Guide#core-osd-settings)  
+[5. CUSTOM VIDEO MODES](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/MiSTer-CRT-Guide#custom-video-modes)  
+[6. F.A.Q.](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/MiSTer-CRT-Guide#faq)  
+[7. REMAINING CORE PROBLEMS](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/MiSTer-CRT-Guide#remaining-core-problems)
 
 
 ## CONNECTING TO RGB / COMPONENT / VGA capable sets
@@ -49,7 +49,7 @@ As of May 2022 the [Ultimatemister shop](https://ultimatemister.com/product/scar
 A standard VGA to Component cable should be enough
 
 * consumer TVs (15kHz) with YPbPr component (via Direct Video)   
-This will require cable modifications, to add Sync on Green (SoG). Please read more here: [Wiki](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Direct-Video#setup-for-ypbpr-signals) / [forum](https://misterfpga.org/viewtopic.php?f=33&t=1471)
+This will require cable modifications, to add Sync on Green (SoG). Please read more here: [Wiki](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Direct-Video#setup-for-ypbpr-signals) / [forum](https://misterfpga.org/viewtopic.php?f=33&t=1471)
 
 * VGA monitors (31Khz)
 A standard VGA – VGA cable should be enough.
@@ -129,7 +129,7 @@ These requirements are for cores that natively output s-video / composite direct
 
 #### Using Direct Video
 **Configuration Requirements**   
-- A Sync On Green Circuit is Required. Please read more here: [Wiki](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Direct-Video#setup-for-ypbpr-signals "Wiki")
+- A Sync On Green Circuit is Required. Please read more here: [Wiki](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Direct-Video#setup-for-ypbpr-signals "Wiki")
 - Enable S-Video in the core menu
 
 **INI Settings**   
@@ -143,13 +143,13 @@ More info & updates: [Twitter](https://twitter.com/MikeSimone3) / [Github](https
 ## MISTER.INI SETTINGS
 Listed here are some other mister.ini settings which might be useful when dealing with CRTs. Mister.ini can be found in the "media/fat/"directory of your SD card. Please refer to the linked Wiki pages for their parameters and more details.
 
-[`[core name]`](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Configuration-Files#adding-core-specific-settings) – eg [ao486]
+[`[core name]`](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Configuration-Files#adding-core-specific-settings) – eg [ao486]
 Useful for setting core-specific variables. Any settings below these tags will ignore the ones under the main [mister] tag. Not needed in most cases. Put at the end of mister.ini
 
-[`hdmi_limited`](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Configuration-Files#hdmi_limited) - used for Direct Video, when there's a possibility that your adapter  might have a limited colour range.
+[`hdmi_limited`](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Configuration-Files#hdmi_limited) - used for Direct Video, when there's a possibility that your adapter  might have a limited colour range.
 
 
-`vsync_adjust`,`vga_scaler`, `vscale_mode`, `video_mode` - these settings are ignored by the native analog output, and used only when the scaler is active. See [Custom Video Modes](https://github.com/MiSTer-devel/Main_MiSTer/wiki/_new#custom-video-modes)
+`vsync_adjust`,`vga_scaler`, `vscale_mode`, `video_mode` - these settings are ignored by the native analog output, and used only when the scaler is active. See [Custom Video Modes](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/_new#custom-video-modes)
 
 ## CORE OSD SETTINGS 
 *This section needs expanding.*  
@@ -168,10 +168,10 @@ The **global Video settings** from Video Processing are mostly dedicated to HDMI
 While most of MiSTer's cores work very well with CRTs natively, and display the same image as original hardware, there are some cases when using custom modelines might be beneficial. For example, displaying 31kHz cores on 15kHz sets, or slightly adjusting output of cores such as NeoGeo.
 These modelines have to be calculated individually and entered in mister.ini after a core-specific tag (eg [ao486]) using `video_mode` setting.
 
-Please note that when using them, you might also need to correct some of the cores' video-related OSD settings. Usually it's `Aspect Ratio` and/or `Scaling` that needs adjusting. Also, they won't work with Direct Video, for that you'd need to add a device/mod with HV Sync combiner, like one of the VGA2SCART adapters [mentioned above.](https://github.com/MiSTer-devel/Main_MiSTer/wiki/MiSTer-CRT-Guide#cables)
+Please note that when using them, you might also need to correct some of the cores' video-related OSD settings. Usually it's `Aspect Ratio` and/or `Scaling` that needs adjusting. Also, they won't work with Direct Video, for that you'd need to add a device/mod with HV Sync combiner, like one of the VGA2SCART adapters [mentioned above.](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/MiSTer-CRT-Guide#cables)
 
 ### CRT MODELINE HOW-TO
-For more information on how to create custom modelines please refer to [Thorr's CRT modeline creation guide](https://github.com/MiSTer-devel/Main_MiSTer/wiki/THORR%E2%80%99S-CRT-MODELINE-CREATION-GUIDE), as well as [Shogun's forum thread](https://misterfpga.org/viewtopic.php?t=3249).  
+For more information on how to create custom modelines please refer to [Thorr's CRT modeline creation guide](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/THORR%E2%80%99S-CRT-MODELINE-CREATION-GUIDE), as well as [Shogun's forum thread](https://misterfpga.org/viewtopic.php?t=3249).  
 
 ### EXAMPLE MODELINES
 Below are modelines which have been tested and confirmed to be working. That does not mean that they necessarily will work on your set though. If a modeline does not work you can try another one, if there are available alternatives, and if not, try to make one yourself or adjust the existing ones by using the [calculators](https://misterfpga.org/viewtopic.php?t=3249). You can also experiment with `vsync_adjust` in  such cases.
@@ -314,8 +314,8 @@ Official cores listed in this section should be able in theory to output 15 kHz 
 * BBC Micro - problems with Component output? Also, possible problems with multi-resolution games.  
 * Galaxija  
 * Orao  
-* PC-88 - no native 15kHz at the moment but it's possible to use modelines to display at least some games properly. See [Custom Video Modes/PC-88](https://github.com/MiSTer-devel/Main_MiSTer/wiki/MiSTer-CRT-Guide/_edit#pc-8801) section  
-* X68000 similar to PC-88, see [Custom Video Modes/X68000](https://github.com/MiSTer-devel/Main_MiSTer/wiki/MiSTer-CRT-Guide/_edit#x68000) section  
+* PC-88 - no native 15kHz at the moment but it's possible to use modelines to display at least some games properly. See [Custom Video Modes/PC-88](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/MiSTer-CRT-Guide/_edit#pc-8801) section  
+* X68000 similar to PC-88, see [Custom Video Modes/X68000](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/MiSTer-CRT-Guide/_edit#x68000) section  
 * (to be confirmed) - the image on VGA monitors might be possibly dimmer via I/O board. [forum thread](https://misterfpga.org/viewtopic.php?p=2274#p2274)
 
 
