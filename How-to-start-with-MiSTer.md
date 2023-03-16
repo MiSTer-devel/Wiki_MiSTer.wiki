@@ -1,5 +1,5 @@
 ## Requirements
-In order to get started with the MiSTer platform, there are a few things that will be required. Optional [addons](https://github.com/MiSTer-devel/Main_MiSTer/wiki/How-to-get-your-own-addon-boards) are also available but for the bare minimum setup, you will need the following items:
+In order to get started with the MiSTer platform, there are a few things that will be required. Optional [addons](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/How-to-get-your-own-addon-boards) are also available but for the bare minimum setup, you will need the following items:
 
 * [DE10-Nano Board](How-to-start-with-MiSTer#1-de10-nano-board) with supplied power supply and SD card. (required)
 * [USB OTG connector or OTG USB hub](How-to-start-with-MiSTer#2-usb-connection)(required)
@@ -8,7 +8,7 @@ In order to get started with the MiSTer platform, there are a few things that wi
 * Network Connection (recommended for initial setup and updates) 
 * Micro SD card reader (required for initial setup)
 * [Cooling](How-to-start-with-MiSTer#3-cooling) (recommended)
-* [Upgraded power supply](https://github.com/MiSTer-devel/Main_MiSTer/wiki/How-to-start-with-MiSTer#4-upgraded-power-supply-recommended) (recommended for users using the USB hub and lots of power hungry devices)
+* [Upgraded power supply](How-to-start-with-MiSTer#4-upgraded-power-supply-recommended) (recommended for users using the USB hub and lots of power hungry devices)
 
 ## 1. DE10-Nano board
 The heart and engine of the whole platform is the **Terasic DE10-Nano** development board, made in Taiwan.<br>Please see an important update from Terasic regarding use of MiSTer on their DE10-Nano board here: https://misterfpga.org/viewtopic.php?t=2786
@@ -39,7 +39,7 @@ A basic USB 2.0 hub, or one with external power would be a good idea both to eli
 These hubs are designed to connect directly to the micro-USB OTG port and require less inter-connection cables. Such hubs are also available on eBay/Aliexpress.
 
 ### USB option 3:
-**[USB hub daughter board.](https://github.com/MiSTer-devel/Main_MiSTer/wiki/USB-Hub-daughter-board)** 
+**[USB hub daughter board.](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/USB-Hub-daughter-board)** 
 
 You can assemble or purchase this board that provides 7 USB ports available to the MiSTer system.
 
@@ -57,7 +57,7 @@ The height of the heatsink should be no more than 10mm if an I/O board is used b
 
 Some large cores such as ao486 and Minimig are sensitive to FPGA chip temperature and become unstable if it becomes too hot. So active cooling, in addition to passive cooling, is recommended for stability. 
 
-If you're building or purchasing an [I/O board](https://github.com/MiSTer-devel/Main_MiSTer/wiki/IO-Board), they are designed for a 40mm x 40mm fan. Assembled I/O boards should already have a fan installed. 
+If you're building or purchasing an [I/O board](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/IO-Board), they are designed for a 40mm x 40mm fan. Assembled I/O boards should already have a fan installed. 
 
 If you do not use any I/O boards then you are free to choose any fan, but bear in mind that you should only use the 5V line from the Terasic DE10-Nano board to drive a 5V fan. (The DE10-Nano's 9V line is deliberately hidden by the MiSTer I/O board to prevent any possibility of accidentally shorting it to any other signals.) You may also consider a larger 12V fan, they should work but spin slower and still provide good airflow. (Do note that popular Noctua fans may not spin up when undervolted). 
 
