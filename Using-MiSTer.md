@@ -1,4 +1,4 @@
-So, you've got your MiSTer and followed the [Setup Guide](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Setup-Guide), now what?
+So, you've got your MiSTer and followed the [Setup Guide](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Setup-Guide), now what?
 
 Let's get you more familiar with what you can do!
 
@@ -56,7 +56,7 @@ Ok, you're updated, now what?
 
 Now you need to setup your MiSTer to receive files. Why, you may ask? You don't want to have to remove and put in the MicroSD every time you want to send ROMs to it do you? That can wear out the DE-10 Nano's MicroSD slot.
 
-There are multiple methods of transferring files to the MiSTer. FTP can be turned on with the FTP script, so the MiSTer can serve as an FTP server waiting for an FTP client like FileZilla to connect to it. If SSH is turned on (using the ssh script that the updater should have downloaded), you can use a file transfer client capable of sending files via the SCP protocol like WinSCP. If you [turn on your MiSTer's Samba Server](https://github.com/MiSTer-devel/Main_MiSTer/wiki/Samba), then you can open up the MiSTer's storage directly from Windows File Explorer by typing `\\mister` in the address bar and pressing enter.
+There are multiple methods of transferring files to the MiSTer. FTP can be turned on with the FTP script, so the MiSTer can serve as an FTP server waiting for an FTP client like FileZilla to connect to it. If SSH is turned on (using the ssh script that the updater should have downloaded), you can use a file transfer client capable of sending files via the SCP protocol like WinSCP. If you [turn on your MiSTer's Samba Server](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Samba), then you can open up the MiSTer's storage directly from Windows File Explorer by typing `\\mister` in the address bar and pressing enter.
 
 **Important note:** 
 When you are connecting via SSH or using the linux terminal from the MiSTer itself, the MiSTer "root" directory that is often brought up in this wiki is located in `/media/fat/`. So if the wiki refers to the `/games/` folder, that means on the MiSTer that is located in `/media/fat/games/`. If you are reading the MicroSD on your Windows PC with an adapter, or are connecting via SAMBA, then you will start in this root MiSTer folder `/media/fat` and not be able to go up any levels. This is normal.
@@ -79,7 +79,7 @@ Some cores require boot.rom's and bios.roms, and other kinds of prerequisite fil
 
 If you are using a usb gamepad or something similar, you will need to configure your input mapping. Press F12 once or twice until you see an option to `Define joystick buttons`, and select that option. Follow the on-screen prompts, skip anything that isn't relevant to your particular controller with the spacebar or the addon board's user button. If you make a mistake, don't worry, you can start over from the beginning. 
 
-For more details on how to configure your joysticks: https://github.com/MiSTer-devel/Main_MiSTer/wiki/Main-Joystick-Mapping
+For more details on how to configure your joysticks: https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Main-Joystick-Mapping
 
 ## Play The Game!
 
