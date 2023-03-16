@@ -112,7 +112,7 @@ end
 * **year**: This indicates the year the game was released. The format is YYYY and the value should be taken from MAME.
 * **manufacturer**: This indicates the manufacturer of the game. The value should be taken from MAME.
 * **rbf**: This indicates the filename (sans path and extension) of the core that should be used to run the game.
-* **buttons**: This indicates the default button mapping for the game. As the name implies, it only implies to buttons, not to directional controls. The **names** attribute specifies how the buttons are called in the MiSTer OSD while the **default** attribute specifies how the buttons are mapped to the virtual [MiSTer gamepad](/MiSTer-devel/Main_MiSTer/wiki/Main-Joystick-Mapping#mister-gamepad).
+* **buttons**: This indicates the default button mapping for the game. As the name implies, it only implies to buttons, not to directional controls. The **names** attribute specifies how the buttons are called in the MiSTer OSD while the **default** attribute specifies how the buttons are mapped to the virtual [MiSTer gamepad](/MiSTer-devel/Wiki_MiSTer/wiki/Main-Joystick-Mapping#mister-gamepad).
 * **switches**: This is to define the dip switches present on the arcade board. As this is a bit more complex, there is a [specific section](#Dip-Switches) for it below.
 * **nvram**: This tells MiSTer to save the NVRAM data on Save Settings in the OSD. If an NVRAM was saved, it will be sent to the core as well
 * **romstruct**: This is to give information about the rom structure, how the rom memory is mapped. Information contained herein is intended as a comment for other developers and not actually used by MiSTer.
