@@ -34,7 +34,7 @@ and uncomment all of the lines that start with `deb-src` to allow linux to use t
   sudo apt-get build-dep linux
 
 
-Install the arm cross compilation toolchain (as described here: [https://github.com/MiSTer-devel/Main_MiSTer/wiki/ARM-cross-compiling]):
+Install the arm cross compilation toolchain (as described here: [https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/ARM-cross-compiling]):
  wget -c https://releases.linaro.org/components/toolchain/binaries/6.5-2018.12/arm-linux-gnueabihf/gcc-linaro-6.5.0-2018.12-x86_64_arm-linux-gnueabihf.tar.xz
 Unpack to /opt
  cat gcc-linaro-6.5.0-2018.12-x86_64_arm-linux-gnueabihf.tar.xz | sudo bash -c 'cd /opt ; tar xJ'
