@@ -90,6 +90,7 @@ FPGA Cores
 * [Compiling the Linux Kernel for MiSTer](Compiling-the-Linux-kernel-for-MiSTer)
 * [Compiling the u-boot boot loader for MiSTer](Compiling-the-boot-loader-for-MiSTer)
 * [Core Component & Feature Usage](Core-Component-&-Feature-Usage)
+* [DDR Usage](DDR-Usage)
 * [Analog Simulation](Analog-Simulation)
    * [MiSTer Discrete](https://github.com/jopdorp/MiSTer-Discrete)
    * [Developer Journey: Head On](Developer-journey%3A-Implementing-the-Head-On-sound-PCB)
