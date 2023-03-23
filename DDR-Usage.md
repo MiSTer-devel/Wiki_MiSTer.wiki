@@ -10,9 +10,9 @@ If you indicate a burst, you should only use straight powers of 2 and must keep 
 
 The DDR address is only checked upon at the beginning of each burst. You do not need to update it during the burst. Indeed, updating it may break something.
 
-The DDR interface sports an 8-byte data bus (64 bits). The recommended way to write the address bus is thus **addr[31:3]** in order to significy that the lower bits **[2:0]** come from the byte enable mask *be*.
+The DDR interface sports an 8-byte data bus (64 bits). The recommended way to write the address bus is thus **addr[31:3]** in order to signify that the lower bits **[2:0]** come from the byte enable mask *be*.
 
-As the DDR memory is shared, writting to some regions will crash the linux subsystem. Setting the 4 top address bits to **4'd3** is recommended.
+As the DDR memory is shared, writing to some regions will crash the linux subsystem. Setting the 4 top address bits to **4'd3** is recommended.
 
 While testing a new DDR interface, it is likely that the Avalon DDR controller gets stuck for the reasons above. Thus, during development, it will often be necessary to power cycle the MiSTer to reset the controller.
 
@@ -20,6 +20,6 @@ While testing a new DDR interface, it is likely that the Avalon DDR controller g
 
 The DDR is typically used in these scenarios
 
-1. Fast load of game images: linux loads the data into the DDR and the core gets it from there directly. The NeoGeo core and JOTEGO's CPS cores use this feature
-2. Rotation frame buffer: in order to rotate vertical arcade games on HDMI, a frame buffer is used.
+1. Fast load of game images: linux loads the data into the DDR and the core loads it into SDRAM from there directly. The NeoGeo core and JOTEGO's CPS cores use this feature. [Example DDRAM module used in the NeoGeo core for reference](https://github.com/MiSTer-devel/NeoGeo_MiSTer/blob/master/rtl/mem/ddram.sv)
+2. Rotation frame buffer: in order to rotate vertical arcade games on HDMI, a frame buffer is used. With the MiSTer FPGA template being used, you can set this up by enabling the use of the framebuffer in the QSF file, instantiating the screen_rotate module from /sys/ into the top-level emu module, and wiring up the `no_rotate`, `rotate_ccw` and `flip` signals similar to the following examples from the Joust2 core --> [1](https://github.com/MiSTer-devel/Arcade-Joust2_MiSTer/blob/master/Arcade-Joust2.sv#L215) - [2](-devel/Arcade-Joust2_MiSTer/blob/master/Arcade-Joust2.sv#L260) - [3](https://github.com/MiSTer-devel/Arcade-Joust2_MiSTer/blob/master/Arcade-Joust2.sv#L347-L351) - [4](https://github.com/MiSTer-devel/Arcade-Joust2_MiSTer/blob/master/Arcade-Joust2.qsf#L56)
 3. System frame buffer: some arcade games require a frame buffer by design either for the whole image or just for the sprites. An example is JOTEGO's Out Run core.
