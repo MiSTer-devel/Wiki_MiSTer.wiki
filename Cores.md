@@ -140,7 +140,7 @@
 | [Bally Midway MCR-Monoboard](https://github.com/MiSTer-devel/Arcade-MCR3Mono_MiSTer) | Demolition Derby, Max RPM, Power Drive, Rampage, Sarge, Star Guards | Yes | |
 | [Bally Midway MCR-Scroll](https://github.com/MiSTer-devel/Arcade-MCR3Scroll_MiSTer) | Crater Rider, Spy Hunter, Turbo Tag | Yes | |
 | [Bank Panic!](https://github.com/MiSTer-devel/Arcade-BankPanic_MiSTer) | | No | |
-| [BattleZone](https://github.com/MiSTer-devel/Arcade-BattleZone_MiSTer) | | No | |
+| [BattleZone](https://github.com/MiSTer-devel/Arcade-BattleZone_MiSTer) | Red Baron, Bradley Trainer | No | |
 | [Berzerk](https://github.com/MiSTer-devel/Arcade-Berzerk_MiSTer) | | No | |
 | [Black Widow](https://github.com/MiSTer-devel/Arcade-BlackWidow_MiSTer) | Gravitar, Lunar Battle | No | |
 | [Blockade](https://github.com/MiSTer-devel/Arcade-Blockade_MiSTer) | CoMotion, Hustle, Blasto | No | |
