@@ -170,6 +170,7 @@
 | [Express Raider](https://github.com/MiSTer-devel/Arcade-ExpressRaider_MiSTer) | Western Express | No | |
 | [Finalizer - Super Transformation](https://github.com/MiSTer-devel/Arcade-Finalizer_MiSTer) | | No | |
 | [Food Fight](https://github.com/MiSTer-devel/Arcade-FoodFight_MiSTer) | | No | |
+| [Freeze](https://github.com/MiSTer-devel/Arcade-Freeze_MiSTer) | Freeze, Jack the Giantkiller, Zzyzzyxx, Super Casino, Tri-Pool | No | |
 | [Frenzy](https://github.com/MiSTer-devel/Arcade-Frenzy_MiSTer) | | No | |
 | [Galaga](https://github.com/MiSTer-devel/Arcade-Galaga_MiSTer) | | No | |
 | [Galaxian](https://github.com/MiSTer-devel/Arcade-Galaxian_MiSTer) | Azurian Attack, Black Hole, Catacomb, Clean Sweep, Devil Fish, King And Balloon, Lucky Today, Moon Cresta, Mr. Do's Nightmare, Omega, Orbitron, Pisces, UniWar S, Victory, War of the Bugs | No | |
