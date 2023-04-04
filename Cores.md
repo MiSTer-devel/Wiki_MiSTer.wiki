@@ -155,6 +155,7 @@
 | [Chameleon](https://github.com/MiSTer-devel/Arcade-Chameleon_MiSTer) | | No | |
 | [Computer Space](https://github.com/MiSTer-devel/Arcade-ComputerSpace_MiSTer) | | No | |
 | [Congo Bongo](https://github.com/MiSTer-devel/Arcade-CongoBongo_MiSTer) | | No | |
+| [Cosmic Guerilla](https://github.com/MiSTer-devel/Arcade-CosmicGuerilla_MiSTer) | | Yes | |
 | [Crazy Balloon](https://github.com/MiSTer-devel/Arcade-CrazyBalloon_MiSTer) | | No | |
 | [Crazy Climber](https://github.com/MiSTer-devel/Arcade-CrazyClimber_MiSTer) | | No | |
 | [Crazy Kong](https://github.com/MiSTer-devel/Arcade-CrazyKong_MiSTer) | Crazy Kong Part II | No | |
