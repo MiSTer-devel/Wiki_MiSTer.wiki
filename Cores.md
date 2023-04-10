@@ -78,6 +78,7 @@
 | [Atari Lynx](https://github.com/MiSTer-devel/AtariLynx_MiSTer) |AtariLynx| Yes | |
 | [AY-3-8500 (Pong-on-a-chip)](https://github.com/MiSTer-devel/AY-3-8500-MiSTer) |AY-3-8500| No | |
 | [Bally Astrocade](https://github.com/MiSTer-devel/Astrocade_MiSTer) |Astrocade| No | |
+| [Bandai Super Vision 8000](https://github.com/MiSTer-devel/Super_Vision_8000_MiSTer) |SuperVision8000| No | |
 | [BBC Bridge Companion](https://github.com/MiSTer-devel/BBCBridgeCompanion_MiSTer) |BBCBridgeCompanion| No | |
 | [Casio PV-1000](https://github.com/MiSTer-devel/Casio_PV-1000_MiSTer) |Casio_PV-1000| No | |
 | [ColecoVision, SG-1000](https://github.com/MiSTer-devel/ColecoVision_MiSTer) |Coleco| Yes | |
@@ -94,6 +95,7 @@
 | [Magnavox Odyssey²](https://github.com/MiSTer-devel/Odyssey2_MiSTer) |ODYSSEY2| No | |
 | [Neo Geo MVS/AES](https://github.com/MiSTer-devel/NeoGeo_MiSTer) |NEOGEO| Yes | |
 | [Nintendo Entertainment System (NES)](https://github.com/MiSTer-devel/NES_MiSTer) |NES| Yes | |
+| [Nichibutsu My Vision](https://github.com/MiSTer-devel/MyVision_MiSTer) |MyVision| No | |
 | [PlayStation (PSX)](https://github.com/MiSTer-devel/PSX_MiSTer) |PSX| Yes | |
 | [Pokémon Mini](https://github.com/MiSTer-devel/PokemonMini_MiSTer) |PokemonMini| Yes | |
 | [Sega 32X](https://github.com/MiSTer-devel/S32X_MiSTer) |S32X| Yes | |
