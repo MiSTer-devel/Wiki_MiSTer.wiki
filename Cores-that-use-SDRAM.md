@@ -68,6 +68,7 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | [Bally Midway MCR-Mono](https://github.com/MiSTer-devel/Arcade-MCR3Mono_MiSTer) | 80 | Yes | |
 | [Bally Midway MCR-Scroll](https://github.com/MiSTer-devel/Arcade-MCR3Scroll_MiSTer) | 80 | Yes | |
 | [Cave](https://github.com/MiSTer-devel/Arcade-Cave_MiSTer) | 96 | Yes | |
+| [Cosmic Guerilla](https://github.com/MiSTer-devel/Arcade-CosmicGuerilla_MiSTer) | 43 | Yes | |
 | [Gauntlet](https://github.com/MiSTer-devel/Arcade-Gauntlet_MiSTer) | 93 | Yes | |
 | [Ikari Warriors](https://github.com/MiSTer-devel/Arcade-IkariWarriors_MiSTer) | 107 | Yes | |
 | [Irem M62](https://github.com/MiSTer-devel/Arcade-IremM62_MiSTer) | 72 | Yes | |
