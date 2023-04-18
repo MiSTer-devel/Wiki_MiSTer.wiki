@@ -73,6 +73,7 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | [Ikari Warriors](https://github.com/MiSTer-devel/Arcade-IkariWarriors_MiSTer) | 107 | Yes | |
 | [Irem M62](https://github.com/MiSTer-devel/Arcade-IremM62_MiSTer) | 72 | Yes | |
 | [Irem M72](https://github.com/MiSTer-devel/Arcade-IremM72_MiSTer) | 96 | Yes | |
+| [Irem M92](https://github.com/MiSTer-devel/Arcade-IremM92_MiSTer) | 120 | Yes | |
 | [Jackal](https://github.com/MiSTer-devel/Arcade-Jackal_MiSTer) | 98 | Yes | |
 | [Moon Patrol](https://github.com/MiSTer-devel/Arcade-MoonPatrol_MiSTer) | 48 | Yes | |
 | [Raizing](https://github.com/MiSTer-devel/Arcade-Raizing_MiSTer) | 95 | Yes | |
