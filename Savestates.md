@@ -29,3 +29,5 @@ After the initial 64 bits of control data, the remaining address space up until 
 ### Data on Disk
 
 The file persisted to disk will be of size `savestate size control value + 2` in 32 bit words, that is, the size of the actual savestate contents, and an extra 64 bits for the control data at the start of the block.
+
+*Written by agg23*
