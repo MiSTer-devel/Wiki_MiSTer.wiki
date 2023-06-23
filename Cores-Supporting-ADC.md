@@ -17,6 +17,7 @@
 * MSX1
 * Ondra SPO 186
 * Oric
+* Sord M5
 * SVI-328
 * TI-99/4A
 * Tesla PMD 85-1
