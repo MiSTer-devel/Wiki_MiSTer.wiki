@@ -97,4 +97,4 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | [SDRAM Board Test](https://github.com/MiSTer-devel/MemTest_MiSTer) | 70-167 | Yes | |
 
 _Note: SDRAM Speed is rounded to the nearest whole number._<br><br>
-†_New cores may have been added after the latest publish date of this article. Be sure to take note of the publish date of the core and this article. Always assume new cores require the SDRAM Add-On Board, unless this article is updated after the publish date of the core._
+†_New cores may have been added after the latest publish date of this article. Be sure to take note of the publish date of the core and this article. Always assume new cores require the SDRAM Add-On Board, unless this article is updated after the publish date of the core. This list contains only Cores that are in the MiSTer-devel repo._
