@@ -51,6 +51,7 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | [Sega CD/Mega-CD](https://github.com/MiSTer-devel/MegaCD_MiSTer) | 107 | Yes | |
 | [Sega Genesis/Mega Drive](https://github.com/MiSTer-devel/Genesis_MiSTer) | 107 | No | Optional<br>Using onboard DDR memory may result in less accurate gameplay |
 | [Sega Master System & Game Gear](https://github.com/MiSTer-devel/SMS_MiSTer) | 54 | Yes | |
+| [Sega Mega Drive/Genesis](https://github.com/MiSTer-devel/MegaDrive_MiSTer) | 107 | Yes | |
 | [Super Game Boy](https://github.com/MiSTer-devel/SGB_MiSTer) | 86 | Yes | |
 | [Super Nintendo<br>Entertainment System (SNES)](https://github.com/MiSTer-devel/SNES_MiSTer) | 86 | Yes | |
 | [TurboGrafx-16/PC Engine](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer) | 86 | No | Optional<br>Using onboard DDR memory may result in less accurate gameplay |
