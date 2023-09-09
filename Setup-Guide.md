@@ -17,7 +17,7 @@ This will be familiar to anyone who's worked with a Raspberry Pi before.
 
 From there, using the built-in scripts, you can configure WiFi
 (or use ethernet out of the box) and run the standard
-[MiSTer Updater script](https://github.com/MiSTer-devel/Updater_script_MiSTer)
+[MiSTer Downloader/Update script](https://github.com/MiSTer-devel/Downloader_MiSTer)
 to get an up to date MiSTer installation.
 
 You can optionally provide custom WiFi and Samba configuration which Mr. Fusion will
