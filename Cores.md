@@ -103,6 +103,7 @@
 | [Sega Genesis/Mega Drive](https://github.com/MiSTer-devel/Genesis_MiSTer) |Genesis| No | |
 | [Sega Master System, Game Gear](https://github.com/MiSTer-devel/SMS_MiSTer) |SMS| Yes | |
 | [Sega Mega Drive/Genesis](https://github.com/MiSTer-devel/MegaDrive_MiSTer) |MegaDrive| Yes | |
+| [Sega Saturn](https://github.com/MiSTer-devel/Saturn_MiSTer) |Saturn| Yes | |
 | [Super Game Boy](https://github.com/MiSTer-devel/SGB_MiSTer) |SGB| Yes | |
 | [Super Nintendo Entertainment System (SNES)](https://github.com/MiSTer-devel/SNES_MiSTer) |SNES| Yes | |
 | [TurboGrafx-16/PC Engine](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer) |TGFX16| No | |
