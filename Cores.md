@@ -266,5 +266,6 @@ Also check the list of [JOTEGO's arcade cores](https://github.com/jotego/jtbin/w
 | [SDRAM board test](https://github.com/MiSTer-devel/MemTest_MiSTer) |MEMTEST| Yes | |
 | [ADC board test](https://github.com/MiSTer-devel/ADCTest_MiSTer) |ADCTest| No | |
 | [Input test](https://github.com/MiSTer-devel/InputTest_MiSTer) |InputTest| No | |
+| [MiSTer Laggy](https://github.com/MiSTer-devel/MiSTerLaggy_MiSTer) |MiSTerLaggy| No | |
 
 <!-- cores_list_end -->
