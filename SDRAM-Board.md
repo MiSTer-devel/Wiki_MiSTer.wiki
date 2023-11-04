@@ -1,4 +1,4 @@
-Actual SDRAM Board Revisions: **XS v2.2** and **XSDS v2.9**
+Actual SDRAM Board Revisions: **XS v2.2** and **XSDS v3.0**
 
 The MiSTer SDRAM Board, although optional, is considered an essential expansion board for the DE10-Nano FPGA board. The [SDRAM is required by most cores](Cores-that-use-SDRAM) of the MiSTer platform.
 
