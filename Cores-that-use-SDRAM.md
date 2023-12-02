@@ -64,6 +64,7 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | Name | SDRAM<br>Speed&nbsp;(MHz) | SDRAM<br>Required? | Comments |
 |:---|:---:|:---:|:---:|
 | [Asteroids Deluxe](https://github.com/MiSTer-devel/Arcade-AsteroidsDeluxe_MiSTer) | 100 | Yes | |
+| [Atari System 1](https://github.com/MiSTer-devel/Arcade-Atari-system1_MiSTer) | 93 | Yes | |
 | [Bally Midway Astrocade](https://github.com/MiSTer-devel/Arcade-Astrocade_MiSTer) | 57 | No | Optional<br>Required for samples in Seawolf II and Gorf (with speech) |
 | [Bally Midway MCR-2](https://github.com/MiSTer-devel/Arcade-MCR2_MiSTer) | 80 | Yes | |
 | [Bally Midway MCR-3](https://github.com/MiSTer-devel/Arcade-MCR3_MiSTer) | 80 | Yes | |
