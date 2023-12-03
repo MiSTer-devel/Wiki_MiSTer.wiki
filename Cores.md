@@ -134,6 +134,7 @@
 | [Arkanoid](https://github.com/MiSTer-devel/Arcade-Arkanoid_MISTer) | | No | |
 | [Asteroids](https://github.com/MiSTer-devel/Arcade-Asteroids_MiSTer) | | No | |
 | [Asteroids Deluxe](https://github.com/MiSTer-devel/Arcade-AsteroidsDeluxe_MiSTer) | | Yes | |
+| [Atari System-1](https://github.com/MiSTer-devel/Arcade-Atari-system1_MiSTer) | Marble Madness, Peter Pack Rat, Indiana Jones, Roadrunner, Road Blasters | Yes | |
 | [Atari Tetris](https://github.com/MiSTer-devel/Arcade-ATetris_MiSTer) | | No | |
 | [Athena](https://github.com/MiSTer-devel/Arcade-Athena_MiSTer) | Fighting Golf | No | |
 | [Bagman / Le Bagnard](https://github.com/MiSTer-devel/Arcade-Bagman_MiSTer) | Botanic, Pickin', Super Bagman, Squash | No | |
