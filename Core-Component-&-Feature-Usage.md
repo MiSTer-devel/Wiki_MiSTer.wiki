@@ -192,6 +192,10 @@ See: [Cores supporting RTC](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Cor
 [Arcade - Burning Rubber](https://github.com/MiSTer-devel/Arcade-BurningRubber_MiSTer)<br/>
 [Arcade - Crazy Climber](https://github.com/MiSTer-devel/Arcade-CrazyClimber_MiSTer)<br/>
 [Arcade - Crazy Kong](https://github.com/MiSTer-devel/Arcade-CrazyKong_MiSTer)<br/>
+[Arcade - Exerion](https://github.com/MiSTer-devel/Arcade-Exerion_MiSTer)<br/>
+[Arcade - Slapfight](https://github.com/MiSTer-devel/Arcade-SlapFight_MiSTer)<br/>
+[Arcade - Performan](https://github.com/MiSTer-devel/Arcade-Performan_MiSTer)<br/>
+[Arcade - Taito System SJ](https://github.com/MiSTer-devel/Arcade-TaitoSystemSJ_MiSTer)<br/>
 
 ## Yamaha
 ### YM2151 (aka JT51)
@@ -238,6 +242,10 @@ See: [Cores supporting RTC](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Cor
 [Arcade - Dottori Kun](https://github.com/MiSTer-devel/Arcade-DottoriKun_MiSTer) T80<br/>
 [Arcade - Frenzy](https://github.com/MiSTer-devel/Arcade-Frenzy_MiSTer) T80<br/>
 [Arcade - Galaga](https://github.com/MiSTer-devel/Arcade-Galaga_MiSTer) T80<br/>
+[Arcade - Exerion](https://github.com/MiSTer-devel/Arcade-Exerion_MiSTer)<br/>
+[Arcade - Slapfight](https://github.com/MiSTer-devel/Arcade-SlapFight_MiSTer)<br/>
+[Arcade - Performan](https://github.com/MiSTer-devel/Arcade-Performan_MiSTer)<br/>
+[Arcade - Taito System SJ](https://github.com/MiSTer-devel/Arcade-TaitoSystemSJ_MiSTer)<br/>
 
 ## Simple Logic
 [Arcade - Breakout](https://github.com/MiSTer-devel/Arcade-Breakout_MiSTer) SN74107, SN74153, SN74175, SN74192, SN74193, SN74279, SN7448, SN7474, SN7483, SN7490, SN7493<br/>
