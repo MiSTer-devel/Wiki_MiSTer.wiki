@@ -173,7 +173,7 @@
 | [Donkey Kong Junior / Donkey Kong Jr.](https://github.com/MiSTer-devel/Arcade-DonkeyKongJunior_MiSTer) | | No | |
 | [Dottori-Kun](https://github.com/MiSTer-devel/Arcade-DottoriKun_MiSTer) | Dottori-Man Jr | No | |
 | [Exerion](https://github.com/MiSTer-devel/Arcade-Exerion_MiSTer) | | No | |
-| [Exidy2](https://github.com/MiSTer-devel/Arcade-Exidy2_MiSTer) | | No | |
+| [Exidy2](https://github.com/MiSTer-devel/Arcade-Exidy2_MiSTer) | TARG, Spectar, Venture, Mouse Trap, Pepper II | No | |
 | [Express Raider](https://github.com/MiSTer-devel/Arcade-ExpressRaider_MiSTer) | Western Express | No | |
 | [Finalizer - Super Transformation](https://github.com/MiSTer-devel/Arcade-Finalizer_MiSTer) | | No | |
 | [Food Fight](https://github.com/MiSTer-devel/Arcade-FoodFight_MiSTer) | | No | |
