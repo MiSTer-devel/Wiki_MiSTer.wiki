@@ -118,6 +118,7 @@
 | [Arduboy](https://github.com/MiSTer-devel/Arduboy_MiSTer) |Arduboy| No | |
 | [Chess](https://github.com/MiSTer-devel/Chess_MiSTer) |Chess| No | |
 | [CHIP-8](https://github.com/MiSTer-devel/Chip8_MiSTer) |Chip8| No | |
+| [GBMidi](https://github.com/MiSTer-devel/GBMidi_MiSTer) |GBMidi| No | |
 | [Epoch Galaxy II](https://github.com/MiSTer-devel/EpochGalaxy2_MiSTer) |EpochGalaxyII| No | |
 | [Flappy Bird](https://github.com/MiSTer-devel/FlappyBird_MiSTer) |FLAPPY| No | |
 | [Game of Life](https://github.com/MiSTer-devel/Life_MiSTer) |GameOfLife| No | |
