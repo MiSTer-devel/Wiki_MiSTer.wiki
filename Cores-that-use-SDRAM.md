@@ -81,6 +81,7 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | [Moon Patrol](https://github.com/MiSTer-devel/Arcade-MoonPatrol_MiSTer) | 48 | Yes | |
 | [Scramble](https://github.com/MiSTer-devel/Arcade-Scramble_MiSTer) | 98 | Yes | |
 | [Sega System E](https://github.com/MiSTer-devel/SMS_MiSTer) | 54 | Yes | |
+| [Sega VIC Z80](https://github.com/MiSTer-devel/Arcade-SegaVICZ80_MiSTer) | 93 | Yes | |
 | [Sonson](https://github.com/MiSTer-devel/Arcade-Sonson_MiSTer) | 72 | Yes | |
 | [Space Invaders](https://github.com/MiSTer-devel/Arcade-SpaceInvaders_MiSTer) | 80 | Yes | |
 | [Subs](https://github.com/MiSTer-devel/Arcade-Subs_MiSTer) | 48 | Yes | |
