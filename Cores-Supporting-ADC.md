@@ -23,6 +23,7 @@
 * Tesla PMD 85-1
 * ZX-Spectrum
 * ZX-Spectrum Next
+* ZX81
 
 The following are cores that are not officially released for MiSTer but do have ADC support:
 * Spectrum ZX48
