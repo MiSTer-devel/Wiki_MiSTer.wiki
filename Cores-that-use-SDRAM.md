@@ -44,6 +44,7 @@ Here is a thorough list of Cores that may take advantage of or require an SDRAM 
 | [Game Boy Advance](https://github.com/MiSTer-devel/GBA_MiSTer) | 101 | No | Optional<br>Using onboard DDR memory may result in less accurate gameplay<br>If SDRAM is used, it requires up to the 64MB module, depending on the game |
 | [Game Boy Advance 2P](https://github.com/MiSTer-devel/GBA_MiSTer/tree/GBA2P) | 101 | Yes | Requires up to the 128MB module, depending on the game |
 | [Neo Geo MVS/AES](https://github.com/MiSTer-devel/NeoGeo_MiSTer) | 97 | Yes | Requires up to the 128MB module, depending on the game |
+| [Nintendo 64 (N64)](https://github.com/MiSTer-devel/N64_MiSTer) | 63 | Yes | Requires up to the 128MB module, depending on the game |
 | [Nintendo Entertainment<br>System (NES)](https://github.com/MiSTer-devel/NES_MiSTer) | 86 | Yes | |
 | [PlayStation (PSX)](https://github.com/MiSTer-devel/PSX_MiSTer) | 102 | Yes | |
 | [Pokémon Mini](https://github.com/MiSTer-devel/PokemonMini_MiSTer) | 40 | Yes | |
