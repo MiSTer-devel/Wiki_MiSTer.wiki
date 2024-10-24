@@ -224,6 +224,7 @@
 | [Rally-X](https://github.com/MiSTer-devel/Arcade-RallyX_MiSTer) | New Rally-X | No | |
 | [Robotron 2084](https://github.com/MiSTer-devel/Arcade-Robotron_MiSTer) | Alien Arena, Bubbles, Joust, Playball, Sinistar, Splat, Stargate | No | |
 | [Rush'n Attack / Green Beret](https://github.com/MiSTer-devel/Arcade-RushnAttack_MiSTer) | Mr. Goemon | No | |
+| [Salamander](https://github.com/MiSTer-devel/Arcade-Salamander_MiSTer) | | No | |
 | [Scooter Shooter](https://github.com/MiSTer-devel/Arcade-ScooterShooter_MiSTer) | | No | |
 | [Scramble](https://github.com/MiSTer-devel/Arcade-Scramble_MiSTer) | Amidar, Anteater, Armored Car, Battle of Atlantis, Calipso, Dark Planet, The End, Frogger, Lost Tomb, Mars, Mighty Monkey, Minefield, Moon War, Rescue, Speed Coin, Strategy X, Super Cobra, Tazz-Mania, Turtles | Yes | |
 | [Sega/Gremlin VIC Z80 Arcade hardware](https://github.com/MiSTer-devel/Arcade-SegaVICZ80_MiSTer) | Carnival, Pulsar | Yes | |
