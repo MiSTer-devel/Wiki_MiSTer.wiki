@@ -64,6 +64,7 @@
 | [TRS-80 Model 1](https://github.com/MiSTer-devel/TRS-80_MiSTer) |TRS-80| No | |
 | [TSConf](https://github.com/MiSTer-devel/TSConf_MiSTer) |TSConf| Yes | |
 | [Vector-06C](https://github.com/MiSTer-devel/Vector-06C_MiSTer) |VECTOR06| No | |
+| [VT52](https://github.com/MiSTer-devel/VT52_MiSTer) |VT52| No | |
 | [VTech Laser 310](https://github.com/MiSTer-devel/Laser310_MiSTer) |Laser| No | |
 | [ZX Spectrum](https://github.com/MiSTer-devel/ZX-Spectrum_MISTer) |Spectrum| Yes | |
 | [ZX Spectrum Next](https://github.com/MiSTer-devel/ZXNext_MISTer) |ZXNext| Yes | |
