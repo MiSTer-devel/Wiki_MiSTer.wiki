@@ -157,7 +157,7 @@
 | [Bosconian](https://github.com/MiSTer-devel/Arcade-Bosconian_MiSTer) | | No | |
 | [Breakout](https://github.com/MiSTer-devel/Arcade-Breakout_MiSTer) | | No | |
 | [BubSys](https://github.com/MiSTer-devel/Arcade-BubSys_MiSTer) | | Yes | |
-| [BubSysROM](https://github.com/MiSTer-devel/Arcade-BubSysROM_MiSTer) | | Yes | |
+| [BubSysROM](https://github.com/MiSTer-devel/Arcade-BubSysROM_MiSTer) | TwinBee, Gradius, Galactic Warriors | Yes | |
 | [Burger Time](https://github.com/MiSTer-devel/Arcade-BurgerTime_MiSTer) | | No | |
 | [Burnin' Rubber / Car Action](https://github.com/MiSTer-devel/Arcade-BurningRubber_MiSTer) | | No | |
 | [Canyon Bomber](https://github.com/MiSTer-devel/Arcade-CanyonBomber_MiSTer) | | No | |
