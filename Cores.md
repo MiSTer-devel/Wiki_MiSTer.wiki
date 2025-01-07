@@ -156,6 +156,8 @@
 | [Bomb Jack](https://github.com/MiSTer-devel/Arcade-BombJack_MiSTer) | | No | |
 | [Bosconian](https://github.com/MiSTer-devel/Arcade-Bosconian_MiSTer) | | No | |
 | [Breakout](https://github.com/MiSTer-devel/Arcade-Breakout_MiSTer) | | No | |
+| [BubSys](https://github.com/MiSTer-devel/Arcade-BubSys_MiSTer) | | Yes | |
+| [BubSysROM](https://github.com/MiSTer-devel/Arcade-BubSysROM_MiSTer) | | Yes | |
 | [Burger Time](https://github.com/MiSTer-devel/Arcade-BurgerTime_MiSTer) | | No | |
 | [Burnin' Rubber / Car Action](https://github.com/MiSTer-devel/Arcade-BurningRubber_MiSTer) | | No | |
 | [Canyon Bomber](https://github.com/MiSTer-devel/Arcade-CanyonBomber_MiSTer) | | No | |
