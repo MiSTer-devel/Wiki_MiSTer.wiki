@@ -249,6 +249,7 @@
 | [Super Breakout](https://github.com/MiSTer-devel/Arcade-SuperBreakout_MiSTer) | | No | |
 | [Super Locomotive](https://github.com/MiSTer-devel/Arcade-SuprLoco_MiSTer) | | No | |
 | [Taito System SJ](https://github.com/MiSTer-devel/Arcade-TaitoSystemSJ_MiSTer) | Alpine Ski, Bio Attack, Elevator Action, High Way Race, Jungle King, Pirate Pete, Space Cruiser, Space Seeker, Time Tunnel, Water Ski, Wild Western | No | |
+| [Taito F2](https://github.com/MiSTer-devel/Arcade-TaitoF2_MiSTer) | Cameltry, Dino Rex, Don Doko Don, Drift Out, Final Blow, Growl, Gun Frontier, Liquid Kids, Mega Blast, The Ninja Kids, PuLiRuLa, Solitary Fighter, Super Space Invaders '91 | Yes | |
 | [Tank Battalion](https://github.com/MiSTer-devel/Arcade-TankBattalion_MiSTer) | | No | |
 | [Tecmo](https://github.com/MiSTer-devel/Arcade-Tecmo_MiSTer) | Arugosu no Senshi: Legendary Warrior, Rygar: Legendary Warrior, Gemini Wing, Silkworm | Yes | |
 | [TIA-MC1](https://github.com/MiSTer-devel/Arcade-TIAMC1_MiSTer) | Billiard, Gorodki, Konek Gorbunok, Kot-Rybolov, Snezhnaja Koroleva, SOS | No | |
