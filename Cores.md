@@ -84,6 +84,7 @@
 | [Casio PV-1000](https://github.com/MiSTer-devel/Casio_PV-1000_MiSTer) |Casio_PV-1000| No | |
 | [ColecoVision, SG-1000](https://github.com/MiSTer-devel/ColecoVision_MiSTer) |Coleco| Yes | |
 | [Emerson Arcadia 2001](https://github.com/MiSTer-devel/Arcadia_MiSTer) |Arcadia| No | |
+| [Epoch Super Cassette Vision](https://github.com/MiSTer-devel/SuperCassetteVision_MiSTer) |SCV| No | |
 | [Fairchild Channel F](https://github.com/MiSTer-devel/ChannelF_MiSTer) |ChannelF| No | |
 | [Gamate](https://github.com/MiSTer-devel/Gamate_MiSTer) |Gamate| Yes | |
 | [Game & Watch](https://github.com/MiSTer-devel/GnW_MiSTer) |GameNWatch| Yes | |
