@@ -99,6 +99,7 @@
 | [Nintendo 64](https://github.com/MiSTer-devel/N64_MiSTer) |N64| Yes | |
 | [Nintendo Entertainment System (NES)](https://github.com/MiSTer-devel/NES_MiSTer) |NES| Yes | |
 | [Nichibutsu My Vision](https://github.com/MiSTer-devel/MyVision_MiSTer) |MyVision| No | |
+| [Philips CD-i](https://github.com/MiSTer-devel/CDi_MiSTer) |CD-i| Yes | |
 | [PlayStation (PSX)](https://github.com/MiSTer-devel/PSX_MiSTer) |PSX| Yes | |
 | [Pokémon Mini](https://github.com/MiSTer-devel/PokemonMini_MiSTer) |PokemonMini| Yes | |
 | [Sega 32X](https://github.com/MiSTer-devel/S32X_MiSTer) |S32X| Yes | |
