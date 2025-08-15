@@ -104,7 +104,6 @@
 | [Pokémon Mini](https://github.com/MiSTer-devel/PokemonMini_MiSTer) |PokemonMini| Yes | |
 | [Sega 32X](https://github.com/MiSTer-devel/S32X_MiSTer) |S32X| Yes | |
 | [Sega CD/Mega-CD](https://github.com/MiSTer-devel/MegaCD_MiSTer) |MegaCD| Yes | |
-| [Sega Genesis/Mega Drive](https://github.com/MiSTer-devel/Genesis_MiSTer) |Genesis| No | |
 | [Sega Master System, Game Gear](https://github.com/MiSTer-devel/SMS_MiSTer) |SMS| Yes | |
 | [Sega Mega Drive/Genesis](https://github.com/MiSTer-devel/MegaDrive_MiSTer) |MegaDrive| Yes | |
 | [Sega Saturn](https://github.com/MiSTer-devel/Saturn_MiSTer) |Saturn| Yes | |
