@@ -206,6 +206,18 @@ DDRAM_BUSY acts like an ignore for the request ports. So whenever this signal is
 However, having a request pending doesn't lead to any problem, so it is uncritical to e.g. set DDRAM_RD = 1 in a clocked process and only clear it back to 0 when DDRAM_BUSY = 0.
 This way, the request signals can be clocked instead of being combinatorial, leading to higher possible clock speed and less problems with timing closure.
 
+### Memory map
+
+A total of 1GB of DDR3 memory is available.
+The usages of this memory is not very well documented but here are some hints:
+
+    0x00000000 First 512MB are for Linux
+    0x20000000 MiSTer Scaler (2048*3*1024 size)
+    0x22000000 MiSTer fb?
+    0x22001000 MiSTer fb?
+    0x24000000 arcade_video rotation module (3x8MB)
+    0x30000000 Used by N64, so it is free for the core. Considered safe
+
 ## Single and Dual SDRAM interface
 
 For full understanding of the SDRAM interface you will need to look at the specifications for the SDRAM chip. Also, the [hardware](https://github.com/MiSTer-devel/Hardware_MiSTer) may be useful, here is the [Schematic](https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/sdram_xsds_2.9.pdf). It is useful to look through some code that already runs on MiSTer:
