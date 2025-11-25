@@ -36,6 +36,7 @@
 | [Compukit UK101](https://github.com/MiSTer-devel/UK101_MiSTer) |UK101| No | |
 | [DEC PDP-1](https://github.com/MiSTer-devel/PDP1_MiSTer) |PDP1| No | |
 | [EDSAC](https://github.com/MiSTer-devel/EDSAC_MiSTer) |EDSAC| No | |
+| [Elan Enterprise](https://github.com/MiSTer-devel/Enterprise_MiSTer) |Enterprise| Yes | |
 | [Electronika BK0011M](https://github.com/MiSTer-devel/BK0011M_MiSTer) |BK0011M| Yes | |
 | [Galaksija](https://github.com/MiSTer-devel/Galaksija_MiSTer) |Galaksija| No | |
 | [Homelab KIT](https://github.com/MiSTer-devel/Homelab-MiSTer) |Homelab| No | |
