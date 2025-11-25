@@ -60,7 +60,7 @@
 | [Spectravideo SV-328](https://github.com/MiSTer-devel/SVI328_MiSTer) |SVI328| Yes | |
 | [Tatung Einstein TC-01](https://github.com/MiSTer-devel/TatungEinstein_MiSTer) |TatungEinstein| No | |
 | [TI-99/4A](https://github.com/MiSTer-devel/TI-99_4A_MiSTer) |TI-99_4A| Yes | |
-| [TK2000] (https://github.com/MiSTer-devel/TK2000_MiSTer) | TK2000 | ||
+| [TK2000](https://github.com/MiSTer-devel/TK2000_MiSTer) | TK2000 | No ||
 | [Tomy Tutor](https://github.com/MiSTer-devel/TomyTutor_MiSTer) |TomyTutor| No | |
 | [TRS-80 Model 1](https://github.com/MiSTer-devel/TRS-80_MiSTer) |TRS-80| No | |
 | [TSConf](https://github.com/MiSTer-devel/TSConf_MiSTer) |TSConf| Yes | |
