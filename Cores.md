@@ -42,13 +42,14 @@
 | [Homelab KIT](https://github.com/MiSTer-devel/Homelab-MiSTer) |Homelab| No | |
 | [IBM PC/XT](https://github.com/MiSTer-devel/PCXT_MiSTer) |PCXT| Yes | |
 | [Interact Home Computer](https://github.com/MiSTer-devel/Interact_MiSTer) |Interact| No | |
+| [IQ 151](https://github.com/MiSTer-devel/IQ151_MiSTer) |IQ151| No | |
 | [Jupiter Ace](https://github.com/MiSTer-devel/Jupiter_MiSTer) |Jupiter| No | |
 | [Mattel Aquarius](https://github.com/MiSTer-devel/Aquarius_MISTer) |AQUARIUS| No | |
 | [MSX1](https://github.com/MiSTer-devel/MSX1_MiSTer) |MSX1| No | |
 | [MSX](https://github.com/MiSTer-devel/MSX_MiSTer) |MSX| Yes | |
 | [MultiComp](https://github.com/MiSTer-devel/MultiComp_MiSTer) |MultiComp| No | |
 | [NEC PC-8801](https://github.com/MiSTer-devel/PC88_MiSTer) |PC8801| Yes | |
-| [PMD 85](https://github.com/MiSTer-devel/PMD85_MiSTer) |PMD85| No | |
+| [PMD 85](https://github.com/MiSTer-devel/PMD85_MiSTer) |PMD85| Yes | |
 | [Ondra SPO 186](https://github.com/MiSTer-devel/OndraSPO186_MiSTer) |Ondra_SPO186| No | |
 | [Orao](https://github.com/MiSTer-devel/Orao_MiSTer) |ORAO| No | |
 | [Oric-1, Oric Atmos](https://github.com/MiSTer-devel/Oric_MiSTer) |Oric| No | |
