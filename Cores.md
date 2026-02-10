@@ -265,6 +265,7 @@
 | [Traverse USA](https://github.com/MiSTer-devel/Arcade-TraverseUSA_MiSTer): | MotoRace USA, Zippy Race, Mototour Shot Rider | No | |
 | [Tropical Angel / New Tropical Angel](https://github.com/MiSTer-devel/Arcade-TropicalAngel_MiSTer) | | Yes | |
 | [Turkey Shoot - The Day They Took Over](https://github.com/MiSTer-devel/Arcade-TurkeyShoot_MiSTer) | | No | |
+| [Tutankham](https://github.com/MiSTer-devel/Arcade-Tutankham_MiSTer | | No | |
 | [Ultra Tank](https://github.com/MiSTer-devel/Arcade-Ultratank_MiSTer) | | No | |
 | [Universal Cosmic games](https://github.com/MiSTer-devel/Arcade-Cosmic_MiSTer) | Space Panic, Cosmic Alien, Magical Spot, Devil Zone & No Mans Land | Yes | |
 | [VBall](https://github.com/MiSTer-devel/Arcade-VBall_MiSTer) | | Yes | |
