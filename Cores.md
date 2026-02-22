@@ -158,7 +158,7 @@
 | [Berzerk](https://github.com/MiSTer-devel/Arcade-Berzerk_MiSTer) | | No | |
 | [Black Widow](https://github.com/MiSTer-devel/Arcade-BlackWidow_MiSTer) | Gravitar, Lunar Battle | No | |
 | [Blockade](https://github.com/MiSTer-devel/Arcade-Blockade_MiSTer) | CoMotion, Hustle, Blasto | No | |
-| [Blue Print](https://github.com/MiSTer-devel/Arcade-BluePrint_MiSTer) | | No | |
+| [Blue Print](https://github.com/MiSTer-devel/Arcade-BluePrint_MiSTer) | Grasspin, Saturn | No | |
 | [Bomb Jack](https://github.com/MiSTer-devel/Arcade-BombJack_MiSTer) | | No | |
 | [Bosconian](https://github.com/MiSTer-devel/Arcade-Bosconian_MiSTer) | | No | |
 | [Breakout](https://github.com/MiSTer-devel/Arcade-Breakout_MiSTer) | | No | |
