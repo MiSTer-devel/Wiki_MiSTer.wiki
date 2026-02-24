@@ -208,6 +208,7 @@
 | [Jackal](https://github.com/MiSTer-devel/Arcade-Jackal_MiSTer) | | Yes | |
 | [Jailbreak](https://github.com/MiSTer-devel/Arcade-Jailbreak_MiSTer) | | No | |
 | [Joust 2: Survival of the Fittest](https://github.com/MiSTer-devel/Arcade-Joust2_MiSTer) | | No | |
+| [Juno First](https://github.com/MiSTer-devel/Arcade-JunoFirst_MiSTer) | | No | |
 | [Kick And Run](https://github.com/MiSTer-devel/Arcade-KickAndRun_MiSTer) | | No | |
 | [Lady Bug](https://github.com/MiSTer-devel/Arcade-LadyBug_MiSTer) | Lady Bug, Snap Jack, Dorodon, Cosmic Avenger | No | |
 | [Lunar Lander](https://github.com/MiSTer-devel/Arcade-LunarLander_MiSTer) | | No | |
