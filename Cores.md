@@ -79,7 +79,7 @@
 |Core<img width=293/>| Home&nbsp;folder<img width=67/>| SDRAM&nbsp;Required? | Comments |
 |:---|:---|:---:|:---:|
 | [Adventure Vision](https://github.com/MiSTer-devel/AdventureVision_MiSTer) |AVision| No | |
-| [Atari 5200](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI5200| No | |
+| [Atari 5200](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI5200| No | Ignore-BIOS-files|
 | [Atari 7800, 2600](https://github.com/MiSTer-devel/Atari7800_MiSTer) |ATARI7800| Yes | |
 | [Atari Lynx](https://github.com/MiSTer-devel/AtariLynx_MiSTer) |AtariLynx| Yes | |
 | [AY-3-8500 (Pong-on-a-chip)](https://github.com/MiSTer-devel/AY-3-8500-MiSTer) |AY-3-8500| No | |
