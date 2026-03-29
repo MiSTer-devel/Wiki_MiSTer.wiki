@@ -76,7 +76,7 @@
 | [ZX81](https://github.com/MiSTer-devel/ZX81_MiSTer) |ZX81| No | |
 
 ## Consoles
-|Core<img width=293/>| Home&nbsp;folder<img width=67/>| SDRAM&nbsp;Required? | Comments |
+|Core<img width=293/>| Home&nbsp;folder<img width=67/>| SDRAM&nbsp;Required? | Comments (used by distribution) |
 |:---|:---|:---:|:---:|
 | [Adventure Vision](https://github.com/MiSTer-devel/AdventureVision_MiSTer) |AVision| No | |
 | [Atari 5200](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI5200| No | Ignore-BIOS-files|
