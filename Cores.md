@@ -17,7 +17,7 @@
 | [Apple I](https://github.com/MiSTer-devel/Apple-I_MiSTer) |APPLE-I| No | |
 | [Apple II+](https://github.com/MiSTer-devel/Apple-II_MiSTer) |Apple-II| No | |
 | [Apple Macintosh Plus](https://github.com/MiSTer-devel/MacPlus_MiSTer) |MACPLUS| Yes | |
-| [Atari 800XL](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI800| No | |
+| [Atari 800XL](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI800| Yes | |
 | [Atari ST/STe](https://github.com/MiSTer-devel/AtariST_MiSTer) |AtariST| Yes | |
 | [Bandai RX-78](https://github.com/MiSTer-devel/RX-78_MiSTer) |RX78| No | |
 | [BBC Micro B, Master](https://github.com/MiSTer-devel/BBCMicro_MiSTer) |BBCMicro| No | |
@@ -79,7 +79,7 @@
 |Core<img width=293/>| Home&nbsp;folder<img width=67/>| SDRAM&nbsp;Required? | Comments (used by distribution) |
 |:---|:---|:---:|:---:|
 | [Adventure Vision](https://github.com/MiSTer-devel/AdventureVision_MiSTer) |AVision| No | |
-| [Atari 5200](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI5200| No | Ignore-Extra-Releases-Files|
+| [Atari 5200](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI5200| Yes | Ignore-Extra-Releases-Files|
 | [Atari 7800, 2600](https://github.com/MiSTer-devel/Atari7800_MiSTer) |ATARI7800| Yes | |
 | [Atari Lynx](https://github.com/MiSTer-devel/AtariLynx_MiSTer) |AtariLynx| Yes | |
 | [AY-3-8500 (Pong-on-a-chip)](https://github.com/MiSTer-devel/AY-3-8500-MiSTer) |AY-3-8500| No | |
