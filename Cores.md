@@ -256,6 +256,7 @@
 | [Space Race](https://github.com/MiSTer-devel/Arcade-SpaceRace_MiSTer) | | No | |
 | [Sprint 1](https://github.com/MiSTer-devel/Arcade-Sprint1_MiSTer) | | No | |
 | [Sprint 2](https://github.com/MiSTer-devel/Arcade-Sprint2_MiSTer) | | No | |
+| [StarForce](https://github.com/MiSTer-devel/Arcade-StarForce_MiSTer) | | No | |
 | [Subs](https://github.com/MiSTer-devel/Arcade-Subs_MiSTer) | | Yes | |
 | [Super Breakout](https://github.com/MiSTer-devel/Arcade-SuperBreakout_MiSTer) | | No | |
 | [Super Locomotive](https://github.com/MiSTer-devel/Arcade-SuprLoco_MiSTer) | | No | |
