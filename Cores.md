@@ -172,6 +172,7 @@
 | [Cave](https://github.com/MiSTer-devel/Arcade-Cave_MiSTer) | Dangun Feveron, DoDonPachi, DonPachi, ESP Ra.De., Gaia Crusaders, Guwange, Puzzle Uo Poko, Thunder Heroes | Yes | |
 | [Centipede](https://github.com/MiSTer-devel/Arcade-Centipede_MiSTer) | | No | |
 | [Chameleon](https://github.com/MiSTer-devel/Arcade-Chameleon_MiSTer) | | No | |
+| [City Connection](https://github.com/MiSTer-devel/Arcade-CityConnection_MiSTer) | | No | |
 | [Computer Space](https://github.com/MiSTer-devel/Arcade-ComputerSpace_MiSTer) | | No | |
 | [Congo Bongo](https://github.com/MiSTer-devel/Arcade-CongoBongo_MiSTer) | | No | |
 | [Cosmic Guerilla](https://github.com/MiSTer-devel/Arcade-CosmicGuerilla_MiSTer) | | Yes | |
