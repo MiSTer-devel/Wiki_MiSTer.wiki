@@ -93,6 +93,7 @@
 | [Fairchild Channel F](https://github.com/MiSTer-devel/ChannelF_MiSTer) |ChannelF| No | |
 | [Gamate](https://github.com/MiSTer-devel/Gamate_MiSTer) |Gamate| Yes | |
 | [Game & Watch](https://github.com/MiSTer-devel/GnW_MiSTer) |GameNWatch| Yes | |
+| [Game And Watch](https://github.com/MiSTer-devel/GameAndWatch_MiSTer) |GameAndWatch| Yes | |
 | [Game Boy, Game Boy Color](https://github.com/MiSTer-devel/Gameboy_MiSTer) |GAMEBOY| Yes | |
 | [Game Boy, Game Boy Color 2P](https://github.com/MiSTer-devel/Gameboy_MiSTer/tree/Gameboy2P) |GAMEBOY2P| Yes | |
 | [Game Boy Advance](https://github.com/MiSTer-devel/GBA_MiSTer) |GBA| No | |
