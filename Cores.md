@@ -134,6 +134,7 @@
 | [Flappy Bird](https://github.com/MiSTer-devel/FlappyBird_MiSTer) |FLAPPY| No | |
 | [Game of Life](https://github.com/MiSTer-devel/Life_MiSTer) |GameOfLife| No | |
 | [Slug Cross](https://github.com/MiSTer-devel/SlugCross_MiSTer) |SlugCross| No | |
+| [Tamagotchi](https://github.com/MiSTer-devel/Tamagotchi_MiSTer) | Tamagotchi| No | |
 | [TomyTronic Scramble](https://github.com/MiSTer-devel/TomyScramble_MiSTer) |TomyScramble| No | |
 
 <!-- cores_list_end -->
