@@ -99,7 +99,6 @@
 | [Game Boy, Game Boy Color 2P](https://github.com/MiSTer-devel/Gameboy_MiSTer/tree/Gameboy2P) |GAMEBOY2P| Yes | |
 | [Game Boy Advance](https://github.com/MiSTer-devel/GBA_MiSTer) |GBA| No | |
 | [Game Boy Advance 2P](https://github.com/MiSTer-devel/GBA_MiSTer/tree/GBA2P) |GBA2P| Yes | |
-| [Game Gear 2P](https://github.com/MiSTer-devel/SMS_MiSTer/tree/GameGear2P) |GameGear2P| Yes | |
 | [Intellivision](https://github.com/MiSTer-devel/Intv_MiSTer) |Intellivision| No | |
 | [Interton VC4000](https://github.com/MiSTer-devel/VC4000_MiSTer) |VC4000| No | |
 | [Magnavox Odyssey²](https://github.com/MiSTer-devel/Odyssey2_MiSTer) |ODYSSEY2| No | |
@@ -113,6 +112,7 @@
 | [Sega 32X](https://github.com/MiSTer-devel/S32X_MiSTer) |S32X| Yes | |
 | [Sega CD/Mega-CD](https://github.com/MiSTer-devel/MegaCD_MiSTer) |MegaCD| Yes | |
 | [Sega Master System, Game Gear](https://github.com/MiSTer-devel/SMS_MiSTer) |SMS| Yes | |
+| [Sega Game Gear 2P](https://github.com/MiSTer-devel/SMS_MiSTer/tree/GameGear2P) |GameGear2P| Yes | |
 | [Sega Mega Drive/Genesis](https://github.com/MiSTer-devel/MegaDrive_MiSTer) |MegaDrive| Yes | |
 | [Sega Saturn](https://github.com/MiSTer-devel/Saturn_MiSTer) |Saturn| Yes | |
 | [Super Game Boy](https://github.com/MiSTer-devel/SGB_MiSTer) |SGB| Yes | |
