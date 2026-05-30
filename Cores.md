@@ -184,6 +184,7 @@
 | [Crazy Climber](https://github.com/MiSTer-devel/Arcade-CrazyClimber_MiSTer) | | No | |
 | [Crazy Kong](https://github.com/MiSTer-devel/Arcade-CrazyKong_MiSTer) | Crazy Kong Part II | No | |
 | [Crystal Castles](https://github.com/MiSTer-devel/Arcade-CrystalCastles_MiSTer) | | No | |
+| [D-Con](https://github.com/MiSTer-devel/Arcade-Dcon_MiSTer) | | Yes | |
 | [Darius](https://github.com/MiSTer-devel/Arcade-Darius_MiSTer) | | Yes | Triple screen |
 | [Darius 2 Triple Screen](https://github.com/MiSTer-devel/Arcade-Darius2NinjaWarriors_MiSTer) | Darius 2 Triple Screen, The Ninja Warriors | Yes | Triple screen |
 | [Defender](https://github.com/MiSTer-devel/Arcade-Defender_MiSTer) | Colony 7, Jin, Mayday | No | |
