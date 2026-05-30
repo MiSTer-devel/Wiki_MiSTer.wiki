@@ -99,6 +99,7 @@
 | [Game Boy, Game Boy Color 2P](https://github.com/MiSTer-devel/Gameboy_MiSTer/tree/Gameboy2P) |GAMEBOY2P| Yes | |
 | [Game Boy Advance](https://github.com/MiSTer-devel/GBA_MiSTer) |GBA| No | |
 | [Game Boy Advance 2P](https://github.com/MiSTer-devel/GBA_MiSTer/tree/GBA2P) |GBA2P| Yes | |
+| [Game Gear 2P](https://github.com/MiSTer-devel/SMS_MiSTer/tree/GameGear2P) |GameGear2P| Yes | |
 | [Intellivision](https://github.com/MiSTer-devel/Intv_MiSTer) |Intellivision| No | |
 | [Interton VC4000](https://github.com/MiSTer-devel/VC4000_MiSTer) |VC4000| No | |
 | [Magnavox Odyssey²](https://github.com/MiSTer-devel/Odyssey2_MiSTer) |ODYSSEY2| No | |
