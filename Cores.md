@@ -258,7 +258,6 @@
 | [Sega System 1](https://github.com/MiSTer-devel/Arcade-SEGASYS1_MiSTer) | 4-D Warriors, Block Gal, Bullfight, Flicky, I'm Sorry, Mister Viking, My Hero, Pitfall II, Rafflesia, Regulus, Sega Ninja, Spatter, Star Jacker, Swat, TeddyBoy Blues, Up'n Down, Water Match, Wonder Boy | No | |
 | [Sega System E](https://github.com/MiSTer-devel/SMS_MiSTer) | Hang-On Jr, Slap Shooter, Transformer, Pythagoras no Nazo, Opa Opa, Fantasy Zone II - The Tears of Opa-Opa, Tetris, Megumi Rescue | Yes | |
 | [Silver Land](https://github.com/MiSTer-devel/Arcade-SilverLand_MiSTer) | | No | |
-| [Sky Smasher](https://github.com/MiSTer-devel/Arcade-SkySmasher_MiSTer) | | Yes | |
 | [SNK 6502 Arcade hardware](https://github.com/MiSTer-devel/Arcade-SNK6502_MiSTer) | Nibbler, Fantasy, Pioneer Balloon, Vanguard | No | |
 | [SNK Triple Z80 Arcade hardware](https://github.com/MiSTer-devel/Arcade-SNK_TripleZ80_MiSTer) | ASO, Alpha Mission, Arian Mission | No | |
 | [Slap Fight / ALCON](https://github.com/MiSTer-devel/Arcade-SlapFight_MiSTer) | Tiger Heli | No | |
