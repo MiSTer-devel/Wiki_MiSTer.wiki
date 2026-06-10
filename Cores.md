@@ -189,7 +189,7 @@
 | [D-Con](https://github.com/MiSTer-devel/Arcade-Dcon_MiSTer) | | Yes | |
 | [Darius](https://github.com/MiSTer-devel/Arcade-Darius_MiSTer) | | Yes | Triple screen |
 | [Darius 2 Triple Screen](https://github.com/MiSTer-devel/Arcade-Darius2NinjaWarriors_MiSTer) | Darius 2 Triple Screen, The Ninja Warriors | Yes | Triple screen |
-| [Deco16](https://github.com/MiSTer-devel/Arcade-Deco16_Mister) | | Yes | |
+| [Deco16](https://github.com/MiSTer-devel/Arcade-Deco16_Mister) | Caveman Ninja | Yes | |
 | [Defender](https://github.com/MiSTer-devel/Arcade-Defender_MiSTer) | Colony 7, Jin, Mayday | No | |
 | [Dig Dug](https://github.com/MiSTer-devel/Arcade-DigDug_MiSTer) | | No | |
 | [Dominos](https://github.com/MiSTer-devel/Arcade-Dominos_MiSTer) | | No | |
