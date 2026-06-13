@@ -175,6 +175,7 @@
 | [Burnin' Rubber / Car Action](https://github.com/MiSTer-devel/Arcade-BurningRubber_MiSTer) | | No | |
 | [Canyon Bomber](https://github.com/MiSTer-devel/Arcade-CanyonBomber_MiSTer) | | No | |
 | [Cave](https://github.com/MiSTer-devel/Arcade-Cave_MiSTer) | Dangun Feveron, DoDonPachi, DonPachi, ESP Ra.De., Gaia Crusaders, Guwange, Puzzle Uo Poko, Thunder Heroes | Yes | |
+| [Cave (Banpresto)](https://github.com/MiSTer-devel/Arcade-CaveBanpresto_MiSTer) | Air Gallet, Hotdog Storm, Mazinger Z, Metamoqester, Pretty Soldier Sailor Moon | Yes | |
 | [Centipede](https://github.com/MiSTer-devel/Arcade-Centipede_MiSTer) | | No | |
 | [Chameleon](https://github.com/MiSTer-devel/Arcade-Chameleon_MiSTer) | | No | |
 | [China Gate](https://github.com/MiSTer-devel/Arcade-ChinaGate_MiSTer) | | Yes | |
