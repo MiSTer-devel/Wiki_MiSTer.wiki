@@ -267,6 +267,7 @@
 | [Slap Fight / ALCON](https://github.com/MiSTer-devel/Arcade-SlapFight_MiSTer) | Tiger Heli | No | |
 | [Solomon's Key / Solomon no Kagi](https://github.com/MiSTer-devel/Arcade-SolomonsKey_MiSTer) | | No | |
 | [Sonson](https://github.com/MiSTer-devel/Arcade-Sonson_MiSTer) | | Yes | |
+| [Space Firebird](https://github.com/MiSTer-devel/Arcade-SpaceFirebird_MiSTer) | Space Firebird, Space Demon | Yes| |
 | [Space Invaders](https://github.com/MiSTer-devel/Arcade-SpaceInvaders_MiSTer) | 280Z ZZAp, Amazing Maze, Attack Force, Balloon Bomber, Blue Shark, Boot Hill, Clowns, Cosmo, Galaxy Wars, Gun Fight,Laguna Racer, Lunar Rescue, Lupin III, Sea Wolf, Space Encounters, Space Invaders II, Space Invaders Part II, Vortex | Yes | |
 | [Space Race](https://github.com/MiSTer-devel/Arcade-SpaceRace_MiSTer) | | No | |
 | [Sprint 1](https://github.com/MiSTer-devel/Arcade-Sprint1_MiSTer) | | No | |
