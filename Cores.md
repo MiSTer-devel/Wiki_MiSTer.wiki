@@ -147,6 +147,7 @@
 |Core<img width=293/>| Additional&nbsp;arcades | SDRAM&nbsp;Required? | Comments |
 |:---|:---|:---:|:---:|
 | [Arkanoid](https://github.com/MiSTer-devel/Arcade-Arkanoid_MISTer) | | No | |
+| [Act-Fancer: Cybernetick Hyper Weapon](https://github.com/MiSTer-devel/Arcade-ActFancer_MISTer) | | Yes | |
 | [Asteroids](https://github.com/MiSTer-devel/Arcade-Asteroids_MiSTer) | | No | |
 | [Asteroids Deluxe](https://github.com/MiSTer-devel/Arcade-AsteroidsDeluxe_MiSTer) | | Yes | |
 | [Atari System-1](https://github.com/MiSTer-devel/Arcade-Atari-system1_MiSTer) | Marble Madness, Peter Pack Rat, Indiana Jones, Roadrunner, Road Blasters | Yes | |
