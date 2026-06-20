@@ -191,6 +191,7 @@
 | [D-Con](https://github.com/MiSTer-devel/Arcade-Dcon_MiSTer) | | Yes | |
 | [Darius](https://github.com/MiSTer-devel/Arcade-Darius_MiSTer) | | Yes | Triple screen |
 | [Darius 2 Triple Screen](https://github.com/MiSTer-devel/Arcade-Darius2NinjaWarriors_MiSTer) | Darius 2 Triple Screen, The Ninja Warriors | Yes | Triple screen |
+| [Darius 2 Dual Screen](https://github.com/MiSTer-devel/Arcade-Darius2WarriorBlade_MiSTer) | Darius 2 Dual Screen, Warrior Blade: Rastan Saga Episode III, Sagaia | Yes | Dual screen |
 | [Deco16](https://github.com/MiSTer-devel/Arcade-Deco16_Mister) | Caveman Ninja | Yes | |
 | [Defender](https://github.com/MiSTer-devel/Arcade-Defender_MiSTer) | Colony 7, Jin, Mayday | No | |
 | [Dig Dug](https://github.com/MiSTer-devel/Arcade-DigDug_MiSTer) | | No | |
@@ -294,7 +295,7 @@
 | [Ultra Tank](https://github.com/MiSTer-devel/Arcade-Ultratank_MiSTer) | | No | |
 | [Universal Cosmic games](https://github.com/MiSTer-devel/Arcade-Cosmic_MiSTer) | Space Panic, Cosmic Alien, Magical Spot, Devil Zone & No Mans Land | Yes | |
 | [Vastar](https://github.com/MiSTer-devel/Arcade-Vastar_MiSTer) | Planet Probe | No | |
-| [VBall](https://github.com/MiSTer-devel/Arcade-VBall_MiSTer) | | Yes | |
+| [VBall](https://github.com/MiSTer-devel/Arcade-VBall_MiSTer) | | Yes | | 
 | [Xaind Sleena](https://github.com/MiSTer-devel/Arcade-XSleena_MiSTer) | Xain'd Sleena bootleg B and BA | Yes | |
 | [Xevious](https://github.com/MiSTer-devel/Arcade-Xevious_MiSTer) | Super Xevious | No | |
 | [Zaxxon](https://github.com/MiSTer-devel/Arcade-Zaxxon_MiSTer) | Super Zaxxon, Future Spy | Yes | |
