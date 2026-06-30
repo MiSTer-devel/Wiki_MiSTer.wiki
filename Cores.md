@@ -193,6 +193,7 @@
 | [Darius 2 Triple Screen](https://github.com/MiSTer-devel/Arcade-Darius2NinjaWarriors_MiSTer) | Darius 2 Triple Screen, The Ninja Warriors | Yes | Triple screen |
 | [Darius 2 Dual Screen](https://github.com/MiSTer-devel/Arcade-Darius2WarriorBlade_MiSTer) | Darius 2 Dual Screen, Warrior Blade: Rastan Saga Episode III, Sagaia | Yes | Dual screen |
 | [Deco16](https://github.com/MiSTer-devel/Arcade-Deco16_Mister) | Caveman Ninja | Yes | |
+| [Deco Cassette System](https://github.com/MiSTer-devel/Arcade-DECOCassette_MiSTer) | Angler Dangler/Fishing, Astro Fantasia, Boulder Dash, Bump 'n' Jump, Burger Time/Hamburger, Burnin Rubber, Cluster Buster, Darksoft Multigame, DECO Test Tape, DS Telejan, Sweet Heart/Disco No.1, Fighting Ice Hockey, Flash Boy, Flying Ball, Graplop, Highway Chase, Rootin' Tootin'/La-Pa-Pa, Lock'n'Chase, Lucky Poker, Manhattan, Mission-X, Nebula, Night Star, Ocean to Ocean, Oozumou, Peter Pepper's Ice Cream Factory, Pro Bowling, Pro Golf, Pro Soccer, Pro Tennis/Super Doubles Tennis, Scrum Try, Skater, Super Astro Fighter, Terranean, The Tower, Tornado | Yes | |
 | [Defender](https://github.com/MiSTer-devel/Arcade-Defender_MiSTer) | Colony 7, Jin, Mayday | No | |
 | [Dig Dug](https://github.com/MiSTer-devel/Arcade-DigDug_MiSTer) | | No | |
 | [Dominos](https://github.com/MiSTer-devel/Arcade-Dominos_MiSTer) | | No | |
