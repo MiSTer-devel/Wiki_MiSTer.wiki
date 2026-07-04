@@ -168,6 +168,7 @@
 | [Blood Bros](https://github.com/MiSTer-devel/Arcade-BloodBros_MiSTer) | | Yes | |
 | [Blue Print](https://github.com/MiSTer-devel/Arcade-BluePrint_MiSTer) | Grasspin, Saturn | No | |
 | [Bomb Jack](https://github.com/MiSTer-devel/Arcade-BombJack_MiSTer) | | No | |
+| [Boogie Wings](https://github.com/MiSTer-devel/Arcade-BoogieWings_MiSTer) | | Yes | |
 | [Bosconian](https://github.com/MiSTer-devel/Arcade-Bosconian_MiSTer) | | No | |
 | [Breakout](https://github.com/MiSTer-devel/Arcade-Breakout_MiSTer) | | No | |
 | [BubSys](https://github.com/MiSTer-devel/Arcade-BubSys_MiSTer) | | Yes | |
