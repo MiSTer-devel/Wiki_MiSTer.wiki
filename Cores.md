@@ -293,7 +293,7 @@
 | [The Tower of Druaga](https://github.com/MiSTer-devel/Arcade-Druaga_MiSTer) | Dig Dug II, Mappy, Motos, Super Pacman, Pac & Pal, Pac-Man & Chomp Chomp, Grobda | No | |
 | [T.N.K. III](https://github.com/MiSTer-devel/Arcade-TNKIII_MiSTer) | | No | |
 | [Traverse USA](https://github.com/MiSTer-devel/Arcade-TraverseUSA_MiSTer): | MotoRace USA, Zippy Race, Mototour Shot Rider | No | |
-| [Trio The Punch — Never Forget Me…](https://github.com/MiSTer-devel/Arcade-TrioThePunch_MiSTer) | | Yes | |
+| [Trio The Punch — Never Forget Me…](https://github.com/MiSTer-devel/Arcade_TrioThePunch_MiSTer) | | Yes | |
 | [Tropical Angel / New Tropical Angel](https://github.com/MiSTer-devel/Arcade-TropicalAngel_MiSTer) | | Yes | |
 | [Turkey Shoot - The Day They Took Over](https://github.com/MiSTer-devel/Arcade-TurkeyShoot_MiSTer) | | No | |
 | [Tutankham](https://github.com/MiSTer-devel/Arcade-Tutankham_MiSTer) | | No | |
