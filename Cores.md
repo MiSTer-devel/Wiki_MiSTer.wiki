@@ -15,7 +15,8 @@
 | [ao486 (PC 486)](https://github.com/MiSTer-devel/ao486_MiSTer) |AO486| No | |
 | [Apogee](https://github.com/MiSTer-devel/Apogee_MiSTer) |APOGEE| No | |
 | [Apple I](https://github.com/MiSTer-devel/Apple-I_MiSTer) |APPLE-I| No | |
-| [Apple II+](https://github.com/MiSTer-devel/Apple-II_MiSTer) |Apple-II| No | |
+| [Apple II+/IIe](https://github.com/MiSTer-devel/Apple-II_MiSTer) |Apple-II| No | |
+| [Apple IIgs](https://github.com/MiSTer-devel/Apple-IIgs_MiSTer) |Apple-IIgs| Yes | |
 | [Apple Macintosh Plus](https://github.com/MiSTer-devel/MacPlus_MiSTer) |MACPLUS| Yes | |
 | [Atari 800XL](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI800| Yes | |
 | [Atari ST/STe](https://github.com/MiSTer-devel/AtariST_MiSTer) |AtariST| Yes | |
