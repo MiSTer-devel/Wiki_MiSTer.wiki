@@ -17,6 +17,7 @@
 | [Apple I](https://github.com/MiSTer-devel/Apple-I_MiSTer) |APPLE-I| No | |
 | [Apple II+/IIe](https://github.com/MiSTer-devel/Apple-II_MiSTer) |Apple-II| No | |
 | [Apple IIgs](https://github.com/MiSTer-devel/Apple-IIgs_MiSTer) |Apple-IIgs| Yes | |
+| [Apple Lisa](https://github.com/MiSTer-devel/Apple-Lisa_MiSTer) |Apple-Lisa| Yes | |
 | [Apple Macintosh Plus](https://github.com/MiSTer-devel/MacPlus_MiSTer) |MACPLUS| Yes | |
 | [Atari 800XL](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI800| Yes | |
 | [Atari ST/STe](https://github.com/MiSTer-devel/AtariST_MiSTer) |AtariST| Yes | |
