@@ -218,6 +218,7 @@
 | [Gauntlet](https://github.com/MiSTer-devel/Arcade-Gauntlet_MiSTer) | Gauntlet, Gauntlet II, Vindicators II | Yes | |
 | [Gulf War II](https://github.com/MiSTer-devel/Arcade-GulfWarII_MiSTer) | | Yes | |
 | [Gyruss](https://github.com/MiSTer-devel/Arcade-Gyruss_MiSTer) | | No | |
+| [Heated Barrel](https://github.com/MiSTer-devel/Arcade-HeatedBarrel_MiSTer) | | Yes | |
 | [IGS PGM](https://github.com/MiSTer-devel/Arcade-IGSPGM_MiSTer) | Oriental Legend, Dragon World 3, The Killing Blade, Photo Y2K, Knights of Valour, Knights of Valour 2, Martial Masters, Demon Front, The Gladiator, S.V.G. - Spectral vs Generation, DoDonPachi II - Bee Storm, DoDonPachi III / Dai-Ou-Jou, Ketsui: Kizuna Jigoku Tachi, Espgaluda | Yes | |
 | [Ikari Warriors](https://github.com/MiSTer-devel/Arcade-IkariWarriors_MiSTer) | Ikari JP, Victory Road, Dogou Souken | Yes | |
 | [Inferno](https://github.com/MiSTer-devel/Arcade-Inferno_MiSTer) | | No | |
