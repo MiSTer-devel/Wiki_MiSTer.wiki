@@ -234,6 +234,7 @@
 | [Kangaroo](https://github.com/MiSTer-devel/Arcade-Kangaroo_MiSTer) | Funky Fish | No | |
 | [Kick And Run](https://github.com/MiSTer-devel/Arcade-KickAndRun_MiSTer) | | No | |
 | [Lady Bug](https://github.com/MiSTer-devel/Arcade-LadyBug_MiSTer) | Lady Bug, Snap Jack, Dorodon, Cosmic Avenger | No | |
+| [Legionnaire](https://github.com/MiSTer-devel/Arcade-Legionnaire_MiSTer) | | Yes | |
 | [Lunar Lander](https://github.com/MiSTer-devel/Arcade-LunarLander_MiSTer) | | No | |
 | [Mario Bros](https://github.com/MiSTer-devel/Arcade-MarioBros_MiSTer) | | No | |
 | [Missile Command](https://github.com/MiSTer-devel/Arcade-MissileCommand_MiSTer) | | No | |
