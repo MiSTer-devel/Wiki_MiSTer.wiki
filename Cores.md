@@ -80,6 +80,7 @@
 ## Consoles
 |Core<img width=293/>| Home&nbsp;folder<img width=67/>| SDRAM&nbsp;Required? | Comments (used by distribution) |
 |:---|:---|:---:|:---:|
+| [3DO](https://github.com/MiSTer-devel/3DO_MiSTer) |3DO| Yes | |
 | [Adventure Vision](https://github.com/MiSTer-devel/AdventureVision_MiSTer) |AVision| No | |
 | [Atari 5200](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI5200| Yes | Ignore-Extra-Releases-Files|
 | [Atari 7800, 2600](https://github.com/MiSTer-devel/Atari7800_MiSTer) |ATARI7800| Yes | |
