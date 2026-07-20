@@ -149,6 +149,7 @@
 
 |Core<img width=293/>| Additional&nbsp;arcades | SDRAM&nbsp;Required? | Comments |
 |:---|:---|:---:|:---:|
+| [Aleck64](https://github.com/MiSTer-devel/N64_MiSTer/tree/Aleck64) | Eleven Beat, Hanabi de Doon! - Don-chan Puzzle, Hi Pat Paradise, Hi Pat Paradise 2, Kurukuru Fever, Magical Tetris Challenge, Mayjinsen 3, Star Soldier - Vanishing Earth, Super Real Mahjong VS, Tower & Shaft, and Vivid Dolls | Yes | |
 | [Arkanoid](https://github.com/MiSTer-devel/Arcade-Arkanoid_MISTer) | | No | |
 | [Act-Fancer: Cybernetick Hyper Weapon](https://github.com/MiSTer-devel/Arcade-ActFancer_MISTer) | | Yes | |
 | [Asteroids](https://github.com/MiSTer-devel/Arcade-Asteroids_MiSTer) | | No | |
