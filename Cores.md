@@ -167,7 +167,7 @@
 | [Bank Panic!](https://github.com/MiSTer-devel/Arcade-BankPanic_MiSTer) | | No | |
 | [BattleZone](https://github.com/MiSTer-devel/Arcade-BattleZone_MiSTer) | Red Baron, Bradley Trainer | No | |
 | [Berzerk](https://github.com/MiSTer-devel/Arcade-Berzerk_MiSTer) | | No | |
-| [Black Widow](https://github.com/MiSTer-devel/Arcade-BlackWidow_MiSTer) | Gravitar, Lunar Battle | No | |
+| [Black Widow](https://github.com/MiSTer-devel/Arcade-BlackWidow_MiSTer) | Gravitar, Lunar Battle | Yes | |
 | [Blockade](https://github.com/MiSTer-devel/Arcade-Blockade_MiSTer) | CoMotion, Hustle, Blasto | No | |
 | [Blood Bros](https://github.com/MiSTer-devel/Arcade-BloodBros_MiSTer) | | Yes | |
 | [Blue Print](https://github.com/MiSTer-devel/Arcade-BluePrint_MiSTer) | Grasspin, Saturn | No | |
@@ -285,7 +285,7 @@
 | [Space Race](https://github.com/MiSTer-devel/Arcade-SpaceRace_MiSTer) | | No | |
 | [Sprint 1](https://github.com/MiSTer-devel/Arcade-Sprint1_MiSTer) | | No | |
 | [Sprint 2](https://github.com/MiSTer-devel/Arcade-Sprint2_MiSTer) | | No | |
-| [Star Wars](https://github.com/MiSTer-devel/Arcade-StarWars_MiSTer) | Empire Strikes Back | No | |
+| [Star Wars](https://github.com/MiSTer-devel/Arcade-StarWars_MiSTer) | Empire Strikes Back | Yes | |
 | [StarForce](https://github.com/MiSTer-devel/Arcade-StarForce_MiSTer) | | No | |
 | [Subs](https://github.com/MiSTer-devel/Arcade-Subs_MiSTer) | | Yes | |
 | [Super Breakout](https://github.com/MiSTer-devel/Arcade-SuperBreakout_MiSTer) | | No | |
@@ -294,6 +294,7 @@
 | [Taito F2](https://github.com/MiSTer-devel/Arcade-TaitoF2_MiSTer) | Cameltry, Dino Rex, Don Doko Don, Drift Out, Final Blow, Growl, Gun Frontier, Liquid Kids, Mega Blast, The Ninja Kids, PuLiRuLa, Solitary Fighter, Super Space Invaders '91 | Yes | |
 | [Tank Battalion](https://github.com/MiSTer-devel/Arcade-TankBattalion_MiSTer) | | No | |
 | [Tecmo](https://github.com/MiSTer-devel/Arcade-Tecmo_MiSTer) | Arugosu no Senshi: Legendary Warrior, Rygar: Legendary Warrior, Gemini Wing, Silkworm | Yes | |
+| [Tempest](https://github.com/MiSTer-devel/Arcade-Tempest_MiSTer) | | Yes | |
 | [TIA-MC1](https://github.com/MiSTer-devel/Arcade-TIAMC1_MiSTer) | Billiard, Gorodki, Konek Gorbunok, Kot-Rybolov, Snezhnaja Koroleva, SOS | No | |
 | [Time Pilot](https://github.com/MiSTer-devel/Arcade-TimePilot_MiSTer) | | No | |
 | [Time Pilot '84](https://github.com/MiSTer-devel/Arcade-TimePilot84_MISTer) | | No | |
