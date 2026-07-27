@@ -1,6 +1,6 @@
 MiSTer is an open project and welcomes developers who want to contribute new cores. To have your core integrated into the platform, follow these ten steps:
 
-1. Make sure the project provides preservation value by implementing the original system accurately.
+1. Make sure the project provides preservation value by implementing the original system accurately. Fully AI generated code should meet a minimum reasonable bar for readability and include some evidence of quality and accuracy testing.
 
 2. Publish the project as a public GitHub repository under a compatible open-source license, such as GPLv3 or MIT.
 
