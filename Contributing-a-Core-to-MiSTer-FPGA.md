@@ -1,5 +1,3 @@
-# Contributing a Core to MiSTer FPGA
-
 MiSTer is an open project and welcomes developers who want to contribute new cores. To have your core integrated into the platform, follow these ten steps:
 
 1. Make sure the project provides preservation value by implementing the original system accurately.
