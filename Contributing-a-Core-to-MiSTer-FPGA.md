@@ -18,13 +18,13 @@ MiSTer is an open project and welcomes developers who want to contribute new cor
 
 6. Add at least one compiled release to the `releases/` folder using this format:
 
-   ```
+   ```xml
    <core_name>_YYYYMMDD.rbf
    ```
 
    For arcade cores, use:
 
-   ```
+   ```xml
    Arcade-<core_name>_YYYYMMDD.rbf
    ```
 
@@ -33,14 +33,14 @@ MiSTer is an open project and welcomes developers who want to contribute new cor
    Each MRA must comply with the [MRA specification](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Arcade-Roms-and-MRA-files) and include:
 
    ```xml
-   <rbf><core_name></rbf>
+   <rbf>{core_name}</rbf>
    ```
 
    Place only one primary MRA per game directly under `releases/`.
 
    Alternative MRAs may be placed under:
 
-   ```
+   ```xml
    releases/_alternatives/<game_name>/<version_name>.mra
    ```
 
