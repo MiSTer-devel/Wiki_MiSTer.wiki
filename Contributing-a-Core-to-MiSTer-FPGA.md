@@ -44,7 +44,7 @@ MiSTer is an open project and welcomes developers who want to contribute new cor
    releases/_alternatives/<game_name>/<version_name>.mra
    ```
 
-8. Send a message to the #dev-talk channel of the official MiSTer Discord server / Send an email to `newcores@misterfpga.org` [ NEED TO DECIDE WHICH METHOD ] with a link to the repository and request an invitation to the `MiSTer-devel` GitHub organization.
+8. Send a message to the #dev-talk channel of the official MiSTer Discord server / Send an email to `newcores@misterfpga.org` [ NEED TO DECIDE WHICH METHOD ] with a link to the repository and request an invitation to the `MiSTer-devel` GitHub organization. Your request will be reviewed within a few days.
 
 9. After receiving the invitation, transfer the repository to `MiSTer-devel`.
 
