@@ -16,7 +16,7 @@ MiSTer is an open project and welcomes developers who want to contribute new cor
 
 5. Follow the [MiSTer development principles and coding guidelines](https://mister-devel.github.io/MkDocs_MiSTer/developer/principles).
 
-6. Add at least one compiled release to the `releases/` folder using this format:
+6. Add at least one fully functional compiled release to the `releases/` folder using this format:
 
    ```xml
    <core_name>_YYYYMMDD.rbf
@@ -28,7 +28,7 @@ MiSTer is an open project and welcomes developers who want to contribute new cor
    Arcade-<core_name>_YYYYMMDD.rbf
    ```
 
-7. Arcade cores must also include MRA files in the `releases/` folder.
+7. Arcade cores must also include MRA files in the `releases/` folder, and all included games must be fully playable.
 
    Each MRA must comply with the [MRA specification](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Arcade-Roms-and-MRA-files) and include:
 
