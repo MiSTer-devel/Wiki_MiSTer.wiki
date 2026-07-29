@@ -46,7 +46,7 @@ MiSTer is an open project and welcomes developers who want to contribute new cor
 
    The MRA paths must not conflict with any existing MRA files on the platform.
 
-8. Send an email to [newcores.misterfpga@gmail.com](mailto:newcores.misterfpga@gmail.com) with a link to the GitHub repository and request an invitation to the `MiSTer-devel` GitHub organization. Make sure the repository link is correct. Your request will be reviewed within a few days.
+8. Send an email to [newcores.misterfpga@gmail.com](mailto:newcores.misterfpga@gmail.com) with a link to the GitHub repository and request an invitation to the `MiSTer-devel` GitHub organization. Emails that do not include a valid GitHub repository link may be automatically filtered out and will not be reviewed. Your request will be reviewed within a few days.
 
 9. After receiving the invitation, transfer the repository to `MiSTer-devel`.
 
