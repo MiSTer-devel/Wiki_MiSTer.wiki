@@ -241,6 +241,7 @@
 | [Lady Bug](https://github.com/MiSTer-devel/Arcade-LadyBug_MiSTer) | Lady Bug, Snap Jack, Dorodon, Cosmic Avenger | No | |
 | [Legionnaire](https://github.com/MiSTer-devel/Arcade-Legionnaire_MiSTer) | | Yes | |
 | [Lunar Lander](https://github.com/MiSTer-devel/Arcade-LunarLander_MiSTer) | | No | |
+| [Major Havoc](https://github.com/MiSTer-devel/Arcade-MajorHavoc_MiSTer) | | Yes | |
 | [Mario Bros](https://github.com/MiSTer-devel/Arcade-MarioBros_MiSTer) | | No | |
 | [Missile Command](https://github.com/MiSTer-devel/Arcade-MissileCommand_MiSTer) | | No | |
 | [Moon Patrol](https://github.com/MiSTer-devel/Arcade-MoonPatrol_MiSTer) | | Yes | |
