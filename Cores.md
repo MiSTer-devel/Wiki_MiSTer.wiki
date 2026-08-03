@@ -123,6 +123,7 @@
 | [Super Nintendo Entertainment System (SNES)](https://github.com/MiSTer-devel/SNES_MiSTer) |SNES| Yes | |
 | [TurboGrafx-16/PC Engine](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer) |TGFX16| No | |
 | [Vectrex](https://github.com/MiSTer-devel/Vectrex_MiSTer) |VECTREX| Yes | |
+| [Virtual Boy](https://github.com/MiSTer-devel/VirtualBoy_MiSTer) |VirtualBoy| Yes | |
 | [VTech CreatiVision](https://github.com/MiSTer-devel/CreatiVision_MiSTer) |CreatiVision| No | |
 | [Watara SuperVision](https://github.com/MiSTer-devel/SuperVision_MiSTer) |SuperVision| Yes | |
 | [WonderSwan](https://github.com/MiSTer-devel/WonderSwan_MiSTer) |WonderSwan| Yes | |
