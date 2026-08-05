@@ -76,6 +76,7 @@
 | [ZX Spectrum](https://github.com/MiSTer-devel/ZX-Spectrum_MISTer) |Spectrum| Yes | |
 | [ZX Spectrum Next](https://github.com/MiSTer-devel/ZXNext_MISTer) |ZXNext| Yes | |
 | [ZX81](https://github.com/MiSTer-devel/ZX81_MiSTer) |ZX81| No | |
+| [IBM PC/XT EGA](https://github.com/MiSTer-devel/PCXT-EGA_MiSTer) |PCXT-EGA| Yes | |
 
 ## Consoles
 |Core<img width=293/>| Home&nbsp;folder<img width=67/>| SDRAM&nbsp;Required? | Comments (used by distribution) |
