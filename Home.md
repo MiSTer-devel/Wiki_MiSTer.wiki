@@ -9,7 +9,7 @@ You can also join us on the [Forums](http://www.misterfpga.org/) or hop onto our
 
 MiSTer utilizes a readily available **FPGA** board called the '**[DE10-Nano](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/How-to-start-with-MiSTer#1-de10-nano-board)**', which connects to your TV or monitor via **HDMI** video out.  It can additionally be expanded with various **[add-ons](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Addons-Overview)** (such as a USB hub, SDRAM, audio and VGA out).
 
-The MiSTer software/OS itself is **[freely downloadable](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Setup-Guide#mr-fusion-installation-method-recommended)**, and anyone is welcome to contribute to its development.  In fact MiSTer relies on the contributions of many developers for the various systems (known as '**cores**') it replicates.  
+The MiSTer software/OS itself is **[freely downloadable](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Setup-Guide#mr-fusion-installation-method-recommended)**, and anyone is welcome to contribute to its development.  In fact MiSTer relies on the contributions of many developers for the various systems (known as '**cores**') it replicates. Developers interested in contributing a new core to the MiSTer-devel organization should read the [Contributing a Core to MiSTer FPGA](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Contributing-a-Core-to-MiSTer-FPGA) guide.
 
 The MiSTer project is currently under active development, with new cores, features, and bug-fixes appearing on a regular basis.
 
