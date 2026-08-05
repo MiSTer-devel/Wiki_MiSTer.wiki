@@ -14,7 +14,7 @@ MiSTer is an open project and welcomes developers who want to contribute new cor
 
 4. Make sure the contents of `sys/` are compatible with the framework in the template repository.
 
-5. Follow the [MiSTer development principles and coding guidelines](https://mister-devel.github.io/MkDocs_MiSTer/developer/principles), and consult the additional core-development resources listed under Development in the wiki sidebar.
+5. Follow the [MiSTer development principles and coding guidelines](https://mister-devel.github.io/MkDocs_MiSTer/developer/principles), and consult the additional core-development resources listed under **Development** in the wiki sidebar.
 
 6. Add at least one fully functional compiled release to the `releases/` folder using this format:
 
