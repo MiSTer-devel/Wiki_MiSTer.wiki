@@ -153,3 +153,7 @@ The dip tag let's you put in a dip switch entry. The bit number (starting at 0) 
 ```xml
     <dip bits="16,17" name="Coinage" ids="2c/1cr,1c/1cr,1c/2cr,Free Play" values="3,1,2,0"/>
 ```
+
+## Validation
+
+Make sure the MRAs pass validation using this script: https://github.com/MiSTer-devel/Scripts_MiSTer/blob/master/other_authors/mra_rom_check.sh
