@@ -58,4 +58,4 @@ MiSTer is an open project and welcomes developers who want to contribute new cor
 
 Once these steps are complete, the core will be integrated into MiSTer and distributed automatically through the updater.
 
-Thank you for contributing!
+Thank you for contributing and for helping keep MiSTer development collaborative, constructive, and respectful.
