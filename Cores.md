@@ -222,6 +222,7 @@
 | [Galivan](https://github.com/MiSTer-devel/Arcade-Galivan_MiSTer) | Cosmo Police Galivan, UFO Robo Dangar | No | |
 | [Gaplus / Galaga 3](https://github.com/MiSTer-devel/Arcade-Gaplus_MiSTer) | | No | |
 | [Gauntlet](https://github.com/MiSTer-devel/Arcade-Gauntlet_MiSTer) | Gauntlet, Gauntlet II, Vindicators II | Yes | |
+| [Godzilla](https://github.com/MiSTer-devel/Arcade-Godzilla_MiSTer) | | Yes | |
 | [Gulf War II](https://github.com/MiSTer-devel/Arcade-GulfWarII_MiSTer) | | Yes | |
 | [Gyruss](https://github.com/MiSTer-devel/Arcade-Gyruss_MiSTer) | | No | |
 | [Heated Barrel](https://github.com/MiSTer-devel/Arcade-HeatedBarrel_MiSTer) | | Yes | |
