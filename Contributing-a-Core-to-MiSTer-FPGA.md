@@ -41,7 +41,7 @@ MiSTer is an open project and welcomes developers who want to contribute new cor
    Alternative MRAs may be placed under:
 
    ```xml
-   releases/_alternatives/<game_name>/<version_name>.mra
+   releases/_alternatives/_<game_name>/<version_name>.mra
    ```
 
    The MRA paths must not conflict with any existing MRA files on the platform.
