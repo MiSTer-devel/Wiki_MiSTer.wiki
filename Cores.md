@@ -156,8 +156,8 @@
 | [Aleck64](https://github.com/MiSTer-devel/N64_MiSTer/tree/Aleck64) | Eleven Beat, Hanabi de Doon! - Don-chan Puzzle, Hi Pat Paradise, Hi Pat Paradise 2, Kurukuru Fever, Magical Tetris Challenge, Mayjinsen 3, Star Soldier - Vanishing Earth, Super Real Mahjong VS, Tower & Shaft, and Vivid Dolls | Yes | |
 | [Arkanoid](https://github.com/MiSTer-devel/Arcade-Arkanoid_MISTer) | | No | |
 | [Act-Fancer: Cybernetick Hyper Weapon](https://github.com/MiSTer-devel/Arcade-ActFancer_MISTer) | | Yes | |
-| [Asteroids](https://github.com/MiSTer-devel/Arcade-Asteroids_MiSTer) | | Yes | |
-| [Asteroids Deluxe](https://github.com/MiSTer-devel/Arcade-Asteroids_MiSTer) | | Yes | |
+| [Asteroids Deluxe](https://github.com/MiSTer-devel/Arcade-Asteroids_MiSTer) | Asteroids, Asteroids Deluxe, Lunar Lander | Yes | |
+| [Atari G80V](https://github.com/MiSTer-devel/Arcade-SegaG80V_MiSTer) | Star Trek, Tac Scan | Yes | |
 | [Atari System-1](https://github.com/MiSTer-devel/Arcade-Atari-system1_MiSTer) | Marble Madness, Peter Pack Rat, Indiana Jones, Roadrunner, Road Blasters | Yes | |
 | [Atari Tetris](https://github.com/MiSTer-devel/Arcade-ATetris_MiSTer) | | No | |
 | [Athena](https://github.com/MiSTer-devel/Arcade-Athena_MiSTer) | Fighting Golf | No | |
@@ -245,7 +245,6 @@
 | [Kyugo System](https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer) | 99 The Last War, Airwolf, Flashgal, Gyrodine, Legend, Repulse, SRD Mission, Son Of Phoenix | No | |
 | [Lady Bug](https://github.com/MiSTer-devel/Arcade-LadyBug_MiSTer) | Lady Bug, Snap Jack, Dorodon, Cosmic Avenger | No | |
 | [Legionnaire](https://github.com/MiSTer-devel/Arcade-Legionnaire_MiSTer) | | Yes | |
-| [Lunar Lander](https://github.com/MiSTer-devel/Arcade-Asteroids_MiSTer) | | Yes | |
 | [Major Havoc](https://github.com/MiSTer-devel/Arcade-MajorHavoc_MiSTer) | | Yes | |
 | [Mario Bros](https://github.com/MiSTer-devel/Arcade-MarioBros_MiSTer) | | No | |
 | [Missile Command](https://github.com/MiSTer-devel/Arcade-MissileCommand_MiSTer) | | No | |
