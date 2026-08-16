@@ -309,6 +309,7 @@
 | [Time Pilot '84](https://github.com/MiSTer-devel/Arcade-TimePilot84_MISTer) | | No | |
 | [The Tower of Druaga](https://github.com/MiSTer-devel/Arcade-Druaga_MiSTer) | Dig Dug II, Mappy, Motos, Super Pacman, Pac & Pal, Pac-Man & Chomp Chomp, Grobda | No | |
 | [T.N.K. III](https://github.com/MiSTer-devel/Arcade-TNKIII_MiSTer) | | No | |
+| [Toobin'](https://github.com/MiSTer-devel/Arcade-Toobin_MiSTer) | | Yes | |
 | [Traverse USA](https://github.com/MiSTer-devel/Arcade-TraverseUSA_MiSTer): | MotoRace USA, Zippy Race, Mototour Shot Rider | No | |
 | [Trio The Punch — Never Forget Me…](https://github.com/MiSTer-devel/Arcade-TrioThePunch_MiSTer) | | Yes | |
 | [Tropical Angel / New Tropical Angel](https://github.com/MiSTer-devel/Arcade-TropicalAngel_MiSTer) | | Yes | |
