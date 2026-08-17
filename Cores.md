@@ -157,7 +157,6 @@
 | [Arkanoid](https://github.com/MiSTer-devel/Arcade-Arkanoid_MISTer) | | No | |
 | [Act-Fancer: Cybernetick Hyper Weapon](https://github.com/MiSTer-devel/Arcade-ActFancer_MISTer) | | Yes | |
 | [Asteroids Deluxe](https://github.com/MiSTer-devel/Arcade-Asteroids_MiSTer) | Asteroids, Asteroids Deluxe, Lunar Lander | Yes | |
-| [Atari G80V](https://github.com/MiSTer-devel/Arcade-SegaG80V_MiSTer) | Star Trek, Tac Scan | Yes | |
 | [Atari System-1](https://github.com/MiSTer-devel/Arcade-Atari-system1_MiSTer) | Marble Madness, Peter Pack Rat, Indiana Jones, Roadrunner, Road Blasters | Yes | |
 | [Atari Tetris](https://github.com/MiSTer-devel/Arcade-ATetris_MiSTer) | | No | |
 | [Athena](https://github.com/MiSTer-devel/Arcade-Athena_MiSTer) | Fighting Golf | No | |
@@ -279,6 +278,7 @@
 | [SD Gundam Psycho Salamander no Kyoui](https://github.com/MiSTer-devel/Arcade-GundamSD_MiSTer) | | Yes | |
 | [SD Gundam Sangokushi Rainbow Tairiku Senki](https://github.com/MiSTer-devel/Arcade-SDGundamRainbow_MiSTer) | | Yes | |
 | [Sega/Gremlin VIC Z80 Arcade hardware](https://github.com/MiSTer-devel/Arcade-SegaVICZ80_MiSTer) | Carnival, Pulsar | Yes | |
+| [Sega G80V](https://github.com/MiSTer-devel/Arcade-SegaG80V_MiSTer) | Star Trek, Tac Scan | Yes | |
 | [Sega ST-V](https://github.com/MiSTer-devel/Saturn_MiSTer) | | Yes | |
 | [Sega System 1](https://github.com/MiSTer-devel/Arcade-SEGASYS1_MiSTer) | 4-D Warriors, Block Gal, Bullfight, Flicky, I'm Sorry, Mister Viking, My Hero, Pitfall II, Rafflesia, Regulus, Sega Ninja, Spatter, Star Jacker, Swat, TeddyBoy Blues, Up'n Down, Water Match, Wonder Boy | No | |
 | [Sega System E](https://github.com/MiSTer-devel/SMS_MiSTer) | Hang-On Jr, Slap Shooter, Transformer, Pythagoras no Nazo, Opa Opa, Fantasy Zone II - The Tears of Opa-Opa, Tetris, Megumi Rescue | Yes | |
