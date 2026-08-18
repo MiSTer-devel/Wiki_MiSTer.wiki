@@ -243,6 +243,7 @@
 | [Klax](https://github.com/MiSTer-devel/Arcade-Klax_MiSTer) | | No | |
 | [Kyugo System](https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer) | 99 The Last War, Airwolf, Flashgal, Gyrodine, Legend, Repulse, SRD Mission, Son Of Phoenix | No | |
 | [Lady Bug](https://github.com/MiSTer-devel/Arcade-LadyBug_MiSTer) | Lady Bug, Snap Jack, Dorodon, Cosmic Avenger | No | |
+| [Laserdisc Games](https://github.com/MiSTer-devel/Arcade-LaserdiscGames_MiSTer) | Dragon's Lair, Space Ace | No | |
 | [Legionnaire](https://github.com/MiSTer-devel/Arcade-Legionnaire_MiSTer) | | Yes | |
 | [Major Havoc](https://github.com/MiSTer-devel/Arcade-MajorHavoc_MiSTer) | | Yes | |
 | [Mario Bros](https://github.com/MiSTer-devel/Arcade-MarioBros_MiSTer) | | No | |
