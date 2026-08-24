@@ -109,6 +109,7 @@
 | [Interton VC4000](https://github.com/MiSTer-devel/VC4000_MiSTer) |VC4000| No | |
 | [Magnavox Odyssey²](https://github.com/MiSTer-devel/Odyssey2_MiSTer) |ODYSSEY2| No | |
 | [Neo Geo MVS/AES](https://github.com/MiSTer-devel/NeoGeo_MiSTer) |NEOGEO| Yes | |
+| [Neo Geo Pocket Color](https://github.com/MiSTer-devel/NGPC_MiSTer) |NGPC| Yes | |
 | [Nintendo 64](https://github.com/MiSTer-devel/N64_MiSTer) |N64| Yes | |
 | [Nintendo Entertainment System (NES)](https://github.com/MiSTer-devel/NES_MiSTer) |NES| Yes | |
 | [Nichibutsu My Vision](https://github.com/MiSTer-devel/MyVision_MiSTer) |MyVision| No | |
