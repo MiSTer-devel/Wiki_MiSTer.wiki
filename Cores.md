@@ -189,6 +189,7 @@
 | [Cave (Banpresto)](https://github.com/MiSTer-devel/Arcade-CaveBanpresto_MiSTer) | Air Gallet, Hotdog Storm, Mazinger Z, Metamoqester, Pretty Soldier Sailor Moon | Yes | |
 | [Centipede](https://github.com/MiSTer-devel/Arcade-Centipede_MiSTer) | | No | |
 | [Chameleon](https://github.com/MiSTer-devel/Arcade-Chameleon_MiSTer) | | No | |
+| [Champion Base Ball](https://github.com/MiSTer-devel/Arcade-ChampionBaseball_MiSTer) | Champion Baseball Part-2, Exciting Soccer, Exciting Soccer II, Talbot | No | |
 | [China Gate](https://github.com/MiSTer-devel/Arcade-ChinaGate_MiSTer) | | Yes | |
 | [City Connection](https://github.com/MiSTer-devel/Arcade-CityConnection_MiSTer) | | No | |
 | [Computer Space](https://github.com/MiSTer-devel/Arcade-ComputerSpace_MiSTer) | | No | |
