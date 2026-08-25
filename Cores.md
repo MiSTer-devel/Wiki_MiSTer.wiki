@@ -51,6 +51,7 @@
 | [MSX1](https://github.com/MiSTer-devel/MSX1_MiSTer) |MSX1| No | |
 | [MSX](https://github.com/MiSTer-devel/MSX_MiSTer) |MSX| Yes | |
 | [MultiComp](https://github.com/MiSTer-devel/MultiComp_MiSTer) |MultiComp| No | |
+| [National JR-100](https://github.com/MiSTer-devel/JR100_MiSTer) |JR100| No | |
 | [NEC PC-8801](https://github.com/MiSTer-devel/PC88_MiSTer) |PC8801| Yes | |
 | [PMD 85](https://github.com/MiSTer-devel/PMD85_MiSTer) |PMD85| Yes | |
 | [Ondra SPO 186](https://github.com/MiSTer-devel/OndraSPO186_MiSTer) |Ondra_SPO186| No | |
