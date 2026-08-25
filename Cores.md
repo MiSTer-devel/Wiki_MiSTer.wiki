@@ -277,6 +277,8 @@
 | [QBert](https://github.com/MiSTer-devel/Arcade-QBert_MiSTer) | | No | |
 | [Qix](https://github.com/MiSTer-devel/Arcade-Qix_MiSTer) | Qix II | No | |
 | [Raiden](https://github.com/MiSTer-devel/Arcade-Raiden_MiSTer) | | Yes | |
+| [Raiden II](https://github.com/MiSTer-devel/Arcade-Raiden2_MiSTer) | | Yes | |
+| [Raiden DX](https://github.com/MiSTer-devel/Arcade-Raiden2_MiSTer) | | Yes | |
 | [River Patrol](https://github.com/MiSTer-devel/Arcade-RiverPatrol_MiSTer) | | No | |
 | [Rally-X](https://github.com/MiSTer-devel/Arcade-RallyX_MiSTer) | New Rally-X | No | |
 | [Robotron 2084](https://github.com/MiSTer-devel/Arcade-Robotron_MiSTer) | Alien Arena, Bubbles, Joust, Playball, Sinistar, Splat, Stargate | No | |
