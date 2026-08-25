@@ -123,6 +123,7 @@
 | [Sega Game Gear 2P](https://github.com/MiSTer-devel/SMS_MiSTer/tree/GameGear2P) |GameGear2P| Yes | |
 | [Sega Mega Drive/Genesis](https://github.com/MiSTer-devel/MegaDrive_MiSTer) |MegaDrive| Yes | |
 | [Sega Saturn](https://github.com/MiSTer-devel/Saturn_MiSTer) |Saturn| Yes | |
+| [Studio II](https://github.com/MiSTer-devel/StudioII_MiSTer) |Studio-II| No | |
 | [Super Game Boy](https://github.com/MiSTer-devel/SGB_MiSTer) |SGB| Yes | |
 | [Super Nintendo Entertainment System (SNES)](https://github.com/MiSTer-devel/SNES_MiSTer) |SNES| Yes | |
 | [TurboGrafx-16/PC Engine](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer) |TGFX16| No | |
