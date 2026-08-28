@@ -253,6 +253,7 @@
 | [Laserdisc Games](https://github.com/MiSTer-devel/Arcade-LaserdiscGames_MiSTer) | Dragon's Lair, Space Ace | Yes | |
 | [Legionnaire](https://github.com/MiSTer-devel/Arcade-Legionnaire_MiSTer) | | Yes | |
 | [Major Havoc](https://github.com/MiSTer-devel/Arcade-MajorHavoc_MiSTer) | | Yes | |
+| [Marble Madness II](https://github.com/MiSTer-devel/Arcade-MarbleMadness2_MiSTer) | | Yes | |
 | [Mario Bros](https://github.com/MiSTer-devel/Arcade-MarioBros_MiSTer) | | No | |
 | [Missile Command](https://github.com/MiSTer-devel/Arcade-MissileCommand_MiSTer) | | No | |
 | [Moon Patrol](https://github.com/MiSTer-devel/Arcade-MoonPatrol_MiSTer) | | Yes | |
