@@ -267,6 +267,7 @@
 | [PenguinKunWars](https://github.com/MiSTer-devel/Arcade-PenguinKunWars_MiSTer) | | No | |
 | [Performan](https://github.com/MiSTer-devel/Arcade-Performan_MiSTer) | | No | |
 | [Phoenix](https://github.com/MiSTer-devel/Arcade-Phoenix_MiSTer) | | No | |
+| [Pinball Action](https://github.com/MiSTer-devel/Arcade-PinballAction) | | No | |
 | [Pleiads](https://github.com/MiSTer-devel/Arcade-Pleiads_MiSTer) | | No | |
 | [PolyPlay](https://github.com/MiSTer-devel/Arcade-PolyPlay_MiSTer) | | No | |
 | [Pong](https://github.com/MiSTer-devel/Arcade-Pong_MiSTer) | | No | |
