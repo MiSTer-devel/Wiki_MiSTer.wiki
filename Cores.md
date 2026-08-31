@@ -283,6 +283,7 @@
 | [Raiden DX](https://github.com/MiSTer-devel/Arcade-Raiden2_MiSTer) | | Yes | |
 | [River Patrol](https://github.com/MiSTer-devel/Arcade-RiverPatrol_MiSTer) | | No | |
 | [Rally-X](https://github.com/MiSTer-devel/Arcade-RallyX_MiSTer) | New Rally-X | No | |
+| [RingKing](https://github.com/MiSTer-devel/Arcade-RingKing_MiSTer) | | No | |
 | [Robotron 2084](https://github.com/MiSTer-devel/Arcade-Robotron_MiSTer) | Alien Arena, Bubbles, Joust, Playball, Sinistar, Splat, Stargate | No | |
 | [Rush'n Attack / Green Beret](https://github.com/MiSTer-devel/Arcade-RushnAttack_MiSTer) | Mr. Goemon | No | |
 | [Salamander](https://github.com/MiSTer-devel/Arcade-Salamander_MiSTer) | | No | |
