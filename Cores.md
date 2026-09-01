@@ -332,6 +332,7 @@
 | [Tutankham](https://github.com/MiSTer-devel/Arcade-Tutankham_MiSTer) | | No | |
 | [Ultra Tank](https://github.com/MiSTer-devel/Arcade-Ultratank_MiSTer) | | No | |
 | [Universal Cosmic games](https://github.com/MiSTer-devel/Arcade-Cosmic_MiSTer) | Space Panic, Cosmic Alien, Magical Spot, Devil Zone & No Mans Land | Yes | |
+| [UPL Framebuffer games](https://github.com/MiSTer-devel/Arcade-UPLFramebuffer_MiSTer) | Ark Area, Atomic Robo-Kid, Mutant Night, Ninja-Kid II, Omega Fighter | Yes | |
 | [Vastar](https://github.com/MiSTer-devel/Arcade-Vastar_MiSTer) | Planet Probe | No | |
 | [VBall](https://github.com/MiSTer-devel/Arcade-VBall_MiSTer) | | Yes | | 
 | [Xaind Sleena](https://github.com/MiSTer-devel/Arcade-XSleena_MiSTer) | Xain'd Sleena bootleg B and BA | Yes | |
