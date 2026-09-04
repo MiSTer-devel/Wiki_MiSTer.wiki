@@ -106,6 +106,8 @@
 | [Game Boy, Game Boy Color 2P](https://github.com/MiSTer-devel/Gameboy_MiSTer/tree/Gameboy2P) |GAMEBOY2P| Yes | |
 | [Game Boy Advance](https://github.com/MiSTer-devel/GBA_MiSTer) |GBA| No | |
 | [Game Boy Advance 2P](https://github.com/MiSTer-devel/GBA_MiSTer/tree/GBA2P) |GBA2P| Yes | |
+| [Game King](https://github.com/MiSTer-devel/GameKing_MiSTer) |GameKing| No | |
+| [Game.Com](https://github.com/MiSTer-devel/GameCom_MiSTer) |GameCom| Yes | |
 | [Intellivision](https://github.com/MiSTer-devel/Intv_MiSTer) |Intellivision| No | |
 | [Interton VC4000](https://github.com/MiSTer-devel/VC4000_MiSTer) |VC4000| No | |
 | [Magnavox Odyssey²](https://github.com/MiSTer-devel/Odyssey2_MiSTer) |ODYSSEY2| No | |
@@ -116,6 +118,7 @@
 | [Nichibutsu My Vision](https://github.com/MiSTer-devel/MyVision_MiSTer) |MyVision| No | |
 | [Philips CD-i](https://github.com/MiSTer-devel/CDi_MiSTer) |CD-i| Yes | |
 | [PlayStation (PSX)](https://github.com/MiSTer-devel/PSX_MiSTer) |PSX| Yes | |
+| [PocketStation](https://github.com/MiSTer-devel/PocketStation_MiSTer) |PocketStation| No | |
 | [Pokémon Mini](https://github.com/MiSTer-devel/PokemonMini_MiSTer) |PokemonMini| Yes | |
 | [Sega 32X](https://github.com/MiSTer-devel/S32X_MiSTer) |S32X| Yes | |
 | [Sega CD/Mega-CD](https://github.com/MiSTer-devel/MegaCD_MiSTer) |MegaCD| Yes | |
