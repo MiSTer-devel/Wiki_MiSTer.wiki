@@ -279,6 +279,7 @@
 | [Pooyan](https://github.com/MiSTer-devel/Arcade-Pooyan_MiSTer) | | No | |
 | [Popeye](https://github.com/MiSTer-devel/Arcade-Popeye_MiSTer) | Sky Skipper | No | |
 | [Psychic 5](https://github.com/MiSTer-devel/Arcade-Psychic5_MiSTer) | | No | |
+| [Psikyo](https://github.com/MiSTer-devel/Arcade-Psikyo_MiSTer) | Battle K-Road, Gunbird, Samurai Aces, Strikers 1945, Tengai | Yes | |
 | [PsikyoSH2](https://github.com/MiSTer-devel/Arcade-PsikyoSH2_MiSTer) | | Yes | |
 | [QBert](https://github.com/MiSTer-devel/Arcade-QBert_MiSTer) | | No | |
 | [Qix](https://github.com/MiSTer-devel/Arcade-Qix_MiSTer) | Qix II | No | |
