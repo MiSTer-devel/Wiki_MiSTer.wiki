@@ -34,6 +34,7 @@
 | [Commodore 64, Ultimax](https://github.com/MiSTer-devel/C64_MiSTer) |C64| Yes | |
 | [Commodore 128](https://github.com/MiSTer-devel/C128_MiSTer) |C128| Yes | |
 | [Commodore Amiga](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer) |Amiga| Yes | |
+| [Commodore CBM-II](https://github.com/MiSTer-devel/CBM-II_MiSTer) |CBM-II| Yes | | 
 | [Commodore PET](https://github.com/MiSTer-devel/PET2001_MiSTer) |PET2001| No | |
 | [Commodore VIC-20](https://github.com/MiSTer-devel/VIC20_MiSTer) |VIC20| No | |
 | [Compukit UK101](https://github.com/MiSTer-devel/UK101_MiSTer) |UK101| No | |
