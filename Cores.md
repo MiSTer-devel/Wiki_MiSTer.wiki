@@ -296,6 +296,7 @@
 | [Salamander](https://github.com/MiSTer-devel/Arcade-Salamander_MiSTer) | | No | |
 | [Scooter Shooter](https://github.com/MiSTer-devel/Arcade-ScooterShooter_MiSTer) | | No | |
 | [Scramble](https://github.com/MiSTer-devel/Arcade-Scramble_MiSTer) | Amidar, Anteater, Armored Car, Battle of Atlantis, Calipso, Dark Planet, The End, Frogger, Lost Tomb, Mars, Mighty Monkey, Minefield, Moon War, Rescue, Speed Coin, Strategy X, Super Cobra, Tazz-Mania, Turtles | Yes | |
+| [Seibu Cup Soccer](https://github.com/MiSTer-devel/Arcade-SeibuCupSoccer_MiSTer ) | | Yes | |
 | [SD Gundam Psycho Salamander no Kyoui](https://github.com/MiSTer-devel/Arcade-GundamSD_MiSTer) | | Yes | |
 | [SD Gundam Sangokushi Rainbow Tairiku Senki](https://github.com/MiSTer-devel/Arcade-SDGundamRainbow_MiSTer) | | Yes | |
 | [Sega/Gremlin VIC Z80 Arcade hardware](https://github.com/MiSTer-devel/Arcade-SegaVICZ80_MiSTer) | Carnival, Pulsar | Yes | |
