@@ -112,6 +112,7 @@
 | [Game.Com](https://github.com/MiSTer-devel/GameCom_MiSTer) |GameCom| Yes | |
 | [Intellivision](https://github.com/MiSTer-devel/Intv_MiSTer) |Intellivision| No | |
 | [Interton VC4000](https://github.com/MiSTer-devel/VC4000_MiSTer) |VC4000| No | |
+| [Loopy](https://github.com/MiSTer-devel/Loopy_MiSTer) |Loopy| Yes | |
 | [Magnavox Odyssey²](https://github.com/MiSTer-devel/Odyssey2_MiSTer) |ODYSSEY2| No | |
 | [Neo Geo MVS/AES](https://github.com/MiSTer-devel/NeoGeo_MiSTer) |NEOGEO| Yes | |
 | [Neo Geo Pocket Color](https://github.com/MiSTer-devel/NGPC_MiSTer) |NGPC| Yes | |
