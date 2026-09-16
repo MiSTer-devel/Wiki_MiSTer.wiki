@@ -42,6 +42,7 @@
 | [EDSAC](https://github.com/MiSTer-devel/EDSAC_MiSTer) |EDSAC| No | |
 | [Elan Enterprise](https://github.com/MiSTer-devel/Enterprise_MiSTer) |Enterprise| Yes | |
 | [Electronika BK0011M](https://github.com/MiSTer-devel/BK0011M_MiSTer) |BK0011M| Yes | |
+| [FM-7/FM-77AV](https://github.com/MiSTer-devel/FM-7_MiSTer) |FM-7| Yes | |
 | [Galaksija](https://github.com/MiSTer-devel/Galaksija_MiSTer) |Galaksija| No | |
 | [Homelab KIT](https://github.com/MiSTer-devel/Homelab-MiSTer) |Homelab| No | |
 | [IBM PC/XT](https://github.com/MiSTer-devel/PCXT_MiSTer) |PCXT| Yes | |
