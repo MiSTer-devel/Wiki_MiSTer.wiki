@@ -348,6 +348,7 @@
 | [VBall](https://github.com/MiSTer-devel/Arcade-VBall_MiSTer) | | Yes | | 
 | [Xaind Sleena](https://github.com/MiSTer-devel/Arcade-XSleena_MiSTer) | Xain'd Sleena bootleg B and BA | Yes | |
 | [Xevious](https://github.com/MiSTer-devel/Arcade-Xevious_MiSTer) | Super Xevious | No | |
+| [Xybots](https://github.com/MiSTer-devel/Arcade-Xybots_MiSTer) | | Yes | |
 | [Zaxxon](https://github.com/MiSTer-devel/Arcade-Zaxxon_MiSTer) | Super Zaxxon, Future Spy | Yes | |
 | [Zig Zag](https://github.com/MiSTer-devel/Arcade-ZigZag_MiSTer) | | No | |
 
