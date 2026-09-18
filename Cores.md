@@ -346,6 +346,7 @@
 | [UPL Framebuffer games](https://github.com/MiSTer-devel/Arcade-UPLFramebuffer_MiSTer) | Ark Area, Atomic Robo-Kid, Mutant Night, Ninja-Kid II, Omega Fighter | Yes | |
 | [Vastar](https://github.com/MiSTer-devel/Arcade-Vastar_MiSTer) | Planet Probe | No | |
 | [VBall](https://github.com/MiSTer-devel/Arcade-VBall_MiSTer) | | Yes | | 
+| [Vindicators](https://github.com/MiSTer-devel/Arcade-Vindicators_MiSTer) | | Yes | | 
 | [Xaind Sleena](https://github.com/MiSTer-devel/Arcade-XSleena_MiSTer) | Xain'd Sleena bootleg B and BA | Yes | |
 | [Xevious](https://github.com/MiSTer-devel/Arcade-Xevious_MiSTer) | Super Xevious | No | |
 | [Xybots](https://github.com/MiSTer-devel/Arcade-Xybots_MiSTer) | | Yes | |
