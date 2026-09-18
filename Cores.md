@@ -184,6 +184,7 @@
 | [BattleZone](https://github.com/MiSTer-devel/Arcade-BattleZone_MiSTer) | Red Baron, Bradley Trainer | No | |
 | [Berzerk](https://github.com/MiSTer-devel/Arcade-Berzerk_MiSTer) | | No | |
 | [Black Widow](https://github.com/MiSTer-devel/Arcade-BlackWidow_MiSTer) | Gravitar, Lunar Battle | Yes | |
+| [Blasteroids](https://github.com/MiSTer-devel/Arcade-Blasteroids_MiSTer) | | Yes | |
 | [Blockade](https://github.com/MiSTer-devel/Arcade-Blockade_MiSTer) | CoMotion, Hustle, Blasto | No | |
 | [Blood Bros](https://github.com/MiSTer-devel/Arcade-BloodBros_MiSTer) | | Yes | |
 | [Blue Print](https://github.com/MiSTer-devel/Arcade-BluePrint_MiSTer) | Grasspin, Saturn | No | |
