@@ -76,8 +76,9 @@ This varies from core to core, but it can take upwards of a month in some situat
 ### Is MiSTer-devel the only way to get into update_all?
 
 Absolutely not. In fact, if your goal is to get into [update_all](https://github.com/theypsilon/Update_All_MiSTer), MiSTer-devel is probably the most restrictive path. Because update_all is its own project outside of the official MiSTer project, it can include other project-adjacent repos (like [JTCores](https://github.com/jotego/jtcores) and [Coin-Op Collection](https://github.com/Coin-OpCollection/Distribution-MiSTerFPGA)). If your primary goal is to be included in update_all, there are other (easier) avenues to try:
-- You can reach out to [theypsilon](https://github.com/theypsilon) for inclusion in the Other Cores section of update_all
 - You can clone the [Custom Database Repo](https://github.com/theypsilon/DB-Template_MiSTer), follow the instructions there, and distribute a `downloader_[repo-name].ini` file. If a user puts that file in their /media/fat folder, update_all will automatically download your cores whenever it's run.
+- You can reach out to [Jotego](https://github.com/jotego) and see if he has interest in collaborating
+- You can reach out to [theypsilon](https://github.com/theypsilon) to see if he has interest in collaborating
 
 ### Is MiSTer-devel Anti-AI?
 
