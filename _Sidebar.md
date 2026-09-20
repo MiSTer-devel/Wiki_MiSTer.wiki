@@ -77,7 +77,7 @@ FPGA Cores
 
 ### Development
 ---
-* [Contributing a Core to MiSTer FPGA](Contributing-a-Core-to-MiSTer-FPGA)
+* [Contributing a Core to MiSTer devel](Contributing-a-Core-to-MiSTer-devel)
 * [Template core](https://github.com/MiSTer-devel/Template_MiSTer)
 * [Core porting notes](Core-porting-notes)
 * [Core configuration string](Core-configuration-string)
