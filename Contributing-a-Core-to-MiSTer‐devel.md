@@ -1,6 +1,7 @@
 MiSTer is an open project and welcomes developers who want to contribute new cores. MiSTer-devel is one of the many repos of MiSTer cores supported by updaters.
 
-**This is a living document, and basically everything is subject to change. This is a process we are feeling out as we do it, and we are sorry for any bumps. Everyone involved is doing the best we can. :)**
+`This is a living document, and basically everything is subject to change. This is a process we are feeling out as we do it, and we are sorry for any bumps. Everyone involved is doing the best we can.
+`
 
 ## Core Submission Guidelines
 
