@@ -56,7 +56,7 @@ Once your repo is ready, and your code is properly tested, send a link to your r
 
 These are much more nebulous than the guidelines above, but will hopefully give you an idea as to what we are looking for when we review a core submission.
 
-- **Does the code follow the guidelines above?**: This one is obvious, but it should be listed here as it is the first part of the process. One thing to dispel, however, is the idea that if you don't follow one of the guidelines above doesn't disqualify you immediately. One of the reasons for review is to give feedback and, if we see that you missed a guideline, we will include it in a list of fixes. It's the refusal to follow the guidelines that will disqualify you.
+- **Does the code follow the guidelines above?**: This one is obvious, but it should be listed here as it is the first part of the process. One thing to dispel, however, is the idea that if you don't follow one of the guidelines you are automatically disqualified. One of the reasons for review is to give feedback and, if we see that you missed a guideline, we will include it in a list of fixes. It's the refusal to follow the guidelines that will disqualify you.
 
 - **Does the developer understand their code?**: In this brave new future of AI, a lot of folks are making cores by prompting their favorite LLM to do it, and have little interaction with the process. _There is nothing wrong with this_, and we don't want folks to feel discouraged. There is something very cool about watching a core come to life, even if your interaction with the bring up is minimal. With that said, if you're submitting to MiSTer-devel, you should understand your code as it is core to the next bullet point.
 
