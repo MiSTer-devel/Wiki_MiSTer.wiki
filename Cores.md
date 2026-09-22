@@ -282,6 +282,7 @@
 | [Phoenix](https://github.com/MiSTer-devel/Arcade-Phoenix_MiSTer) | | No | |
 | [Pinball Action](https://github.com/MiSTer-devel/Arcade-PinballAction) | | No | |
 | [Pleiads](https://github.com/MiSTer-devel/Arcade-Pleiads_MiSTer) | | No | |
+| [PolePosition](https://github.com/MiSTer-devel/Arcade-PolePosition_MiSTer) | | No | |
 | [PolyPlay](https://github.com/MiSTer-devel/Arcade-PolyPlay_MiSTer) | | No | |
 | [Pong](https://github.com/MiSTer-devel/Arcade-Pong_MiSTer) | | No | |
 | [Pooyan](https://github.com/MiSTer-devel/Arcade-Pooyan_MiSTer) | | No | |
