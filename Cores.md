@@ -236,6 +236,7 @@
 | [Food Fight](https://github.com/MiSTer-devel/Arcade-FoodFight_MiSTer) | | No | |
 | [Freeze](https://github.com/MiSTer-devel/Arcade-Freeze_MiSTer) | Freeze, Jack the Giantkiller, Zzyzzyxx, Super Casino, Tri-Pool | No | |
 | [Frenzy](https://github.com/MiSTer-devel/Arcade-Frenzy_MiSTer) | | No | |
+| [Fuuki FG2/FG3](https://github.com/MiSTer-devel/Arcade-Fuuki_MiSTer) | Asura Blade, Asura Buster, Gyakuten!! Puzzle Bancho, Susume! Mile Smile - Go Go! Mile Smile | Yes | |
 | [Galaga](https://github.com/MiSTer-devel/Arcade-Galaga_MiSTer) | | No | |
 | [Galaxian](https://github.com/MiSTer-devel/Arcade-Galaxian_MiSTer) | Azurian Attack, Black Hole, Catacomb, Clean Sweep, Devil Fish, King And Balloon, Lucky Today, Moon Cresta, Mr. Do's Nightmare, Omega, Orbitron, Pisces, UniWar S, Victory, War of the Bugs | No | |
 | [Galivan](https://github.com/MiSTer-devel/Arcade-Galivan_MiSTer) | Cosmo Police Galivan, UFO Robo Dangar | No | |
