@@ -170,6 +170,7 @@
 | [Arkanoid](https://github.com/MiSTer-devel/Arcade-Arkanoid_MISTer) | | No | |
 | [Act-Fancer: Cybernetick Hyper Weapon](https://github.com/MiSTer-devel/Arcade-ActFancer_MISTer) | | Yes | |
 | [Asteroids Deluxe](https://github.com/MiSTer-devel/Arcade-Asteroids_MiSTer) | Asteroids, Asteroids Deluxe, Lunar Lander | Yes | |
+| [Asuka & Asuka](https://github.com/MiSTer-devel/Arcade-TaitoAsuka_MiSTer) | Asuka & Asuka, Bonze Adventure, Cadash, Galmedes, Kokontouzai Eto Monogatari, Maze of Flott, U.N. Defense Force: Earth Joker | Yes | |
 | [Atari System-1](https://github.com/MiSTer-devel/Arcade-Atari-system1_MiSTer) | Marble Madness, Peter Pack Rat, Indiana Jones, Roadrunner, Road Blasters | Yes | |
 | [Atari System-2](https://github.com/MiSTer-devel/Arcade-AtariSystem2_MiSTer) | 720 Degrees, APB - All Points Bulletin, Championship Sprint, Paperboy, Super Sprint | Yes | |
 | [Atari Tetris](https://github.com/MiSTer-devel/Arcade-ATetris_MiSTer) | | No | |
