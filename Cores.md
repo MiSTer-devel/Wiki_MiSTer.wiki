@@ -308,7 +308,7 @@
 | [SD Gundam Psycho Salamander no Kyoui](https://github.com/MiSTer-devel/Arcade-GundamSD_MiSTer) | | Yes | |
 | [SD Gundam Sangokushi Rainbow Tairiku Senki](https://github.com/MiSTer-devel/Arcade-SDGundamRainbow_MiSTer) | | Yes | |
 | [Sega/Gremlin VIC Z80 Arcade hardware](https://github.com/MiSTer-devel/Arcade-SegaVICZ80_MiSTer) | Carnival, Pulsar | Yes | |
-| [Sega G80V](https://github.com/MiSTer-devel/Arcade-SegaG80V_MiSTer) | Star Trek, Tac Scan, Zektor, Eliminator | Yes | |
+| [Sega G80V](https://github.com/MiSTer-devel/Arcade-SegaG80V_MiSTer) | Star Trek, Tac Scan, Zektor, Eliminator, Space Fury | Yes | |
 | [Sega ST-V](https://github.com/MiSTer-devel/Saturn_MiSTer) | | Yes | |
 | [Sega System 1](https://github.com/MiSTer-devel/Arcade-SEGASYS1_MiSTer) | 4-D Warriors, Block Gal, Bullfight, Flicky, I'm Sorry, Mister Viking, My Hero, Pitfall II, Rafflesia, Regulus, Sega Ninja, Spatter, Star Jacker, Swat, TeddyBoy Blues, Up'n Down, Water Match, Wonder Boy | No | |
 | [Sega System E](https://github.com/MiSTer-devel/SMS_MiSTer) | Hang-On Jr, Slap Shooter, Transformer, Pythagoras no Nazo, Opa Opa, Fantasy Zone II - The Tears of Opa-Opa, Tetris, Megumi Rescue | Yes | |
