@@ -72,10 +72,13 @@ This varies from core to core, but it can take upwards of a month in some situat
 
 ### Is MiSTer-devel the only way to get into update_all?
 
-Absolutely not. In fact, if your goal is to get into [update_all](https://github.com/theypsilon/Update_All_MiSTer), MiSTer-devel is among the most restrictive paths. But, because update_all is its own entity outside of the official MiSTer project, it can include unaffiliated repos like [JTCores](https://github.com/jotego/jtcores) and [Coin-Op Collection](https://github.com/Coin-OpCollection/Distribution-MiSTerFPGA). If your primary goal is to be included in update_all, there are other options beyond MiSTer-devel:
-- You can clone the [Custom Database Repo](https://github.com/theypsilon/DB-Template_MiSTer), follow the instructions there, and distribute a `downloader_[repo-name].ini` file. If a user puts that file in their /media/fat folder, update_all will automatically download your cores whenever it's run.
-- You can reach out to [Jotego](https://github.com/jotego) and see if he has interest in collaborating
-- You can reach out to [theypsilon](https://github.com/theypsilon) to see if he has interest in collaborating
+Absolutely not. In fact, if your goal is to get into [update_all](https://github.com/theypsilon/Update_All_MiSTer), MiSTer-devel is just one of the different paths. But, because update_all is its own entity outside of the official MiSTer project, it can include unaffiliated repos like [JTCores](https://github.com/jotego/jtcores) and [Coin-Op Collection](https://github.com/Coin-OpCollection/Distribution-MiSTerFPGA). If your primary goal is to be included in update_all, there are other options beyond MiSTer-devel:
+- You can reach out to [Jotego](https://github.com/jotego) and see if he has interest in collaborating.
+- You can reach out to [Coin-Op Collection](https://github.com/atrac17) and see if they have interest in collaborating.
+- You can reach out to [theypsilon](https://github.com/theypsilon) to see if he has interest in collaborating.
+
+And if you prefer not to follow any of the previous paths and don't mind sharing a minimal setup for your users to get updates, consider sharing a [drop-in database](https://github.com/MiSTer-devel/Downloader_MiSTer/blob/main/docs/drop-in-databases.md) file:
+- You can clone the [Custom Database Repo](https://github.com/theypsilon/DB-Template_MiSTer), follow the instructions there, and distribute a `downloader_[repo-name].ini` file. If a user puts that file in their /media/fat folder, update and update_all will automatically download your cores whenever they're run.
 
 ### Is MiSTer-devel Anti-AI?
 
