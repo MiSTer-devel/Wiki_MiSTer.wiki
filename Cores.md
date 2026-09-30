@@ -268,6 +268,7 @@
 | [Lady Bug](https://github.com/MiSTer-devel/Arcade-LadyBug_MiSTer) | Lady Bug, Snap Jack, Dorodon, Cosmic Avenger | No | |
 | [Laserdisc Games](https://github.com/MiSTer-devel/Arcade-LaserdiscGames_MiSTer) | Dragon's Lair, Space Ace | Yes | |
 | [Legionnaire](https://github.com/MiSTer-devel/Arcade-Legionnaire_MiSTer) | | Yes | |
+| [Leland System](https://github.com/MiSTer-devel/Arcade-Leland_MiSTer) | | Yes | |
 | [Major Havoc](https://github.com/MiSTer-devel/Arcade-MajorHavoc_MiSTer) | | Yes | |
 | [Marble Madness II](https://github.com/MiSTer-devel/Arcade-MarbleMadness2_MiSTer) | | Yes | |
 | [Mario Bros](https://github.com/MiSTer-devel/Arcade-MarioBros_MiSTer) | | No | |
@@ -291,6 +292,7 @@
 | [Pong](https://github.com/MiSTer-devel/Arcade-Pong_MiSTer) | | No | |
 | [Pooyan](https://github.com/MiSTer-devel/Arcade-Pooyan_MiSTer) | | No | |
 | [Popeye](https://github.com/MiSTer-devel/Arcade-Popeye_MiSTer) | Sky Skipper | No | |
+| [Primal Rage](https://github.com/MiSTer-devel/Arcade-PrimalRage_MiSTer) | | Yes | |
 | [Psychic 5](https://github.com/MiSTer-devel/Arcade-Psychic5_MiSTer) | | No | |
 | [Psikyo](https://github.com/MiSTer-devel/Arcade-Psikyo_MiSTer) | Battle K-Road, Gunbird, Samurai Aces, Strikers 1945, Tengai | Yes | |
 | [PsikyoSH2](https://github.com/MiSTer-devel/Arcade-PsikyoSH2_MiSTer) | | Yes | |
