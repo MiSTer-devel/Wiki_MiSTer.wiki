@@ -320,6 +320,7 @@
 | [Sega VCO](https://github.com/MiSTer-devel/Arcade-SegaVCO_MiSTer) | Buck Rogers Planet of Zoom, Turbo | Yes | |
 | [Sega X Board](https://github.com/MiSTer-devel/Arcade-SegaXBoard_MiSTer) | A.B. Cop, After Burner, After Burner II, GP Rider, Last Survivor, Line of Fire, Racing Hero, Super Monaco GP, Thunder Blade | Yes | |
 | [Silver Land](https://github.com/MiSTer-devel/Arcade-SilverLand_MiSTer) | | No | |
+| [Skull & Crossbones](https://github.com/MiSTer-devel/Arcade-SkullXBones_MiSTer) | | Yes | |
 | [Sky Smasher](https://github.com/MiSTer-devel/Arcade_SkySmasher_MiSTer) | | Yes | |
 | [SNK 6502 Arcade hardware](https://github.com/MiSTer-devel/Arcade-SNK6502_MiSTer) | Nibbler, Fantasy, Pioneer Balloon, Vanguard | No | |
 | [SNK Triple Z80 Arcade hardware](https://github.com/MiSTer-devel/Arcade-SNK_TripleZ80_MiSTer) | ASO, Alpha Mission, Arian Mission | No | |
