@@ -317,6 +317,7 @@
 | [Sega ST-V](https://github.com/MiSTer-devel/Saturn_MiSTer) | | Yes | |
 | [Sega System 1](https://github.com/MiSTer-devel/Arcade-SEGASYS1_MiSTer) | 4-D Warriors, Block Gal, Bullfight, Flicky, I'm Sorry, Mister Viking, My Hero, Pitfall II, Rafflesia, Regulus, Sega Ninja, Spatter, Star Jacker, Swat, TeddyBoy Blues, Up'n Down, Water Match, Wonder Boy | No | |
 | [Sega System E](https://github.com/MiSTer-devel/SMS_MiSTer) | Hang-On Jr, Slap Shooter, Transformer, Pythagoras no Nazo, Opa Opa, Fantasy Zone II - The Tears of Opa-Opa, Tetris, Megumi Rescue | Yes | |
+| [Sega VCO](https://github.com/MiSTer-devel/Arcade-SegaVCO_MiSTer) | Buck Rogers Planet of Zoom, Turbo | Yes | |
 | [Sega X Board](https://github.com/MiSTer-devel/Arcade-SegaXBoard_MiSTer) | A.B. Cop, After Burner, After Burner II, GP Rider, Last Survivor, Line of Fire, Racing Hero, Super Monaco GP, Thunder Blade | Yes | |
 | [Silver Land](https://github.com/MiSTer-devel/Arcade-SilverLand_MiSTer) | | No | |
 | [Sky Smasher](https://github.com/MiSTer-devel/Arcade_SkySmasher_MiSTer) | | Yes | |
