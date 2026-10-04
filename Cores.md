@@ -302,6 +302,7 @@
 | [Raiden](https://github.com/MiSTer-devel/Arcade-Raiden_MiSTer) | | Yes | |
 | [Raiden II](https://github.com/MiSTer-devel/Arcade-Raiden2_MiSTer) | | Yes | |
 | [Raiden DX](https://github.com/MiSTer-devel/Arcade-Raiden2_MiSTer) | | Yes | |
+| [Rampart](https://github.com/MiSTer-devel/Arcade-Rampart_MiSTer) | | Yes | |
 | [River Patrol](https://github.com/MiSTer-devel/Arcade-RiverPatrol_MiSTer) | | No | |
 | [Rally-X](https://github.com/MiSTer-devel/Arcade-RallyX_MiSTer) | New Rally-X | No | |
 | [RingKing](https://github.com/MiSTer-devel/Arcade-RingKing_MiSTer) | | No | |
