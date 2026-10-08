@@ -281,7 +281,7 @@
 | [Naughty Boy](https://github.com/MiSTer-devel/Arcade-NaughtyBoy_MiSTer) | | No | |
 | [Night Slashers](https://github.com/MiSTer-devel/Arcade-NightSlashers_MiSTer) | | Yes | |
 | [Ninja-Kun: Majō no Bōken](https://github.com/MiSTer-devel/Arcade-NinjaKun_MiSTer) | | No | |
-| [Off The Wall](https://github.com/MiSTer-devel/Arcade-OffTheWall_MiSTer) | | Yes | |
+| [Off the Wall](https://github.com/MiSTer-devel/Arcade-OffTheWall_MiSTer) | | Yes | |
 | [Pac-Man / Puck Man](https://github.com/MiSTer-devel/Arcade-Pacman_MiSTer) | Alibaba and 40 Thieves, Birdiy, Crush Roller, Dream Shopper, Eeekk!, Eggor, Eyes, Gorkans, Jr. Pac-Man, Jump Shot, Lizard Wizard, Mr. TNT, Ms. Pac-Man, Pac-Man Club, Pac-Man Plus, Pac Manic Miner Man, Ponpoko, Super Glob, Van-Van Car, Woodpecker | No | |
 | [Pengo](https://github.com/MiSTer-devel/Arcade-Pengo_MiSTer) | | No | |
 | [PenguinKunWars](https://github.com/MiSTer-devel/Arcade-PenguinKunWars_MiSTer) | | No | |
@@ -323,6 +323,7 @@
 | [Sega System E](https://github.com/MiSTer-devel/SMS_MiSTer) | Hang-On Jr, Slap Shooter, Transformer, Pythagoras no Nazo, Opa Opa, Fantasy Zone II - The Tears of Opa-Opa, Tetris, Megumi Rescue | Yes | |
 | [Sega VCO](https://github.com/MiSTer-devel/Arcade-SegaVCO_MiSTer) | Buck Rogers Planet of Zoom, Turbo | Yes | |
 | [Sega X Board](https://github.com/MiSTer-devel/Arcade-SegaXBoard_MiSTer) | A.B. Cop, After Burner, After Burner II, GP Rider, Last Survivor, Line of Fire, Racing Hero, Super Monaco GP, Thunder Blade | Yes | |
+| [Shuuz](https://github.com/MiSTer-devel/Arcade-Shuuz_MiSTer) | | Yes | |
 | [Silver Land](https://github.com/MiSTer-devel/Arcade-SilverLand_MiSTer) | | No | |
 | [Skull & Crossbones](https://github.com/MiSTer-devel/Arcade-SkullXBones_MiSTer) | | Yes | |
 | [Sky Smasher](https://github.com/MiSTer-devel/Arcade_SkySmasher_MiSTer) | | Yes | |
