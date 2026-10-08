@@ -304,6 +304,7 @@
 | [Raiden DX](https://github.com/MiSTer-devel/Arcade-Raiden2_MiSTer) | | Yes | |
 | [Rally-X](https://github.com/MiSTer-devel/Arcade-RallyX_MiSTer) | New Rally-X | No | |
 | [Rampart](https://github.com/MiSTer-devel/Arcade-Rampart_MiSTer) | | Yes | |
+| [Relief Pitcher](https://github.com/MiSTer-devel/Arcade-ReliefPitcher_MiSTer) | | Yes | |
 | [RingKing](https://github.com/MiSTer-devel/Arcade-RingKing_MiSTer) | | No | |
 | [River Patrol](https://github.com/MiSTer-devel/Arcade-RiverPatrol_MiSTer) | | No | |
 | [Robotron 2084](https://github.com/MiSTer-devel/Arcade-Robotron_MiSTer) | Alien Arena, Bubbles, Joust, Playball, Sinistar, Splat, Stargate | No | |
