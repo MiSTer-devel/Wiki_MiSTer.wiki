@@ -21,6 +21,7 @@
 | [Apple Macintosh Plus](https://github.com/MiSTer-devel/MacPlus_MiSTer) |MACPLUS| Yes | |
 | [Apple Macintosh LC](https://github.com/MiSTer-devel/MacLC_MiSTer) |MacLC| Yes | |
 | [Apple Macintosh SE/30](https://github.com/MiSTer-devel/MacSE30_MiSTer) |MACSE30| Yes | |
+| [Apple Macintosh Quadra 800](https://github.com/MiSTer-devel/MacQuadra800_MiSTer) |MacQuadra800| Yes | |
 | [Atari 800XL](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI800| Yes | |
 | [Atari ST/STe](https://github.com/MiSTer-devel/AtariST_MiSTer) |AtariST| Yes | |
 | [Bandai RX-78](https://github.com/MiSTer-devel/RX-78_MiSTer) |RX78| No | |
@@ -57,6 +58,7 @@
 | [National JR-100](https://github.com/MiSTer-devel/JR100_MiSTer) |JR100| No | |
 | [NEC PC-8801](https://github.com/MiSTer-devel/PC88_MiSTer) |PC8801| Yes | |
 | [NeXT](https://github.com/MiSTer-devel/NeXT_MiSTer) |NeXT| Yes | |
+| [NeXT-Color](https://github.com/MiSTer-devel/NeXT-Color_MiSTer) |NeXT-Color| Yes | |
 | [PMD 85](https://github.com/MiSTer-devel/PMD85_MiSTer) |PMD85| Yes | |
 | [Ondra SPO 186](https://github.com/MiSTer-devel/OndraSPO186_MiSTer) |Ondra_SPO186| No | |
 | [Orao](https://github.com/MiSTer-devel/Orao_MiSTer) |ORAO| No | |
@@ -69,6 +71,8 @@
 | [Sord M5](https://github.com/MiSTer-devel/SordM5_MiSTer) |Sord M5| No | |
 | [Specialist/MX](https://github.com/MiSTer-devel/Specialist_MiSTer) |SPMX| No | |
 | [Spectravideo SV-328](https://github.com/MiSTer-devel/SVI328_MiSTer) |SVI328| Yes | |
+| [Sun-2](https://github.com/MiSTer-devel/Sun-2_MiSTer) |Sun-2| Yes | |
+| [Sun-3](https://github.com/MiSTer-devel/Sun-3_MiSTer) |Sun-2| Yes | |
 | [Tandy 1000](https://github.com/MiSTer-devel/Tandy1000_MiSTer) |Tandy1000| Yes | |
 | [PCjr](https://github.com/MiSTer-devel/PCjr_MiSTer) |PCjr| Yes | |
 | [Tatung Einstein TC-01](https://github.com/MiSTer-devel/TatungEinstein_MiSTer) |TatungEinstein| No | |
