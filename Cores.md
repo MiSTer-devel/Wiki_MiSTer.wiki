@@ -19,6 +19,7 @@
 | [Apple IIgs](https://github.com/MiSTer-devel/Apple-IIgs_MiSTer) |Apple-IIgs| Yes | |
 | [Apple III](https://github.com/MiSTer-devel/Apple-III_MiSTer) |Apple-III| No | |
 | [Apple Lisa](https://github.com/MiSTer-devel/Apple-Lisa_MiSTer) |Apple-Lisa| Yes | |
+| [Apple Macintosh IIcx](https://github.com/MiSTer-devel/MacSE30_MiSTer) |MACIICX| Yes | |
 | [Apple Macintosh Plus](https://github.com/MiSTer-devel/MacPlus_MiSTer) |MACPLUS| Yes | |
 | [Apple Macintosh LC](https://github.com/MiSTer-devel/MacLC_MiSTer) |MacLC| Yes | |
 | [Apple Macintosh SE/30](https://github.com/MiSTer-devel/MacSE30_MiSTer) |MACSE30| Yes | |
