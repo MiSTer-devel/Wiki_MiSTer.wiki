@@ -74,7 +74,7 @@
 | [Specialist/MX](https://github.com/MiSTer-devel/Specialist_MiSTer) |SPMX| No | |
 | [Spectravideo SV-328](https://github.com/MiSTer-devel/SVI328_MiSTer) |SVI328| Yes | |
 | [Sun-2](https://github.com/MiSTer-devel/Sun-2_MiSTer) |Sun-2| Yes | |
-| [Sun-3](https://github.com/MiSTer-devel/Sun-3_MiSTer) |Sun-2| Yes | |
+| [Sun-3](https://github.com/MiSTer-devel/Sun-3_MiSTer) |Sun-3| Yes | |
 | [Tandy 1000](https://github.com/MiSTer-devel/Tandy1000_MiSTer) |Tandy1000| Yes | |
 | [PCjr](https://github.com/MiSTer-devel/PCjr_MiSTer) |PCjr| Yes | |
 | [Tatung Einstein TC-01](https://github.com/MiSTer-devel/TatungEinstein_MiSTer) |TatungEinstein| No | |
