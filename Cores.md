@@ -42,7 +42,7 @@
 | [Commodore PET](https://github.com/MiSTer-devel/PET2001_MiSTer) |PET2001| No | |
 | [Commodore VIC-20](https://github.com/MiSTer-devel/VIC20_MiSTer) |VIC20| No | |
 | [Compukit UK101](https://github.com/MiSTer-devel/UK101_MiSTer) |UK101| No | |
-| [Cray XMP](https://github.com/MiSTer-devel/Cray-XMP_MiSTer) |PDP1| No | |
+| [Cray XMP](https://github.com/MiSTer-devel/Cray-XMP_MiSTer) |Cray-XMP| No | |
 | [DEC PDP-1](https://github.com/MiSTer-devel/PDP1_MiSTer) |PDP1| No | |
 | [EDSAC](https://github.com/MiSTer-devel/EDSAC_MiSTer) |EDSAC| No | |
 | [Elan Enterprise](https://github.com/MiSTer-devel/Enterprise_MiSTer) |Enterprise| Yes | |
