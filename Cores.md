@@ -347,7 +347,7 @@
 | [Space Race](https://github.com/MiSTer-devel/Arcade-SpaceRace_MiSTer) | | No | |
 | [Sprint 1](https://github.com/MiSTer-devel/Arcade-Sprint1_MiSTer) | | No | |
 | [Sprint 2](https://github.com/MiSTer-devel/Arcade-Sprint2_MiSTer) | | No | |
-| [Star Castle](https://github.com/MiSTer-devel/Arcade-StarWars_MiSTer) | Armor Attack, Barrier, Rip Off, Space Wars, Starhawk, War of the Worlds, Warrior | Yes | |
+| [Star Castle](https://github.com/MiSTer-devel/Arcade-StarCastle_MiSTer) | Armor Attack, Barrier, Rip Off, Space Wars, Starhawk, War of the Worlds, Warrior | Yes | |
 | [Star Wars](https://github.com/MiSTer-devel/Arcade-StarWars_MiSTer) | Empire Strikes Back | Yes | |
 | [StarForce](https://github.com/MiSTer-devel/Arcade-StarForce_MiSTer) | | No | |
 | [Subs](https://github.com/MiSTer-devel/Arcade-Subs_MiSTer) | | Yes | |
