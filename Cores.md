@@ -86,6 +86,7 @@
 | [Tomy Tutor](https://github.com/MiSTer-devel/TomyTutor_MiSTer) |TomyTutor| No | |
 | [TRS-80 Model 1](https://github.com/MiSTer-devel/TRS-80_MiSTer) |TRS-80| No | |
 | [TSConf](https://github.com/MiSTer-devel/TSConf_MiSTer) |TSConf| Yes | |
+| [UKNC](https://github.com/MiSTer-devel/UKNC_MiSTer) |UKNC| Yes | |
 | [Vector-06C](https://github.com/MiSTer-devel/Vector-06C_MiSTer) |VECTOR06| No | |
 | [VT52](https://github.com/MiSTer-devel/VT52_MiSTer) |VT52| No | |
 | [VTech Laser 310](https://github.com/MiSTer-devel/Laser310_MiSTer) |Laser| No | |
