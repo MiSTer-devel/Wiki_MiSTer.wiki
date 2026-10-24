@@ -72,6 +72,7 @@
 | [SGI Indy](https://github.com/MiSTer-devel/SGIIndy_MiSTer) |SGIIndy| Yes | |
 | [Sinclair QL](https://github.com/MiSTer-devel/QL_MiSTer) |QL| Yes | |
 | [Sord M5](https://github.com/MiSTer-devel/SordM5_MiSTer) |Sord M5| No | |
+| [Soyuz-Neon PK-11/16](https://github.com/MiSTer-devel/Neon_MiSTer) |Neon| Yes | |
 | [Specialist/MX](https://github.com/MiSTer-devel/Specialist_MiSTer) |SPMX| No | |
 | [Spectravideo SV-328](https://github.com/MiSTer-devel/SVI328_MiSTer) |SVI328| Yes | |
 | [Sun-2](https://github.com/MiSTer-devel/Sun-2_MiSTer) |Sun-2| Yes | |
