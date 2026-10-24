@@ -24,7 +24,6 @@
 | [Apple Macintosh LC](https://github.com/MiSTer-devel/MacLC_MiSTer) |MacLC| Yes | |
 | [Apple Macintosh SE/30](https://github.com/MiSTer-devel/MacSE30_MiSTer) |MACSE30| Yes | |
 | [Apple Macintosh Quadra 800](https://github.com/MiSTer-devel/MacQuadra800_MiSTer) |MacQuadra800| Yes | |
-| [Apple Power Macintosh 7300](https://github.com/MiSTer-devel/MacPPC7300_MiSTer) |MacPPC7300| Yes | |
 | [Atari 800XL](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI800| Yes | |
 | [Atari ST/STe](https://github.com/MiSTer-devel/AtariST_MiSTer) |AtariST| Yes | |
 | [Bandai RX-78](https://github.com/MiSTer-devel/RX-78_MiSTer) |RX78| No | |
