@@ -125,6 +125,7 @@
 | [Game Boy Advance 2P](https://github.com/MiSTer-devel/GBA_MiSTer/tree/GBA2P) |GBA2P| Yes | |
 | [Game King](https://github.com/MiSTer-devel/GameKing_MiSTer) |GameKing| No | |
 | [Game.Com](https://github.com/MiSTer-devel/GameCom_MiSTer) |GameCom| Yes | |
+| [Hitachi Basic Master Jr](https://github.com/MiSTer-devel/BasicMasterJr_MiSTer) |BasicMasterJr| No | |
 | [Intellivision](https://github.com/MiSTer-devel/Intv_MiSTer) |Intellivision| No | |
 | [Interton VC4000](https://github.com/MiSTer-devel/VC4000_MiSTer) |VC4000| No | |
 | [Loopy](https://github.com/MiSTer-devel/Loopy_MiSTer) |Loopy| Yes | |
