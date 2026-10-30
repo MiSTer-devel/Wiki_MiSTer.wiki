@@ -49,6 +49,7 @@
 | [Electronika BK0011M](https://github.com/MiSTer-devel/BK0011M_MiSTer) |BK0011M| Yes | |
 | [FM-7/FM-77AV](https://github.com/MiSTer-devel/FM-7_MiSTer) |FM-7| Yes | |
 | [Galaksija](https://github.com/MiSTer-devel/Galaksija_MiSTer) |Galaksija| No | |
+| [Hitachi Basic Master Jr](https://github.com/MiSTer-devel/BasicMasterJr_MiSTer) |BasicMasterJr| No | |
 | [Homelab KIT](https://github.com/MiSTer-devel/Homelab-MiSTer) |Homelab| No | |
 | [IBM PC/XT](https://github.com/MiSTer-devel/PCXT_MiSTer) |PCXT| Yes | |
 | [Interact Home Computer](https://github.com/MiSTer-devel/Interact_MiSTer) |Interact| No | |
@@ -125,7 +126,6 @@
 | [Game Boy Advance 2P](https://github.com/MiSTer-devel/GBA_MiSTer/tree/GBA2P) |GBA2P| Yes | |
 | [Game King](https://github.com/MiSTer-devel/GameKing_MiSTer) |GameKing| No | |
 | [Game.Com](https://github.com/MiSTer-devel/GameCom_MiSTer) |GameCom| Yes | |
-| [Hitachi Basic Master Jr](https://github.com/MiSTer-devel/BasicMasterJr_MiSTer) |BasicMasterJr| No | |
 | [Intellivision](https://github.com/MiSTer-devel/Intv_MiSTer) |Intellivision| No | |
 | [Interton VC4000](https://github.com/MiSTer-devel/VC4000_MiSTer) |VC4000| No | |
 | [Loopy](https://github.com/MiSTer-devel/Loopy_MiSTer) |Loopy| Yes | |
