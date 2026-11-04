@@ -73,6 +73,7 @@
 | [Sharp X68000](https://github.com/MiSTer-devel/X68000_MiSTer) |X68000| Yes | |
 | [SGI Indy](https://github.com/MiSTer-devel/SGIIndy_MiSTer) |SGIIndy| Yes | |
 | [Sinclair QL](https://github.com/MiSTer-devel/QL_MiSTer) |QL| Yes | |
+| [Sony SMC-777](https://github.com/MiSTer-devel/SonySMC777_MiSTer) |SonySMC777| No | |
 | [Sord M5](https://github.com/MiSTer-devel/SordM5_MiSTer) |Sord M5| No | |
 | [Soyuz-Neon PK-11/16](https://github.com/MiSTer-devel/Neon_MiSTer) |Neon| Yes | |
 | [Specialist/MX](https://github.com/MiSTer-devel/Specialist_MiSTer) |SPMX| No | |
