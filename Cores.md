@@ -50,6 +50,7 @@
 | [FM-7/FM-77AV](https://github.com/MiSTer-devel/FM-7_MiSTer) |FM-7| Yes | |
 | [Galaksija](https://github.com/MiSTer-devel/Galaksija_MiSTer) |Galaksija| No | |
 | [Hitachi Basic Master Jr](https://github.com/MiSTer-devel/BasicMasterJr_MiSTer) |BasicMasterJr| No | |
+| [Hitachi Basic Master Advanced](https://github.com/MiSTer-devel/BasicMasterL3_MiSTer/tree/main) |BasicMasterL3| No | |
 | [Homelab KIT](https://github.com/MiSTer-devel/Homelab-MiSTer) |Homelab| No | |
 | [IBM PC/XT](https://github.com/MiSTer-devel/PCXT_MiSTer) |PCXT| Yes | |
 | [Interact Home Computer](https://github.com/MiSTer-devel/Interact_MiSTer) |Interact| No | |
