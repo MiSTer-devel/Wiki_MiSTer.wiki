@@ -69,6 +69,8 @@
 | [Oric-1, Oric Atmos](https://github.com/MiSTer-devel/Oric_MiSTer) |Oric| No | |
 | [SAM Coupé](https://github.com/MiSTer-devel/SAM-Coupe_MiSTer) |SAMCOUPE| Yes | |
 | [Sharp MZ](https://github.com/MiSTer-devel/SharpMZ_MiSTer) |SharpMZ| No | |
+| [Sharp MZ 2500](https://github.com/MiSTer-devel/SharpMZ2500_MiSTer) |SharpMZ2500| No | |
+
 | [Sharp X1](https://github.com/MiSTer-devel/SharpX1_Mister) |SharpX1| No | |
 | [Sharp X68000](https://github.com/MiSTer-devel/X68000_MiSTer) |X68000| Yes | |
 | [SGI Indy](https://github.com/MiSTer-devel/SGIIndy_MiSTer) |SGIIndy| Yes | |
