@@ -248,7 +248,7 @@
 | [Donkey Kong 3](https://github.com/MiSTer-devel/Arcade-DonkeyKong3_MiSTer) | | No | |
 | [Donkey Kong Junior / Donkey Kong Jr.](https://github.com/MiSTer-devel/Arcade-DonkeyKongJunior_MiSTer) | | No | |
 | [Dottori-Kun](https://github.com/MiSTer-devel/Arcade-DottoriKun_MiSTer) | Dottori-Man Jr | No | |
-| [Escape from the Planet of Robot Monsters](https://github.com/MiSTer-devel/Arcade-Escape_MiSTer) | | Yes | |
+| [Escape from the Planet of the Robot Monsters](https://github.com/MiSTer-devel/Arcade-Escape_MiSTer) | | Yes | |
 | [Exerion](https://github.com/MiSTer-devel/Arcade-Exerion_MiSTer) | | No | |
 | [Exidy2](https://github.com/MiSTer-devel/Arcade-Exidy2_MiSTer) | TARG, Spectar, Venture, Mouse Trap, Pepper II | No | |
 | [Express Raider](https://github.com/MiSTer-devel/Arcade-ExpressRaider_MiSTer) | Western Express | No | |
