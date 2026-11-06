@@ -339,6 +339,7 @@
 | [Sega G80V](https://github.com/MiSTer-devel/Arcade-SegaG80V_MiSTer) | Star Trek, Tac Scan, Zektor, Eliminator, Space Fury | Yes | |
 | [Sega ST-V](https://github.com/MiSTer-devel/Saturn_MiSTer) | | Yes | |
 | [Sega System 1](https://github.com/MiSTer-devel/Arcade-SEGASYS1_MiSTer) | 4-D Warriors, Block Gal, Bullfight, Flicky, I'm Sorry, Mister Viking, My Hero, Pitfall II, Rafflesia, Regulus, Sega Ninja, Spatter, Star Jacker, Swat, TeddyBoy Blues, Up'n Down, Water Match, Wonder Boy | No | |
+| [Sega System 32](https://github.com/MiSTer-devel/Arcade-SegaSystem32_MiSTer) | Air Rescue, Alien3: The Gun, Arabian Fight, Burning Rival, Dark Edge, Dragon Ball Z: V.R. V.S., F1 Exhaust Note, F1 Super Lap, Golden Axe: The Revenge of Death Adder, Holosseum, Jurassic Park, Rad Mobile, Rad Rally, SegaSonic The Hedgehog, Slip Stream, Spider-Man: The Videogame, Super Visual Football: European Sega Cup, The J.League 1994 | Yes | |
 | [Sega System E](https://github.com/MiSTer-devel/SMS_MiSTer) | Hang-On Jr, Slap Shooter, Transformer, Pythagoras no Nazo, Opa Opa, Fantasy Zone II - The Tears of Opa-Opa, Tetris, Megumi Rescue | Yes | |
 | [Sega VCO](https://github.com/MiSTer-devel/Arcade-SegaVCO_MiSTer) | Buck Rogers Planet of Zoom, Turbo | Yes | |
 | [Sega X Board](https://github.com/MiSTer-devel/Arcade-SegaXBoard_MiSTer) | A.B. Cop, After Burner, After Burner II, GP Rider, Last Survivor, Line of Fire, Racing Hero, Super Monaco GP, Thunder Blade | Yes | |
