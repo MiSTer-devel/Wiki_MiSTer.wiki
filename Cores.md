@@ -367,6 +367,7 @@
 | [Taito F2](https://github.com/MiSTer-devel/Arcade-TaitoF2_MiSTer) | Cameltry, Dino Rex, Don Doko Don, Drift Out, Final Blow, Growl, Gun Frontier, Liquid Kids, Mega Blast, The Ninja Kids, PuLiRuLa, Solitary Fighter, Super Space Invaders '91 | Yes | |
 | [Tank](https://github.com/MiSTer-devel/Arcade-Tank_MiSTer) | Tank, Tank II | No | |
 | [Tank Battalion](https://github.com/MiSTer-devel/Arcade-TankBattalion_MiSTer) | | No | |
+| [Tattoo Assassins](https://github.com/MiSTer-devel/Arcade-TattooAssassins_MiSTer) | | Yes | |
 | [Tecmo](https://github.com/MiSTer-devel/Arcade-Tecmo_MiSTer) | Arugosu no Senshi: Legendary Warrior, Rygar: Legendary Warrior, Gemini Wing, Silkworm | Yes | |
 | [Tempest](https://github.com/MiSTer-devel/Arcade-Tempest_MiSTer) | | Yes | |
 | [TIA-MC1](https://github.com/MiSTer-devel/Arcade-TIAMC1_MiSTer) | Billiard, Gorodki, Konek Gorbunok, Kot-Rybolov, Snezhnaja Koroleva, SOS | No | |
