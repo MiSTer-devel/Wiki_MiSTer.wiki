@@ -194,8 +194,8 @@
 | [Atari System-2](https://github.com/MiSTer-devel/Arcade-AtariSystem2_MiSTer) | 720 Degrees, APB - All Points Bulletin, Championship Sprint, Paperboy, Super Sprint | Yes | |
 | [Atari Tetris](https://github.com/MiSTer-devel/Arcade-ATetris_MiSTer) | | No | |
 | [Athena](https://github.com/MiSTer-devel/Arcade-Athena_MiSTer) | Fighting Golf | No | |
-| [Badlands](https://github.com/MiSTer-devel/Arcade-Badlands_MiSTer) | | Yes | |
 | [Aztarac](https://github.com/MiSTer-devel/Arcade-Aztarac_MiSTer) | | Yes | |
+| [Badlands](https://github.com/MiSTer-devel/Arcade-Badlands_MiSTer) | | Yes | |
 | [Bagman / Le Bagnard](https://github.com/MiSTer-devel/Arcade-Bagman_MiSTer) | Botanic, Pickin', Super Bagman, Squash | No | |
 | [Bally&nbsp;Midway&nbsp;Astrocade&nbsp;/&nbsp;Bally&nbsp;Midway&nbsp;Arcade](https://github.com/MiSTer-devel/Arcade-Astrocade_MiSTer) | The Adventures of Robby Roto!, Extra Bases, Gorf, Sea Wolf II, Space Zap, Wizard of Wor | No | |
 | [Bally Midway MCR-1](https://github.com/MiSTer-devel/Arcade-MCR1_MiSTer) | Kick-Man, Kick, Solar Fox | Yes | |
