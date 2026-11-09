@@ -5,6 +5,7 @@
 ## Computers
 |Core<img width=293/>| Home&nbsp;folder<img width=67/>| SDRAM&nbsp;Required? | Comments |
 |:---|:---|:---:|:---:|
+| [3B1 (Unix PC)](https://github.com/MiSTer-devel/3B1) |3B1| Yes | |
 | [Acorn Archimedes](https://github.com/MiSTer-devel/Archie_MiSTer) |ARCHIE| Yes | |
 | [Acorn Atom](https://github.com/MiSTer-devel/AcornAtom_MiSTer) |AcornAtom| No | |
 | [Acorn Electron](https://github.com/MiSTer-devel/AcornElectron_MiSTer) |AcornElectron| Yes | |
@@ -53,6 +54,7 @@
 | [Hitachi Basic Master Advanced](https://github.com/MiSTer-devel/BasicMasterL3_MiSTer/tree/main) |BasicMasterL3| No | |
 | [Homelab KIT](https://github.com/MiSTer-devel/Homelab-MiSTer) |Homelab| No | |
 | [IBM PC/XT](https://github.com/MiSTer-devel/PCXT_MiSTer) |PCXT| Yes | |
+| [IBM PC/XT EGA](https://github.com/MiSTer-devel/PCXT-EGA_MiSTer) |PCXT-EGA| Yes | |
 | [Interact Home Computer](https://github.com/MiSTer-devel/Interact_MiSTer) |Interact| No | |
 | [IQ 151](https://github.com/MiSTer-devel/IQ151_MiSTer) |IQ151| No | |
 | [Jupiter Ace](https://github.com/MiSTer-devel/Jupiter_MiSTer) |Jupiter| No | |
@@ -71,7 +73,6 @@
 | [SAM Coupé](https://github.com/MiSTer-devel/SAM-Coupe_MiSTer) |SAMCOUPE| Yes | |
 | [Sharp MZ](https://github.com/MiSTer-devel/SharpMZ_MiSTer) |SharpMZ| No | |
 | [Sharp MZ 2500](https://github.com/MiSTer-devel/SharpMZ2500_MiSTer) |SharpMZ2500| No | |
-
 | [Sharp X1](https://github.com/MiSTer-devel/SharpX1_Mister) |SharpX1| No | |
 | [Sharp X68000](https://github.com/MiSTer-devel/X68000_MiSTer) |X68000| Yes | |
 | [SGI Indy](https://github.com/MiSTer-devel/SGIIndy_MiSTer) |SGIIndy| Yes | |
@@ -100,7 +101,6 @@
 | [ZX Spectrum](https://github.com/MiSTer-devel/ZX-Spectrum_MISTer) |Spectrum| Yes | |
 | [ZX Spectrum Next](https://github.com/MiSTer-devel/ZXNext_MISTer) |ZXNext| Yes | |
 | [ZX81](https://github.com/MiSTer-devel/ZX81_MiSTer) |ZX81| No | |
-| [IBM PC/XT EGA](https://github.com/MiSTer-devel/PCXT-EGA_MiSTer) |PCXT-EGA| Yes | |
 
 ## Consoles
 |Core<img width=293/>| Home&nbsp;folder<img width=67/>| SDRAM&nbsp;Required? | Comments (used by distribution) |
