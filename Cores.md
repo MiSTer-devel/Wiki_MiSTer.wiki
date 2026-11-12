@@ -59,6 +59,7 @@
 | [IQ 151](https://github.com/MiSTer-devel/IQ151_MiSTer) |IQ151| No | |
 | [Jupiter Ace](https://github.com/MiSTer-devel/Jupiter_MiSTer) |Jupiter| No | |
 | [Mattel Aquarius](https://github.com/MiSTer-devel/Aquarius_MISTer) |AQUARIUS| No | |
+| [Memotech MTX512](https://github.com/MiSTer-devel/Memotech_MiSTer) |MTX512| yes | |
 | [MSX1](https://github.com/MiSTer-devel/MSX1_MiSTer) |MSX1| No | |
 | [MSX](https://github.com/MiSTer-devel/MSX_MiSTer) |MSX| Yes | |
 | [MultiComp](https://github.com/MiSTer-devel/MultiComp_MiSTer) |MultiComp| No | |
