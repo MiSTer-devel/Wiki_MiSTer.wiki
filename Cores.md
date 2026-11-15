@@ -325,6 +325,7 @@
 | [Raiden](https://github.com/MiSTer-devel/Arcade-Raiden_MiSTer) | | Yes | |
 | [Raiden II](https://github.com/MiSTer-devel/Arcade-Raiden2_MiSTer) | | Yes | |
 | [Raiden DX](https://github.com/MiSTer-devel/Arcade-Raiden2_MiSTer) | | Yes | |
+| [Raizing](https://github.com/MiSTer-devel/Arcade-RaizingMD_MiSTer) | Armed Police Batrider, Battle Bakraid, Battle Garegga, Kingdom Grandprix, Sorcer Striker | Yes | |
 | [Rally-X](https://github.com/MiSTer-devel/Arcade-RallyX_MiSTer) | New Rally-X | No | |
 | [Rampart](https://github.com/MiSTer-devel/Arcade-Rampart_MiSTer) | | Yes | |
 | [Relief Pitcher](https://github.com/MiSTer-devel/Arcade-ReliefPitcher_MiSTer) | | Yes | |
