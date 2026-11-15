@@ -65,7 +65,7 @@
 | [MultiComp](https://github.com/MiSTer-devel/MultiComp_MiSTer) |MultiComp| No | |
 | [National JR-100](https://github.com/MiSTer-devel/JR100_MiSTer) |JR100| No | |
 | [NEC PC-6001](https://github.com/MiSTer-devel/PC-6001_MiSTer) |PC6001| No | |
-| [NEC PC-8001](https://github.com/MiSTer-devel/PC-8001_MiSTer) |PC6001| No | |
+| [NEC PC-8001](https://github.com/MiSTer-devel/PC-8001_MiSTer) |PC8001| No | |
 | [NEC PC-8801](https://github.com/MiSTer-devel/PC88_MiSTer) |PC8801| Yes | |
 | [NeXT](https://github.com/MiSTer-devel/NeXT_MiSTer) |NeXT| Yes | |
 | [NeXT-Color](https://github.com/MiSTer-devel/NeXT-Color_MiSTer) |NeXT-Color| Yes | |
