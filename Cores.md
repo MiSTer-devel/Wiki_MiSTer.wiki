@@ -376,6 +376,7 @@
 | [Tattoo Assassins](https://github.com/MiSTer-devel/Arcade-TattooAssassins_MiSTer) | | Yes | |
 | [Tecmo](https://github.com/MiSTer-devel/Arcade-Tecmo_MiSTer) | Arugosu no Senshi: Legendary Warrior, Rygar: Legendary Warrior, Gemini Wing, Silkworm | Yes | |
 | [Tempest](https://github.com/MiSTer-devel/Arcade-Tempest_MiSTer) | | Yes | |
+| [Terra Cresta](https://github.com/MiSTer-devel/Arcade-TerraCresta_MiSTer) | Kid no Hore Hore Daisakusen, Solider Girl Amazon, Terra Cresta | Yes | |
 | [TIA-MC1](https://github.com/MiSTer-devel/Arcade-TIAMC1_MiSTer) | Billiard, Gorodki, Konek Gorbunok, Kot-Rybolov, Snezhnaja Koroleva, SOS | No | |
 | [Time Pilot](https://github.com/MiSTer-devel/Arcade-TimePilot_MiSTer) | | No | |
 | [Time Pilot '84](https://github.com/MiSTer-devel/Arcade-TimePilot84_MISTer) | | No | |
