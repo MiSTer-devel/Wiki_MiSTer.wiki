@@ -285,6 +285,7 @@
 | [Iron Horse](https://github.com/MiSTer-devel/Arcade-IronHorse_MiSTer) | | No | |
 | [Jackal](https://github.com/MiSTer-devel/Arcade-Jackal_MiSTer) | | Yes | |
 | [Jailbreak](https://github.com/MiSTer-devel/Arcade-Jailbreak_MiSTer) | | No | |
+| [Jaleco Mega System 1A](https://github.com/MiSTer-devel/Arcade-MegaSys1A_MiSTer) | Hachoo!, In Your Face, Jitsuryoku!! Pro Yakyuu, Ninja Kazan, P-47 - The Phantom Fighter, Plus Alpha, Rod-Land, Saint Dragon, Shingen Samurai-Fighter, Soldam, The Astyanax | Yes | |
 | [Joust 2: Survival of the Fittest](https://github.com/MiSTer-devel/Arcade-Joust2_MiSTer) | | No | |
 | [Juno First](https://github.com/MiSTer-devel/Arcade-JunoFirst_MiSTer) | | No | |
 | [Kangaroo](https://github.com/MiSTer-devel/Arcade-Kangaroo_MiSTer) | Funky Fish | No | |
