@@ -307,6 +307,7 @@
 | [Mr. Jong](https://github.com/MiSTer-devel/Arcade-MrJong_MiSTer) | BlockBuster, CrazyBlocks | No | |
 | [Mystic Marathon](https://github.com/MiSTer-devel/Arcade-MysticMarathon_MiSTer) | | No | |
 | [Naughty Boy](https://github.com/MiSTer-devel/Arcade-NaughtyBoy_MiSTer) | | No | |
+| [The Next Space](https://github.com/MiSTer-devel/Arcade-NextSpace_MiSTer) | The Next Space, Paddle Mania | Yes | |
 | [Night Slashers](https://github.com/MiSTer-devel/Arcade-NightSlashers_MiSTer) | | Yes | |
 | [Ninja-Kun: Majō no Bōken](https://github.com/MiSTer-devel/Arcade-NinjaKun_MiSTer) | | No | |
 | [Off the Wall](https://github.com/MiSTer-devel/Arcade-OffTheWall_MiSTer) | | Yes | |
