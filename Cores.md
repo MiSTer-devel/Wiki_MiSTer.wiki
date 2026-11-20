@@ -189,6 +189,7 @@
 |Core<img width=293/>| Additional&nbsp;arcades | SDRAM&nbsp;Required? | Comments |
 |:---|:---|:---:|:---:|
 | [10 Yard Fight](https://github.com/MiSTer-devel/Arcade-10YardFight_MiSTer) | | Yes | |
+| [Alpha68K](https://github.com/MiSTer-devel/Arcade-Alpha68k_MiSTer) | Gang Wars, Gold Medalist, Sky Adventure, Sky Soldiers, Super Champion Baseball, Time Soldiers | Yes | |
 | [Aleck64](https://github.com/MiSTer-devel/N64_MiSTer/tree/Aleck64) | Eleven Beat, Hanabi de Doon! - Don-chan Puzzle, Hi Pat Paradise, Hi Pat Paradise 2, Kurukuru Fever, Magical Tetris Challenge, Mayjinsen 3, Star Soldier - Vanishing Earth, Super Real Mahjong VS, Tower & Shaft, and Vivid Dolls | Yes | |
 | [Arabian](https://github.com/MiSTer-devel/Arcade-Arabian_MiSTer) | | No | |
 | [Arkanoid](https://github.com/MiSTer-devel/Arcade-Arkanoid_MISTer) | | No | |
