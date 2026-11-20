@@ -94,6 +94,7 @@
 | [TI-99/4A](https://github.com/MiSTer-devel/TI-99_4A_MiSTer) |TI-99_4A| Yes | |
 | [TK2000](https://github.com/MiSTer-devel/TK2000_MiSTer) | TK2000 | No ||
 | [Tomy Tutor](https://github.com/MiSTer-devel/TomyTutor_MiSTer) |TomyTutor| No | |
+| [Toshiba Pasopia 7](https://github.com/MiSTer-devel/Pasopia7_MiSTer) |Pasopia7| No | |
 | [TRS-80 Model 1](https://github.com/MiSTer-devel/TRS-80_MiSTer) |TRS-80| No | |
 | [TSConf](https://github.com/MiSTer-devel/TSConf_MiSTer) |TSConf| Yes | |
 | [UKNC](https://github.com/MiSTer-devel/UKNC_MiSTer) |UKNC| Yes | |
