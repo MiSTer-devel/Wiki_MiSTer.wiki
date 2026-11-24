@@ -104,6 +104,7 @@
 | [VideoBrain](https://github.com/MiSTer-devel/VideoBrain_MiSTer) |VideoBrain| No | |
 | [VT52](https://github.com/MiSTer-devel/VT52_MiSTer) |VT52| No | |
 | [VTech Laser 310](https://github.com/MiSTer-devel/Laser310_MiSTer) |Laser| No | |
+| [VTech Laser 500](https://github.com/MiSTer-devel/Laser500_MiSTer) |LASER500| No | |
 | [ZX Spectrum](https://github.com/MiSTer-devel/ZX-Spectrum_MISTer) |Spectrum| Yes | |
 | [ZX Spectrum Next](https://github.com/MiSTer-devel/ZXNext_MISTer) |ZXNext| Yes | |
 | [ZX81](https://github.com/MiSTer-devel/ZX81_MiSTer) |ZX81| No | |
