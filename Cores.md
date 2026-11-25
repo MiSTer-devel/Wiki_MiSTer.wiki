@@ -326,6 +326,7 @@
 | [Pong](https://github.com/MiSTer-devel/Arcade-Pong_MiSTer) | | No | |
 | [Pooyan](https://github.com/MiSTer-devel/Arcade-Pooyan_MiSTer) | | No | |
 | [Popeye](https://github.com/MiSTer-devel/Arcade-Popeye_MiSTer) | Sky Skipper | No | |
+| [Prehistoric Isle in 1930](https://github.com/MiSTer-devel/Arcade-PrehistoricIsle_MiSTer) | | Yes | |
 | [Primal Rage](https://github.com/MiSTer-devel/Arcade-PrimalRage_MiSTer) | | Yes | |
 | [Psychic 5](https://github.com/MiSTer-devel/Arcade-Psychic5_MiSTer) | | No | |
 | [Psikyo](https://github.com/MiSTer-devel/Arcade-Psikyo_MiSTer) | Battle K-Road, Gunbird, Samurai Aces, Strikers 1945, Tengai | Yes | |
