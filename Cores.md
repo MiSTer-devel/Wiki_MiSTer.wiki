@@ -363,6 +363,7 @@
 | [Skull & Crossbones](https://github.com/MiSTer-devel/Arcade-SkullXBones_MiSTer) | | Yes | |
 | [Sky Smasher](https://github.com/MiSTer-devel/Arcade_SkySmasher_MiSTer) | | Yes | |
 | [SNK 6502 Arcade hardware](https://github.com/MiSTer-devel/Arcade-SNK6502_MiSTer) | Nibbler, Fantasy, Pioneer Balloon, Vanguard | No | |
+| [SNK68](https://github.com/MiSTer-devel/Arcade-SNK68_MiSTer) | Ikari III - The Rescue, P.O.W - Prisoners of War, SAR - Search and Rescue, Street Smart | Yes | |
 | [SNK Triple Z80 Arcade hardware](https://github.com/MiSTer-devel/Arcade-SNK_TripleZ80_MiSTer) | ASO, Alpha Mission, Arian Mission | No | |
 | [Slap Fight / ALCON](https://github.com/MiSTer-devel/Arcade-SlapFight_MiSTer) | Tiger Heli | No | |
 | [Solomon's Key / Solomon no Kagi](https://github.com/MiSTer-devel/Arcade-SolomonsKey_MiSTer) | | No | |
