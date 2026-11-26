@@ -76,6 +76,7 @@
 | [Oric-1, Oric Atmos](https://github.com/MiSTer-devel/Oric_MiSTer) |Oric| No | |
 | [Philips VG5000µ](https://github.com/MiSTer-devel/VG5000_MiSTer) |VG5000| No | |
 | [SAM Coupé](https://github.com/MiSTer-devel/SAM-Coupe_MiSTer) |SAMCOUPE| Yes | |
+| [Sega SC-3000 / SG-1000](https://github.com/MiSTer-devel/SC3000_MiSTer) |SC3000| Yes | |
 | [Sharp MZ](https://github.com/MiSTer-devel/SharpMZ_MiSTer) |SharpMZ| No | |
 | [Sharp MZ 2500](https://github.com/MiSTer-devel/SharpMZ2500_MiSTer) |SharpMZ2500| No | |
 | [Sharp X1](https://github.com/MiSTer-devel/SharpX1_Mister) |SharpX1| No | |
