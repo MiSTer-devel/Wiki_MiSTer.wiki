@@ -49,6 +49,7 @@
 | [EDSAC](https://github.com/MiSTer-devel/EDSAC_MiSTer) |EDSAC| No | |
 | [Elan Enterprise](https://github.com/MiSTer-devel/Enterprise_MiSTer) |Enterprise| Yes | |
 | [Electronika BK0011M](https://github.com/MiSTer-devel/BK0011M_MiSTer) |BK0011M| Yes | |
+| [Exelvision EXL 100](https://github.com/MiSTer-devel/EXL100_MiSTer) |EXL100| No | |
 | [FM-7/FM-77AV](https://github.com/MiSTer-devel/FM-7_MiSTer) |FM-7| Yes | |
 | [Galaksija](https://github.com/MiSTer-devel/Galaksija_MiSTer) |Galaksija| No | |
 | [Hitachi Basic Master Jr](https://github.com/MiSTer-devel/BasicMasterJr_MiSTer) |BasicMasterJr| No | |
@@ -73,6 +74,7 @@
 | [Ondra SPO 186](https://github.com/MiSTer-devel/OndraSPO186_MiSTer) |Ondra_SPO186| No | |
 | [Orao](https://github.com/MiSTer-devel/Orao_MiSTer) |ORAO| No | |
 | [Oric-1, Oric Atmos](https://github.com/MiSTer-devel/Oric_MiSTer) |Oric| No | |
+| [Philips P2000T](https://github.com/MiSTer-devel/P2000T_MiSTer) |P2000T| No | |
 | [Philips VG5000µ](https://github.com/MiSTer-devel/VG5000_MiSTer) |VG5000| No | |
 | [SAM Coupé](https://github.com/MiSTer-devel/SAM-Coupe_MiSTer) |SAMCOUPE| Yes | |
 | [Sega SC-3000 / SG-1000](https://github.com/MiSTer-devel/SC3000_MiSTer) |SC3000| Yes | |
