@@ -61,8 +61,7 @@
 | [Jupiter Ace](https://github.com/MiSTer-devel/Jupiter_MiSTer) |Jupiter| No | |
 | [Mattel Aquarius](https://github.com/MiSTer-devel/Aquarius_MISTer) |AQUARIUS| No | |
 | [Memotech MTX512](https://github.com/MiSTer-devel/Memotech_MiSTer) |MTX512| yes | |
-| [MSX1](https://github.com/MiSTer-devel/MSX1_MiSTer) |MSX1| No | |
-| [MSX](https://github.com/MiSTer-devel/MSX_MiSTer) |MSX| Yes | |
+| [MSX](https://github.com/MiSTer-devel/MSX_MiSTer) |MSX| No | |
 | [MultiComp](https://github.com/MiSTer-devel/MultiComp_MiSTer) |MultiComp| No | |
 | [National JR-100](https://github.com/MiSTer-devel/JR100_MiSTer) |JR100| No | |
 | [NEC PC-6001](https://github.com/MiSTer-devel/PC-6001_MiSTer) |PC6001| No | |
