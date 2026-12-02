@@ -285,6 +285,7 @@
 | [Inferno](https://github.com/MiSTer-devel/Arcade-Inferno_MiSTer) | | No | |
 | [Irem M62](https://github.com/MiSTer-devel/Arcade-IremM62_MiSTer) | The Battle-Road, Horizon, Kid Niki: Radical Ninja / Kaiketsu Yanchamaru, Kung-Fu Master / Spartan X, Lode Runner, Lode Runner II: The Bungling Strikes Back, Lode Runner III: Golden Labyrinth / Majin No Fukkatsu, Lode Runner IV: Teikoku Karano Dasshutsu, Lot Lot, Spelunker, Spelunker II, Youjyuden | Yes | |
 | [Irem M72](https://github.com/MiSTer-devel/Arcade-IremM72_MiSTer) | R-Type, Ninja Spirit, Image Fight, Gallop - Armed Police Unit, Legend of Hero Tonma, Mr. HELI no Daibouken, Air Duel, Dragon Breed, X Multiply | Yes | |
+| [Irem M84](https://github.com/MiSTer-devel/Arcade-IremM84_MiSTer) | Ken-go / Lightning Swords, Cosmic Cop / Gallop - Armed Police Unit | Yes | |
 | [Irem M90](https://github.com/MiSTer-devel/Arcade-IremM90_MiSTer) | Bomber Man, Bomber Man World, Hasamu, Risky Challenge, Quiz F1 1-2 Finish, Match It II | Yes | |
 | [Irem M92](https://github.com/MiSTer-devel/Arcade-IremM92_MiSTer) | Blade Master, Dream Soccer '94, Gun Force II, Gunforce, Hook, In The Hunt, Lethal Thunder, Major Title 2, Mystic Riders, Ninja Baseball Bat Man, R-Type Leo, Superior Soldiers, Undercover Cops | Yes | |
 | [Irem M107](https://github.com/MiSTer-devel/Arcade-IremM107_MiSTer) | Air Assault, Fire Barrel | Yes | |
