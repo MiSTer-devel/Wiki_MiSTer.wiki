@@ -149,6 +149,7 @@
 | [Nintendo 64](https://github.com/MiSTer-devel/N64_MiSTer) |N64| Yes | |
 | [Nintendo Entertainment System (NES)](https://github.com/MiSTer-devel/NES_MiSTer) |NES| Yes | |
 | [Nichibutsu My Vision](https://github.com/MiSTer-devel/MyVision_MiSTer) |MyVision| No | |
+| [PC-FX](https://github.com/MiSTer-devel/PC-FX_MiSTer) |PCFX| Yes | |
 | [Philips CD-i](https://github.com/MiSTer-devel/CDi_MiSTer) |CD-i| Yes | |
 | [PlayStation (PSX)](https://github.com/MiSTer-devel/PSX_MiSTer) |PSX| Yes | |
 | [PocketStation](https://github.com/MiSTer-devel/PocketStation_MiSTer) |PocketStation| No | |
