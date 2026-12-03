@@ -318,6 +318,7 @@
 | [The Next Space](https://github.com/MiSTer-devel/Arcade-NextSpace_MiSTer) | The Next Space, Paddle Mania | Yes | |
 | [Night Slashers](https://github.com/MiSTer-devel/Arcade-NightSlashers_MiSTer) | | Yes | |
 | [Ninja-Kun: Majō no Bōken](https://github.com/MiSTer-devel/Arcade-NinjaKun_MiSTer) | | No | |
+| [NMK16](https://github.com/MiSTer-devel/Arcade-NMK16_MiSTer) | Acrobat Mission, Air Attack, Arcadia (NMK), Bio-ship Paladin, Black Heart, Bombjack Twin, Bubble 2000, Dolmen, Guardian Storm, GunNail, Hacha Mecha Fighter, Koutetsu Yousai Strahl, Mang-Chi, Many Block, Nouryoku Koujou Iinkai, Pop's Pop's, Power Instinct, Puzzle World, S.S. Mission, Saboten Bombers, Spectrum 2000, Stagger I, Super Spacefortress Macross, Super Spacefortress Macross II, Task Force Harrier, Thunder Dragon, Thunder Dragon 2, Tom Tom Magic, Twin Action, US AAF Mustang, Vandyke | Yes | |
 | [Off the Wall](https://github.com/MiSTer-devel/Arcade-OffTheWall_MiSTer) | | Yes | |
 | [Pac-Man / Puck Man](https://github.com/MiSTer-devel/Arcade-Pacman_MiSTer) | Alibaba and 40 Thieves, Birdiy, Crush Roller, Dream Shopper, Eeekk!, Eggor, Eyes, Gorkans, Jr. Pac-Man, Jump Shot, Lizard Wizard, Mr. TNT, Ms. Pac-Man, Pac-Man Club, Pac-Man Plus, Pac Manic Miner Man, Ponpoko, Super Glob, Van-Van Car, Woodpecker | No | |
 | [Pengo](https://github.com/MiSTer-devel/Arcade-Pengo_MiSTer) | | No | |
