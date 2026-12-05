@@ -74,6 +74,7 @@
 | [Ondra SPO 186](https://github.com/MiSTer-devel/OndraSPO186_MiSTer) |Ondra_SPO186| No | |
 | [Orao](https://github.com/MiSTer-devel/Orao_MiSTer) |ORAO| No | |
 | [Oric-1, Oric Atmos](https://github.com/MiSTer-devel/Oric_MiSTer) |Oric| No | |
+| [Osborne 1](https://github.com/MiSTer-devel/Osborne_MiSTer) |Osborne| No | |
 | [Philips P2000T](https://github.com/MiSTer-devel/P2000T_MiSTer) |P2000T| No | |
 | [Philips VG5000µ](https://github.com/MiSTer-devel/VG5000_MiSTer) |VG5000| No | |
 | [SAM Coupé](https://github.com/MiSTer-devel/SAM-Coupe_MiSTer) |SAMCOUPE| Yes | |
