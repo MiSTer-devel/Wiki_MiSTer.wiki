@@ -93,6 +93,7 @@
 | [Sun-2](https://github.com/MiSTer-devel/Sun-2_MiSTer) |Sun-2| Yes | |
 | [Sun-3](https://github.com/MiSTer-devel/Sun-3_MiSTer) |Sun-3| Yes | |
 | [SunSparcStation20](https://github.com/MiSTer-devel/SunSparcStation20_MiSTer) |SunSparcStation| Yes | |
+| [Symbolics XL1200](https://github.com/MiSTer-devel/Symbolics-XL1200_MiSTer) |XL1200| No | |
 | [Tandy 1000](https://github.com/MiSTer-devel/Tandy1000_MiSTer) |Tandy1000| Yes | |
 | [PCjr](https://github.com/MiSTer-devel/PCjr_MiSTer) |PCjr| Yes | |
 | [Tatung Einstein TC-01](https://github.com/MiSTer-devel/TatungEinstein_MiSTer) |TatungEinstein| No | |
