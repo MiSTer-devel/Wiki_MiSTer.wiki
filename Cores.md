@@ -55,6 +55,8 @@
 | [Hitachi Basic Master Jr](https://github.com/MiSTer-devel/BasicMasterJr_MiSTer) |BasicMasterJr| No | |
 | [Hitachi Basic Master Advanced](https://github.com/MiSTer-devel/BasicMasterL3_MiSTer/tree/main) |BasicMasterL3| No | |
 | [Homelab KIT](https://github.com/MiSTer-devel/Homelab-MiSTer) |Homelab| No | |
+| [HP 9000 Model 300 Series 385](https://github.com/MiSTer-devel/HP9K385_MiSTer) |HP9K385| Yes | |
+| [HP 9000 Model 300 Series 715](https://github.com/MiSTer-devel/HP9K715_MiSTer) |HP9K715| Yes | |
 | [IBM PC/XT](https://github.com/MiSTer-devel/PCXT_MiSTer) |PCXT| Yes | |
 | [IBM PC/XT EGA](https://github.com/MiSTer-devel/PCXT-EGA_MiSTer) |PCXT-EGA| Yes | |
 | [Interact Home Computer](https://github.com/MiSTer-devel/Interact_MiSTer) |Interact| No | |
