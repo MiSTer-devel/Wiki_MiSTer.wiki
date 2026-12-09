@@ -26,8 +26,10 @@
 | [Apple Macintosh LC](https://github.com/MiSTer-devel/MacLC_MiSTer) |MacLC| Yes | |
 | [Apple Macintosh SE/30](https://github.com/MiSTer-devel/MacSE30_MiSTer) |MACSE30| Yes | |
 | [Apple Macintosh Quadra 800](https://github.com/MiSTer-devel/MacQuadra800_MiSTer) |MacQuadra800| Yes | |
+| [Apple Power Macintosh 7300](https://github.com/MiSTer-devel/MacPPC7300_MiSTer) |MacPPC7300| Yes | |
 | [Atari 800XL](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI800| Yes | |
 | [Atari ST/STe](https://github.com/MiSTer-devel/AtariST_MiSTer) |AtariST| Yes | |
+| [Bandai Pippin](https://github.com/MiSTer-devel/BandaiPippin_MiSTer) |Pippin| Yes | |
 | [Bandai RX-78](https://github.com/MiSTer-devel/RX-78_MiSTer) |RX78| No | |
 | [BBC Micro B, Master](https://github.com/MiSTer-devel/BBCMicro_MiSTer) |BBCMicro| No | |
 | [Camputers Lynx 48k, 96k](https://github.com/MiSTer-devel/Lynx48_MiSTer) |Lynx48| No | |
@@ -46,6 +48,7 @@
 | [Compukit UK101](https://github.com/MiSTer-devel/UK101_MiSTer) |UK101| No | |
 | [Cray XMP](https://github.com/MiSTer-devel/Cray-XMP_MiSTer) |Cray-XMP| No | |
 | [DEC PDP-1](https://github.com/MiSTer-devel/PDP1_MiSTer) |PDP1| No | |
+| [DEC AlphaStation 200](https://github.com/MiSTer-devel/DECAlphaStation200_MiSTer)| DecAlphaStation200| Yes | |
 | [EDSAC](https://github.com/MiSTer-devel/EDSAC_MiSTer) |EDSAC| No | |
 | [Elan Enterprise](https://github.com/MiSTer-devel/Enterprise_MiSTer) |Enterprise| Yes | |
 | [Electronika BK0011M](https://github.com/MiSTer-devel/BK0011M_MiSTer) |BK0011M| Yes | |
@@ -59,6 +62,7 @@
 | [HP 9000 Model 300 Series 715](https://github.com/MiSTer-devel/HP9K715_MiSTer) |HP9K715| Yes | |
 | [IBM PC/XT](https://github.com/MiSTer-devel/PCXT_MiSTer) |PCXT| Yes | |
 | [IBM PC/XT EGA](https://github.com/MiSTer-devel/PCXT-EGA_MiSTer) |PCXT-EGA| Yes | |
+| [IBM RS/6000 7248 42p](https://github.com/MiSTer-devel/IBMRS6K7248_MiSTer) |IBMRS6K7248| Yes | |
 | [Interact Home Computer](https://github.com/MiSTer-devel/Interact_MiSTer) |Interact| No | |
 | [IQ 151](https://github.com/MiSTer-devel/IQ151_MiSTer) |IQ151| No | |
 | [Jupiter Ace](https://github.com/MiSTer-devel/Jupiter_MiSTer) |Jupiter| No | |
