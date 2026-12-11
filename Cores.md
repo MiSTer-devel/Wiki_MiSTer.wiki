@@ -29,7 +29,6 @@
 | [Apple Power Macintosh 7300](https://github.com/MiSTer-devel/MacPPC7300_MiSTer) |MacPPC7300| Yes | |
 | [Atari 800XL](https://github.com/MiSTer-devel/Atari800_MiSTer) |ATARI800| Yes | |
 | [Atari ST/STe](https://github.com/MiSTer-devel/AtariST_MiSTer) |AtariST| Yes | |
-| [Bandai Pippin](https://github.com/MiSTer-devel/BandaiPippin_MiSTer) |Pippin| Yes | |
 | [Bandai RX-78](https://github.com/MiSTer-devel/RX-78_MiSTer) |RX78| No | |
 | [BBC Micro B, Master](https://github.com/MiSTer-devel/BBCMicro_MiSTer) |BBCMicro| No | |
 | [Camputers Lynx 48k, 96k](https://github.com/MiSTer-devel/Lynx48_MiSTer) |Lynx48| No | |
@@ -132,6 +131,7 @@
 | [AY-3-8500 (Pong-on-a-chip)](https://github.com/MiSTer-devel/AY-3-8500-MiSTer) |AY-3-8500| No | |
 | [Bally Astrocade](https://github.com/MiSTer-devel/Astrocade_MiSTer) |Astrocade| No | |
 | [Bandai Super Vision 8000](https://github.com/MiSTer-devel/Super_Vision_8000_MiSTer) |SuperVision8000| No | |
+| [Bandai Pippin](https://github.com/MiSTer-devel/BandaiPippin_MiSTer) |Pippin| Yes | |
 | [BBC Bridge Companion](https://github.com/MiSTer-devel/BBCBridgeCompanion_MiSTer) |BBCBridgeCompanion| No | |
 | [Casio PV-1000](https://github.com/MiSTer-devel/Casio_PV-1000_MiSTer) |Casio_PV-1000| No | |
 | [ColecoVision, SG-1000](https://github.com/MiSTer-devel/ColecoVision_MiSTer) |Coleco| Yes | |
