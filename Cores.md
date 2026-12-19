@@ -61,6 +61,7 @@
 | [HP 9000 Model 700 Series 715](https://github.com/MiSTer-devel/HP9K715_MiSTer) |HP9K715| Yes | |
 | [IBM PC/XT](https://github.com/MiSTer-devel/PCXT_MiSTer) |PCXT| Yes | |
 | [IBM PC/XT EGA](https://github.com/MiSTer-devel/PCXT-EGA_MiSTer) |PCXT-EGA| Yes | |
+| [IBM PC/AT 286](https://github.com/MiSTer-devel/PCAT-286_MiSTer) |PCAT-286| No | |
 | [IBM RS/6000 7248 42p](https://github.com/MiSTer-devel/IBMRS6K7248_MiSTer) |IBMRS6K7248| Yes | |
 | [Interact Home Computer](https://github.com/MiSTer-devel/Interact_MiSTer) |Interact| No | |
 | [IQ 151](https://github.com/MiSTer-devel/IQ151_MiSTer) |IQ151| No | |
