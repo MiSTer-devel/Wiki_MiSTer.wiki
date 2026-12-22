@@ -409,6 +409,9 @@
 | [Time Pilot '84](https://github.com/MiSTer-devel/Arcade-TimePilot84_MISTer) | | No | |
 | [The Tower of Druaga](https://github.com/MiSTer-devel/Arcade-Druaga_MiSTer) | Dig Dug II, Mappy, Motos, Super Pacman, Pac & Pal, Pac-Man & Chomp Chomp, Grobda | No | |
 | [T.N.K. III](https://github.com/MiSTer-devel/Arcade-TNKIII_MiSTer) | | No | |
+| [Toaplan 1](https://github.com/MiSTer-devel/Arcade-Toaplan1_MiSTer) | Rally Bike, Truxton, Hellfire, Demon's World, Zero Wing, Fire Shark, Out Zone, Vimana | Yes | |
+| [Toaplan 2](https://github.com/MiSTer-devel/Arcade-Toaplan2_MiSTer) | Teki Paki, Ghox, Truxton II, Pipi & Bibis, Snow Bros. 2 | Yes | |
+| [Toaplan V25](https://github.com/MiSTer-devel/Arcade-ToaplanV25_MiSTer) | FixEight, Dogyuun, Grind Stormer, Knuckle Bash, Batsugun | Yes | |
 | [Toobin'](https://github.com/MiSTer-devel/Arcade-Toobin_MiSTer) | | Yes | |
 | [Traverse USA](https://github.com/MiSTer-devel/Arcade-TraverseUSA_MiSTer): | MotoRace USA, Zippy Race, Mototour Shot Rider | No | |
 | [Trio The Punch — Never Forget Me…](https://github.com/MiSTer-devel/Arcade-TrioThePunch_MiSTer) | | Yes | |
