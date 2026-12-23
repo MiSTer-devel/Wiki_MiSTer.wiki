@@ -250,6 +250,7 @@
 | [Chameleon](https://github.com/MiSTer-devel/Arcade-Chameleon_MiSTer) | | No | |
 | [Champion Base Ball](https://github.com/MiSTer-devel/Arcade-ChampionBaseball_MiSTer) | Champion Baseball Part-2, Exciting Soccer, Exciting Soccer II, Talbot | No | |
 | [China Gate](https://github.com/MiSTer-devel/Arcade-ChinaGate_MiSTer) | | Yes | |
+| [Cinematronics Color](https://github.com/MiSTer-devel/Arcade-CinematronicsColor_MiSTer) | Boxing Bugs, War of the Worlds (color) | Yes | |
 | [City Connection](https://github.com/MiSTer-devel/Arcade-CityConnection_MiSTer) | | No | |
 | [Computer Space](https://github.com/MiSTer-devel/Arcade-ComputerSpace_MiSTer) | | No | |
 | [Congo Bongo](https://github.com/MiSTer-devel/Arcade-CongoBongo_MiSTer) | | No | |
